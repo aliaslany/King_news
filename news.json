@@ -1,6 +1,96 @@
 {
-  "updatedAt": "2026-11-28T14:10:30.334648+00:00",
+  "updatedAt": "2026-11-29T14:12:46.804001+00:00",
   "news": [
+    {
+      "id": 6784,
+      "date": "2026-11-29T05:07:45+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/6784",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — پژوهشی مقدماتی روی ۲۹۵ جلسه گزارش می‌دهد تغییر توضیح وظایف مرتبط با توسعه مدل و نظارت انسانی، مراحل کار Claude Code و زمان اجرای بهینه‌سازی کرنل‌ها را افزایش داد، اما افت کیفیت پایدار نبود و علت این رفتار روشن نیست.",
+          "url": "https://t.me/dlmehr/6775"
+        },
+        {
+          "title": "۲ — ویدئو: قسمت ۵۳؛ کلاد کد چطور کار می‌کند؟",
+          "url": "https://t.me/dlmehr/6777"
+        },
+        {
+          "title": "۳ — شرکت Ligo Biosciences می‌گوید Claude با ابزار Artios آنزیم‌های لوسیفراز را از نو طراحی و ربات Hamilton را برای آزمایش آن‌ها برنامه‌ریزی کرد که ۱۴ مورد از ۹۲ طرح فعال بودند.",
+          "url": "https://t.me/dlmehr/6778"
+        },
+        {
+          "title": "۴ — به‌گفتهٔ swyx، برآوردهای شاخص پیش‌آموزش Anpaure نشان می‌دهد مدل‌های باز حدود یک‌سال‌ونیم از مدل‌های بسته عقب‌اند و رتبه‌های بالای برخی از آن‌ها در بنچمارک‌ها لزوماً در ارزیابی‌های خصوصی تکرار نمی‌شود.",
+          "url": "https://t.me/dlmehr/6779"
+        },
+        {
+          "title": "۵ — نویسندهٔ حساب amitp42 استدلال می‌کند اثبات برابری P و NP لزوماً رمزنگاری عملی را نمی‌شکند، زیرا ممکن است الگوریتمی ارائه نکند یا الگوریتم حاصل در عمل بسیار پرهزینه باشد.",
+          "url": "https://t.me/dlmehr/6781"
+        },
+        {
+          "title": "۶ — استیون بارتلت در معرفی گفت‌وگویی با استیو آیزمن، که او را پیش‌بینی‌کنندهٔ سقوط مالی ۲۰۰۸ معرفی می‌کند، از دیدگاه آیزمن دربارهٔ وابستگی کل رونق هوش مصنوعی به تنها دو شرکت خبر می‌دهد.",
+          "url": "https://t.me/dlmehr/6782"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/xinya16/status/2126578126570537453?a=r_hRL-7DO5PljSdIhCU&s=52",
+          "url": "https://t.me/dlmehr/6775"
+        }
+      ]
+    },
+    {
+      "id": 6783,
+      "date": "2026-11-29T05:05:40+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/6783",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — A preliminary study of 295 Claude Code sessions found that AI-development and human-review framing increased work steps and kernel execution costs, while quality effects varied and the cause remained unresolved.",
+          "url": "https://t.me/dlmehr/6775"
+        },
+        {
+          "title": "2 — Video: 53. How Claude Code Works (Persian).",
+          "url": "https://t.me/dlmehr/6777"
+        },
+        {
+          "title": "3 — Ligo Biosciences reports that Claude designed new luciferase enzymes using Artios and programmed a Hamilton robot to test them, with 14 of 92 designs showing activity.",
+          "url": "https://t.me/dlmehr/6778"
+        },
+        {
+          "title": "4 — Swyx argues that estimated pretraining perplexity suggests open models lag closed models by roughly 18 months, while acknowledging the importance of post-training and questioning public benchmark rankings.",
+          "url": "https://t.me/dlmehr/6779"
+        },
+        {
+          "title": "5 — Amitp42 argues that proving P=NP would not necessarily break practical cryptography, because a proof need not yield an efficient, usable attack algorithm.",
+          "url": "https://t.me/dlmehr/6781"
+        },
+        {
+          "title": "6 — Steven Bartlett shares a clip featuring Steve Eisman arguing that the AI boom depends on just two companies, which the accompanying post does not identify.",
+          "url": "https://t.me/dlmehr/6782"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/xinya16/status/2126578126570537453?a=r_hRL-7DO5PljSdIhCU&s=52",
+          "url": "https://t.me/dlmehr/6775"
+        }
+      ]
+    },
     {
       "id": 6774,
       "date": "2026-11-28T05:08:18+00:00",
