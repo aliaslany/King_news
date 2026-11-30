@@ -1,6 +1,80 @@
 {
-  "updatedAt": "2026-11-29T14:12:46.804001+00:00",
+  "updatedAt": "2026-11-30T16:52:50.656045+00:00",
   "news": [
+    {
+      "id": 6790,
+      "date": "2026-11-30T05:08:14+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/6790",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — وب‌سایت گروه بررسی رخدادهای رمزنگاری، هدف این گروه را بررسی پیشرفت‌های تحلیل رمز و مشاوره درباره افشای شکستن رمزها، اطلاع‌رسانی به افراد متأثر و تاب‌آوری رمزنگاری اعلام کرده است.",
+          "url": "https://t.me/dlmehr/6785"
+        },
+        {
+          "title": "۲ — وینود وایکونتاناتان، گمانه‌زنی‌ها درباره شکستن رمزنگاری توسط آزمایشگاه‌های هوش مصنوعی را بعضاً اغراق‌آمیز یا کاملاً نادرست خواند و خواستار تقویت بنیان‌های رمزنگاری در عصر هوش مصنوعی شد.",
+          "url": "https://t.me/dlmehr/6786"
+        },
+        {
+          "title": "۳ — استیو وایس تأکید کرد گروه بررسی رمزنگاری مستقل است و به آنتروپیک تعلق ندارد و بازنشر او صرفاً حمایت از هدف گروه بوده، نه اعلام خبر یا پیامی عمداً مبهم.",
+          "url": "https://t.me/dlmehr/6787"
+        },
+        {
+          "title": "۴ — اکسیوم مدعی شد در لین، فرضیه ریمانِ بسط‌یافته برای توابع زتای ددکیندِ میدان‌های کاملاً حقیقی و میدان‌های CM را اثبات کرده و مسیری تازه به‌سوی حدس تعمیم‌یافته رامانوجان–پیترسون با استفاده از حدس‌های ویل ارائه داده است.",
+          "url": "https://t.me/dlmehr/6788"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/choblin29/status/2127014306990723527?a=KNXtB1m93fegEsyw3FM&s=52",
+          "url": "https://t.me/dlmehr/6785"
+        }
+      ]
+    },
+    {
+      "id": 6789,
+      "date": "2026-11-30T05:06:16+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/6789",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — A post speculates about an imminent cryptography announcement, while the Cryptography Incident Review Group describes its role as reviewing advances and advising on disclosure, affected-party communication and resilience.",
+          "url": "https://t.me/dlmehr/6785"
+        },
+        {
+          "title": "2 — Cryptographer Vinod Vaikuntanathan says some speculation about AI labs breaking cryptography is exaggerated or false and urges stronger foundations for cryptography in the AI era.",
+          "url": "https://t.me/dlmehr/6786"
+        },
+        {
+          "title": "3 — Steve Weis clarifies that the cryptography review group is independent, not an Anthropic initiative, and that sharing it was neither an announcement nor an intentional hint.",
+          "url": "https://t.me/dlmehr/6787"
+        },
+        {
+          "title": "4 — Axiom claims Lean proofs of the Extended Riemann Hypothesis for totally real and CM fields and a new route to the generalized Ramanujan–Petersson conjecture using the Weil conjectures, with explanatory material forthcoming.",
+          "url": "https://t.me/dlmehr/6788"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/choblin29/status/2127014306990723527?a=KNXtB1m93fegEsyw3FM&s=52",
+          "url": "https://t.me/dlmehr/6785"
+        }
+      ]
+    },
     {
       "id": 6784,
       "date": "2026-11-29T05:07:45+00:00",
