@@ -1,6 +1,224 @@
 {
-  "updatedAt": "2026-11-30T16:52:50.656045+00:00",
+  "updatedAt": "2026-12-01T23:49:36.759256+00:00",
   "news": [
+    {
+      "id": 6815,
+      "date": "2026-12-01T05:08:13+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/6815",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — کلادفلر از استفاده تبادل کلید پساکوانتومی در ۷۲٪ درخواست‌های انسانی و هدف آغاز ارتقای گواهی‌ها در ۲۰۲۷ خبر داد.",
+          "url": "https://t.me/dlmehr/6791"
+        },
+        {
+          "title": "۲ — آمودی خواستار محدودیت خودبهبودی هوش مصنوعی شد و از تعویق دست‌کم شش‌هفته‌ای پیش‌آموزش مدل بعدی انتروپیک برای ایمنی خبر داد.",
+          "url": "https://t.me/dlmehr/6792"
+        },
+        {
+          "title": "۳ — ندیم کوبیسی مدعی کشف مهم رمزکاوی با پرامپت‌دادن به Claude شد، اما تأکید کرد نتیجه درباره RSA نیست.",
+          "url": "https://t.me/dlmehr/6793"
+        },
+        {
+          "title": "۴ — کوبیسی گفت به باور او این نتیجه رمزکاوی بر بیت‌کوین و اتریوم با پیاده‌سازی فعلی اثر ندارد.",
+          "url": "https://t.me/dlmehr/6794"
+        },
+        {
+          "title": "۵ — حساب HuggingModels مدل Optimized-Persian-LLM را مبتنی بر Gemma2 و تنظیم‌شده برای فارسی معرفی کرد.",
+          "url": "https://t.me/dlmehr/6795"
+        },
+        {
+          "title": "۶ — تنسنت مدل Hy3D 3.6 را با وعده هندسه و مواد باکیفیت‌تر برای تولید محتوای سه‌بعدی حرفه‌ای عرضه کرد.",
+          "url": "https://t.me/dlmehr/6796"
+        },
+        {
+          "title": "۷ — میسترال مدل وزن‌باز Clipstral با ۱٫۲ میلیارد پارامتر را برای بازنمایی مشترک تصویر، ویدئو و متن چندزبانه منتشر کرد.",
+          "url": "https://t.me/dlmehr/6797"
+        },
+        {
+          "title": "۸ — ساکانا معماری‌های CMM و Plastic CTM را برای تقویت حافظه و یادگیری از تجربه، همراه کد و آزمون‌ها معرفی کرد.",
+          "url": "https://t.me/dlmehr/6799"
+        },
+        {
+          "title": "۹ — بنابر ارزیابی Artificial Analysis، مدل LFM3-1.7B صدرنشین هوشمندی مدل‌های موبایلی شده است.",
+          "url": "https://t.me/dlmehr/6800"
+        },
+        {
+          "title": "۱۰ — شرکت EmboAI مدل Cortex را برای کنترل حرکات انسان‌نماها در وظایف طولانی معرفی کرد.",
+          "url": "https://t.me/dlmehr/6801"
+        },
+        {
+          "title": "۱۱ — نیکولاس کلر از موفقیت ۸۹درصدی Neon در بازکردن جعبه‌ابزار با پیچ‌گوشتی خبر داد.",
+          "url": "https://t.me/dlmehr/6802"
+        },
+        {
+          "title": "۱۲ — حساب wallstengine از افت سهام نرم‌افزاری پس از اعلام جایگزینی ابزارهای بیرونی با نرم‌افزار داخلی در انتروپیک گزارش داد.",
+          "url": "https://t.me/dlmehr/6803"
+        },
+        {
+          "title": "۱۳ — شرکت OpenAI برای حفظ کنترل انسان، پیشنهاد تعیین محدودیت‌های متغیر بر هوشمندی ابرهوش نسبت به انسان را مطرح کرد.",
+          "url": "https://t.me/dlmehr/6804"
+        },
+        {
+          "title": "۱۴ — سازندگان Cursor از تغییر نام به Grok Build و بازنویسی کامل با ادعای سرعت ۳ تا ۱۰ برابر و مصرف حافظه کمتر خبر دادند.",
+          "url": "https://t.me/dlmehr/6805"
+        },
+        {
+          "title": "۱۵ — پلتفرم OpenRouter گفت هزینه کاربران برای مدل‌های گوگل نخستین بار در ۲۰۲۶ از انتروپیک پیشی گرفت.",
+          "url": "https://t.me/dlmehr/6806"
+        },
+        {
+          "title": "۱۶ — مؤسسه Ai2 پنج مدل کاملاً باز Olmicro، از ۲۷۵ میلیون تا ۲٫۷ میلیارد پارامتر، با نسخه‌های میانی آموزش منتشر کرد.",
+          "url": "https://t.me/dlmehr/6807"
+        },
+        {
+          "title": "۱۷ — اندی برنهام از تشکیل کمیته دولتی هوش مصنوعی و پیگیری استانداردهای بین‌المللی برای حفظ کنترل انسان خبر داد.",
+          "url": "https://t.me/dlmehr/6808"
+        },
+        {
+          "title": "۱۸ — انتروپیک نتایج نظری رمزنگاری شبکه‌ای با کمک Claude را منتشر کرد و گفت حمله کوانتومی پیشنهادی تهدید عملی برای استانداردهای فعلی نیست.",
+          "url": "https://t.me/dlmehr/6809"
+        },
+        {
+          "title": "۱۹ — استفانی پالازولو گزارش داد مارک چن از پژوهشگران OpenAI خواسته استفاده از مدل‌ها برای حل مسائل رمزنگاری را متوقف کنند.",
+          "url": "https://t.me/dlmehr/6810"
+        },
+        {
+          "title": "۲۰ — لیختمن مقاله تانسورهای OpenAI را نامزد نخستین نظریه‌سازی هوش مصنوعی فراتر از چارچوب‌های آشنای ریاضی توصیف کرد.",
+          "url": "https://t.me/dlmehr/6811"
+        },
+        {
+          "title": "۲۱ — نویسنده حساب ns123abc مدعی شد فقط سه شرکت هوش مصنوعی در کمتر از پنج سال به نرخ درآمد سالانه یک میلیارد دلار رسیده‌اند.",
+          "url": "https://t.me/dlmehr/6812"
+        },
+        {
+          "title": "۲۲ — شرکت Autonomous سامانه محلی با ظرفیت چهار کارت AMD R9700 معرفی کرد و قیمت ویژه نسخه خودمونتاژ را ۴۹۹ دلار اعلام کرد.",
+          "url": "https://t.me/dlmehr/6813"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/dok2001/status/2127167771930743196?a=mf0AqwV0UamfuYTVOWk&s=46",
+          "url": "https://t.me/dlmehr/6791"
+        }
+      ]
+    },
+    {
+      "id": 6814,
+      "date": "2026-12-01T05:06:36+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/6814",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — Cloudflare says 72% of human HTTPS requests used post-quantum key agreement, with certificate upgrades targeted for 2027.",
+          "url": "https://t.me/dlmehr/6791"
+        },
+        {
+          "title": "2 — Amodei proposes AI safety legislation and says Anthropic delayed its next model's pretraining at least six weeks.",
+          "url": "https://t.me/dlmehr/6792"
+        },
+        {
+          "title": "3 — Kobeissi says Claude apparently discovered a significant cryptographic result, but it does not concern RSA.",
+          "url": "https://t.me/dlmehr/6793"
+        },
+        {
+          "title": "4 — Kobeissi says he does not believe the result affects Bitcoin or Ethereum as currently deployed.",
+          "url": "https://t.me/dlmehr/6794"
+        },
+        {
+          "title": "5 — HuggingModels highlights Optimized-Persian-LLM, a Gemma2 model fine-tuned for Persian with CUDA-graph acceleration.",
+          "url": "https://t.me/dlmehr/6795"
+        },
+        {
+          "title": "6 — Tencent announces Hy3D 3.6, claiming improved 3D geometry and materials, available through its TokenHub API.",
+          "url": "https://t.me/dlmehr/6796"
+        },
+        {
+          "title": "7 — Mistral releases Clipstral, a 1.2B open-weight model embedding images, videos and multilingual text in a shared space.",
+          "url": "https://t.me/dlmehr/6797"
+        },
+        {
+          "title": "8 — Sakana AI introduces Continuous Memory Machine and Plastic CTM, reporting stronger memory and adaptation performance.",
+          "url": "https://t.me/dlmehr/6799"
+        },
+        {
+          "title": "9 — Artificial Analysis ranks LFM3-1.7B first in phone-scale intelligence, reporting 80 tokens/s on iPhone 18 Pro.",
+          "url": "https://t.me/dlmehr/6800"
+        },
+        {
+          "title": "10 — EmboAI announces Cortex, its first model for controlling humanoid robots on long-horizon tasks.",
+          "url": "https://t.me/dlmehr/6801"
+        },
+        {
+          "title": "11 — Nicolas Keller reports Neon achieved 89% success opening a toolbox with a screwdriver, failing only at extrapolated placements.",
+          "url": "https://t.me/dlmehr/6802"
+        },
+        {
+          "title": "12 — Wall St Engine reports software stocks fell after Anthropic said it was replacing third-party tools with in-house software.",
+          "url": "https://t.me/dlmehr/6803"
+        },
+        {
+          "title": "13 — OpenAI proposes limits on superintelligence and safeguards required before crossing successive capability thresholds.",
+          "url": "https://t.me/dlmehr/6804"
+        },
+        {
+          "title": "14 — Grok Build announces Cursor's rebranding and a rewrite it claims is 3–10 times faster with lower memory use.",
+          "url": "https://t.me/dlmehr/6805"
+        },
+        {
+          "title": "15 — OpenRouter says Google led platform spending and surpassed Anthropic for the first time in 2026 on November 29.",
+          "url": "https://t.me/dlmehr/6806"
+        },
+        {
+          "title": "16 — Ai2 releases Olmicro: five fully open models spanning 275M–2.7B parameters, with intermediate training checkpoints.",
+          "url": "https://t.me/dlmehr/6807"
+        },
+        {
+          "title": "17 — Andy Burnham announces a Cabinet AI committee and plans to prioritize AI safeguards during Britain's next G20 presidency.",
+          "url": "https://t.me/dlmehr/6808"
+        },
+        {
+          "title": "18 — Anthropic publishes Claude-derived lattice cryptography results; it and outside cryptographers say current standards remain unbroken.",
+          "url": "https://t.me/dlmehr/6809"
+        },
+        {
+          "title": "19 — Stephanie Palazzolo reports OpenAI's Mark Chen told staff to stop model-assisted cryptography research over security risks.",
+          "url": "https://t.me/dlmehr/6810"
+        },
+        {
+          "title": "20 — Lichtman describes OpenAI's tensor framework as potentially novel AI theory-building, with applications to multiplication bounds.",
+          "url": "https://t.me/dlmehr/6811"
+        },
+        {
+          "title": "21 — @ns123abc claims only three AI companies reached a $1 billion run rate in under five years.",
+          "url": "https://t.me/dlmehr/6812"
+        },
+        {
+          "title": "22 — Autonomous advertises a $499 DIY-build promotion for local AI hardware supporting up to four AMD R9700 GPUs.",
+          "url": "https://t.me/dlmehr/6813"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/dok2001/status/2127167771930743196?a=mf0AqwV0UamfuYTVOWk&s=46",
+          "url": "https://t.me/dlmehr/6791"
+        }
+      ]
+    },
     {
       "id": 6790,
       "date": "2026-11-30T05:08:14+00:00",
