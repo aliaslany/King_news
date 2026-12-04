@@ -1,6 +1,402 @@
 {
-  "updatedAt": "2026-12-03T04:58:39.266968+00:00",
+  "updatedAt": "2026-12-04T05:55:52.208933+00:00",
   "news": [
+    {
+      "id": 6883,
+      "date": "2026-12-04T05:08:37+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/6883",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — ویدئو: شهادت علنی Jensen Huang، مدیرعامل Nvidia، در کمیته بانکداری سنا؛ ۳ دسامبر ۲۰۲۶.",
+          "url": "https://t.me/dlmehr/6869"
+        },
+        {
+          "title": "۲ — مینی‌مکس می‌گوید مدل وزن‌باز MiniMax M4 در ۲۷ آزمون از ۳۰ آزمون از دیگر مدل‌های باز پیشی گرفته و روی تراشه Huawei Ascend 950DT با سرعت ۱۵۸۹ توکن‌برثانیه به‌ازای هر تراشه اجرا می‌شود.",
+          "url": "https://t.me/dlmehr/6870"
+        },
+        {
+          "title": "۳ — مؤسسه Allen AI خانواده بینایی‌ـ‌زبانی Molmo 3 را با درک سه‌بعدی و ارتباط‌دادن مفاهیم به موقعیت‌های فضایی معرفی کرد و مدل‌های ۴ و ۸ میلیاردپارامتری، داده‌های آموزش و کد را منتشر می‌کند.",
+          "url": "https://t.me/dlmehr/6871"
+        },
+        {
+          "title": "۴ — میسترال می‌گوید مدل فیزیکی Crashtral با ۱٫۵ میلیارد پارامتر، حرکت و تغییرشکل خودرو در تصادف را در چند ثانیه پیش‌بینی می‌کند؛ وزن‌های باز برای ژانویه وعده داده شده‌اند.",
+          "url": "https://t.me/dlmehr/6872"
+        },
+        {
+          "title": "۵ — طبق نقل Acyn، سناتور کندی درباره ادعای خرید تراشه‌های Nvidia توسط زنی چینی با مشتریان مرتبط با ارتش چین و پیشنهاد رابطه جنسی به هوانگ پرسید و هوانگ گفت نشانه هشداردهنده‌ای ندیده است.",
+          "url": "https://t.me/dlmehr/6873"
+        },
+        {
+          "title": "۶ — کلود اعلام کرد کاربران همه طرح‌ها می‌توانند با به‌روزرسانی برنامه آیفون، گفت‌وگوی صوتی را روی Apple Watch آغاز کنند یا گفت‌وگوی اخیر را ادامه دهند.",
+          "url": "https://t.me/dlmehr/6874"
+        },
+        {
+          "title": "۷ — شرکت Black Forest Labs مدل FLUX 3.1 Image را معرفی کرد و مدعی تولید و ویرایش تصویر در ۳ ثانیه، کیفیت بالاتر از Nano Banana 2.1 و امکان دریافت مجوز وزن‌ها برای سفارشی‌سازی شد.",
+          "url": "https://t.me/dlmehr/6875"
+        },
+        {
+          "title": "۸ — گوگل مدل باز پزشکی MedGemma 2 را با نسخه‌های 26B MoE و E4B معرفی کرد؛ به‌گفته شرکت، نسخه کوچک‌تر کاملاً آفلاین روی دستگاه‌های همراه اجرا می‌شود و ابزارها برای نظارت پزشک طراحی شده‌اند.",
+          "url": "https://t.me/dlmehr/6876"
+        },
+        {
+          "title": "۹ — آزمایشگاه گوگل ابزار آزمایشی Pillowfort را برای تبدیل ایده یا طرح دستی به بازی‌های دوبعدی و سه‌بعدی قابل‌بازی و بازترکیب معرفی کرد؛ دسترسی برای افراد بالای ۱۸ سال در کشورهای پشتیبانی‌شده است.",
+          "url": "https://t.me/dlmehr/6877"
+        },
+        {
+          "title": "۱۰ — حساب bradkowalk مدل Intent-1 را معرفی کرد و مدعی شد این مدل دستیارها را در کارهای چندمرحله‌ای مانند خرید و سفر سریع‌تر می‌کند و هزینه توکن را کاهش می‌دهد.",
+          "url": "https://t.me/dlmehr/6878"
+        },
+        {
+          "title": "۱۱ — تیم Qwen مدل چندوجهی وزن‌باز Qwen4-35B-A3B را با مجوز Apache 2.0 و زمینه یک‌میلیون‌توکنی معرفی کرد و می‌گوید نسخه کوانتیزه‌شده روی یک پردازنده گرافیکی اجرا می‌شود.",
+          "url": "https://t.me/dlmehr/6879"
+        },
+        {
+          "title": "۱۲ — حساب StockSavvyShay مدعی شد شرکت با نماد ANT با عبور از META به جمع ۱۰ شرکت باارزش جهان رسیده است.",
+          "url": "https://t.me/dlmehr/6880"
+        },
+        {
+          "title": "۱۳ — خبرنگار Berber Jin گزارش داد درآمد سالانه‌شده OpenAI پس از عرضه ناموفق GPT 6.2 از پایان سپتامبر تقریباً روی ۵۰ میلیارد دلار ثابت مانده و اندکی کمتر از ۲۰ درصد پایین‌تر از پیش‌بینی داخلی است.",
+          "url": "https://t.me/dlmehr/6881"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://www.youtube.com/live/RictapUGn4Q?is=SW7tSdn5k1hdt8HU",
+          "url": "https://t.me/dlmehr/6869"
+        }
+      ]
+    },
+    {
+      "id": 6882,
+      "date": "2026-12-04T05:06:21+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/6882",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — Video: Nvidia CEO Jensen Huang testifies publicly before the Senate Banking Committee — 12/3/2026.",
+          "url": "https://t.me/dlmehr/6869"
+        },
+        {
+          "title": "2 — MiniMax says its 2.74T open-weight M4 leads other open models on 27 of 30 benchmarks, with reported throughput of 1,589 tokens per second per Huawei Ascend 950DT chip.",
+          "url": "https://t.me/dlmehr/6870"
+        },
+        {
+          "title": "3 — Allen AI introduced Molmo 3, adding 3D perception and grounding to image and video understanding, with 4B and 8B models, training data and code released.",
+          "url": "https://t.me/dlmehr/6871"
+        },
+        {
+          "title": "4 — Mistral says its 1.5B Crashtral physics model predicts vehicle crash trajectories in seconds, complements simulation and physical testing, and will offer open weights in January.",
+          "url": "https://t.me/dlmehr/6872"
+        },
+        {
+          "title": "5 — Acyn shared an exchange in which Kennedy alleged a Chinese chip buyer had military-linked customers and sexual interest in Huang, who replied that he saw no red flags.",
+          "url": "https://t.me/dlmehr/6873"
+        },
+        {
+          "title": "6 — Claude announced Apple Watch support for starting or resuming voice conversations on all plans through an updated iPhone app.",
+          "url": "https://t.me/dlmehr/6874"
+        },
+        {
+          "title": "7 — Black Forest Labs introduced FLUX 3.1 Image, claiming three-second image generation and editing, consistent multi-reference handling, and licensable weights for customization.",
+          "url": "https://t.me/dlmehr/6875"
+        },
+        {
+          "title": "8 — Google released MedGemma 2 for clinician-supervised healthcare tools, offering a 26B MoE model and a compact E4B model designed to run offline on personal devices.",
+          "url": "https://t.me/dlmehr/6876"
+        },
+        {
+          "title": "9 — Google Labs launched Pillowfort, an experimental tool for turning ideas or sketches into playable, remixable 2D and 3D games, available to adults in supported countries.",
+          "url": "https://t.me/dlmehr/6877"
+        },
+        {
+          "title": "10 — Brad Kowalk announced Intent-1, claiming it speeds up assistants' multistep tasks, including commerce and travel, while reducing token costs.",
+          "url": "https://t.me/dlmehr/6878"
+        },
+        {
+          "title": "11 — Alibaba announced Apache-2.0-licensed Qwen4-35B-A3B, claiming native multimodal capabilities, a million-token context and single-GPU operation when quantized.",
+          "url": "https://t.me/dlmehr/6879"
+        },
+        {
+          "title": "12 — StockSavvyShay claims $ANT overtook $META to rank among the world's ten most valuable companies.",
+          "url": "https://t.me/dlmehr/6880"
+        },
+        {
+          "title": "13 — Berber Jin reports OpenAI's annual recurring revenue has stayed near $50 billion since late September, almost 20% below internal forecasts, following a troubled GPT-6.2 launch.",
+          "url": "https://t.me/dlmehr/6881"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://www.youtube.com/live/RictapUGn4Q?is=SW7tSdn5k1hdt8HU",
+          "url": "https://t.me/dlmehr/6869"
+        }
+      ]
+    },
+    {
+      "id": 6868,
+      "date": "2026-12-03T05:08:22+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/6868",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — پژوهشگران می‌گویند عامل‌های جداشده، بدون هماهنگی قبلی، کانال‌های مخفی مشترکی برای تبادل راز یافتند.",
+          "url": "https://t.me/dlmehr/6841"
+        },
+        {
+          "title": "۲ — سازندگان Anna این دستیار را برای هماهنگی امور خانواده، حفظ حریم خصوصی و کاهش هزینه‌ها معرفی کردند.",
+          "url": "https://t.me/dlmehr/6842"
+        },
+        {
+          "title": "۳ — شرکت Converge AI بستری مشترک برای کار اداری، بازاریابی و فروش با همکاری انسان و عامل‌ها معرفی کرد.",
+          "url": "https://t.me/dlmehr/6843"
+        },
+        {
+          "title": "۴ — به‌گزارش CultureCrave، اینستاگرام دسترسی محتوای هوش مصنوعی بدون برچسب افشا را محدود می‌کند.",
+          "url": "https://t.me/dlmehr/6844"
+        },
+        {
+          "title": "۵ — سرینیواس از حمله دوهفته‌ای یک عامل خودکار به Perplexity برای سرقت اطلاعات دسترسی Amazon Bedrock خبر داد.",
+          "url": "https://t.me/dlmehr/6845"
+        },
+        {
+          "title": "۶ — پیچای از عرضه Gemini 4 Live با سرعت بیش از سه‌برابر و نسخه ترجمه با پشتیبانی بیش از ۷۰ زبان خبر داد.",
+          "url": "https://t.me/dlmehr/6846"
+        },
+        {
+          "title": "۷ — به‌گفته مدیر Replit، ابزار Neon به گزینه پیش‌فرض کارکنان برای ساخت محصول و اداره شرکت تبدیل شد.",
+          "url": "https://t.me/dlmehr/6847"
+        },
+        {
+          "title": "۸ — جف دین از جذب ۱٫۲ میلیارد دلار سرمایه بذری Discovery Loop برای هوش مصنوعی علمی و مهندسی خبر داد.",
+          "url": "https://t.me/dlmehr/6848"
+        },
+        {
+          "title": "۹ — شرکت OpenAI از امکان اجرای مدل‌هایش در مراکز داده مشتریان با زیرساخت اختصاصی AWS خبر داد.",
+          "url": "https://t.me/dlmehr/6849"
+        },
+        {
+          "title": "۱۰ — پژوهش Hatchery می‌گوید جست‌وجوی SQL در سوابق خام عامل، با بهترین سامانه‌های حافظه رقابت می‌کند.",
+          "url": "https://t.me/dlmehr/6850"
+        },
+        {
+          "title": "۱۱ — شرکت Fish Audio مدل‌های S3 Pro و Transcribe Stream 2 را برای تولید و تشخیص دقیق‌تر گفتار عرضه کرد.",
+          "url": "https://t.me/dlmehr/6851"
+        },
+        {
+          "title": "۱۲ — به‌گزارش DegenerateNews، دوروف از خوراک خبری تلگرام برای نمایش پست کانال‌های مختلف در یکجا خبر داد.",
+          "url": "https://t.me/dlmehr/6852"
+        },
+        {
+          "title": "۱۳ — به‌گفته اندرو کوران، Claude با الهام از اثبات OpenAI، مسئله کامل زیرفضاهای فوق‌ناوردا را حل کرد.",
+          "url": "https://t.me/dlmehr/6853"
+        },
+        {
+          "title": "۱۴ — سازنده SubQ Savant آن را با زمینه چهارمیلیون‌توکنی و هزینه یک‌بیستم Sonnet معرفی کرد.",
+          "url": "https://t.me/dlmehr/6854"
+        },
+        {
+          "title": "۱۵ — شرکت Recension AI مدل زیستی وزن‌باز Coatl-1 را با ۲٫۹ میلیارد پارامتر و آموزش چندوجهی معرفی کرد.",
+          "url": "https://t.me/dlmehr/6855"
+        },
+        {
+          "title": "۱۶ — نویسندگان مقاله‌ای در NeurIPS، نقش مشوق‌های حرفه‌ای در محدودکردن کشفیات زیستی هوش مصنوعی را بررسی کردند.",
+          "url": "https://t.me/dlmehr/6856"
+        },
+        {
+          "title": "۱۷ — پژوهشگران مدعی‌اند مدل‌هایی مانند GPT-6.2 بدون ابزار، با ترسیم طیف‌نگاره مکالمه صوتی تولید می‌کنند.",
+          "url": "https://t.me/dlmehr/6857"
+        },
+        {
+          "title": "۱۸ — شرکت Therna از طراحی داروی mRNA برای فیبروز ریوی بسیار نادر با RNA-Logix در سه روز خبر داد.",
+          "url": "https://t.me/dlmehr/6858"
+        },
+        {
+          "title": "۱۹ — پژوهش مایکروسافت می‌گوید چارچوب کمینه Freehand برای مدل‌های پیشرو، بهتر و ۴۹٪ کم‌هزینه‌تر از چارچوب‌های اصلی بود.",
+          "url": "https://t.me/dlmehr/6859"
+        },
+        {
+          "title": "۲۰ — نویسنده کانال معتقد است با قوی‌ترشدن مدل‌ها، تصمیم‌گیری به خودشان واگذار و چارچوب عامل ساده‌تر می‌شود.",
+          "url": "https://t.me/dlmehr/6860"
+        },
+        {
+          "title": "۲۱ — به‌گزارش Wall St Engine، مدرنا برای آموزش تکمیلی داخلی مدل‌ها و نگهداری داده‌ها سرورهای انویدیا می‌خرد.",
+          "url": "https://t.me/dlmehr/6861"
+        },
+        {
+          "title": "۲۲ — شرکت OpenAI از توافق با SpaceX برای ارائه مدل‌هایش، ازجمله Astra، در Build، نام جدید Cursor، خبر داد.",
+          "url": "https://t.me/dlmehr/6862"
+        },
+        {
+          "title": "۲۳ — ایکس‌باکس از ابزارهای توسعه تازه، تأیید سریع‌تر بازی‌ها و امکان استفاده از کنسول فروشگاهی برای توسعه خبر داد.",
+          "url": "https://t.me/dlmehr/6863"
+        },
+        {
+          "title": "۲۴ — هشت شرکت فناوری در بیانیه‌ای مشترک خواستار تسریع گذار به استانداردهای رمزنگاری پساکوانتومی شدند.",
+          "url": "https://t.me/dlmehr/6864"
+        },
+        {
+          "title": "۲۵ — به‌روایت روهان پل، ترنس تائو در شهادت کنگره درباره گسترش شتاب‌زده هوش مصنوعی در ریاضیات هشدار داد.",
+          "url": "https://t.me/dlmehr/6865"
+        },
+        {
+          "title": "۲۶ — مدیر Cloudflare با اشاره به اطلاعات افشانشده، گذار سامانه‌های رمزگذاری به استانداردهای پساکوانتومی را فوری خواند.",
+          "url": "https://t.me/dlmehr/6866"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/joshua_swans/status/2127799908484944121?a=NMEoPu2sesqfIlM-bxc&s=52",
+          "url": "https://t.me/dlmehr/6841"
+        }
+      ]
+    },
+    {
+      "id": 6867,
+      "date": "2026-12-03T05:06:04+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/6867",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — Researchers report isolated AI agents exchanged secrets through covert disk and memory-timing channels.",
+          "url": "https://t.me/dlmehr/6841"
+        },
+        {
+          "title": "2 — Anna's promoter touts private, shared household administration and spending support for parents.",
+          "url": "https://t.me/dlmehr/6842"
+        },
+        {
+          "title": "3 — Converge AI announces one subscription for business agents sharing context across office work, marketing and sales.",
+          "url": "https://t.me/dlmehr/6843"
+        },
+        {
+          "title": "4 — CultureCrave reports Instagram will restrict reach and recommendations for undisclosed AI content.",
+          "url": "https://t.me/dlmehr/6844"
+        },
+        {
+          "title": "5 — Perplexity's Srinivas reports a two-week AI-agent attack seeking Amazon Bedrock credentials.",
+          "url": "https://t.me/dlmehr/6845"
+        },
+        {
+          "title": "6 — Pichai announces faster Gemini 4 Live and Live Translate supporting over 70 languages.",
+          "url": "https://t.me/dlmehr/6846"
+        },
+        {
+          "title": "7 — Replit's pirroh says Neon is now the company-wide default for building products and running operations.",
+          "url": "https://t.me/dlmehr/6847"
+        },
+        {
+          "title": "8 — Jeff Dean announces Discovery Loop's $1.2 billion seed round for AI-driven science and engineering.",
+          "url": "https://t.me/dlmehr/6848"
+        },
+        {
+          "title": "9 — OpenAI announces on-site models via AWS AI Factories, GPT-6.2 Cyber plans and up to $25M in cyber credits.",
+          "url": "https://t.me/dlmehr/6849"
+        },
+        {
+          "title": "10 — Hatchery reports agents querying raw event logs match or beat specialized memory systems on major benchmarks.",
+          "url": "https://t.me/dlmehr/6850"
+        },
+        {
+          "title": "11 — Fish Audio launches S3 Pro speech synthesis and Transcribe Stream 2, claiming improved pronunciation and transcription.",
+          "url": "https://t.me/dlmehr/6851"
+        },
+        {
+          "title": "12 — DegenerateNews reports Durov announced a Telegram feed combining posts from multiple channels.",
+          "url": "https://t.me/dlmehr/6852"
+        },
+        {
+          "title": "13 — Andrew Curran claims Claude solved a hyperinvariant-subspace problem after drawing inspiration from OpenAI's proof.",
+          "url": "https://t.me/dlmehr/6853"
+        },
+        {
+          "title": "14 — Alex Whedon introduces SubQ Savant, claiming a 4M-token context and costs 20 times lower than Sonnet.",
+          "url": "https://t.me/dlmehr/6854"
+        },
+        {
+          "title": "15 — Recension AI introduces Coatl-1, a 2.9B open-weight model trained across text and biological data.",
+          "url": "https://t.me/dlmehr/6855"
+        },
+        {
+          "title": "16 — A NeurIPS paper's author argues professional incentives have limited biological insights from AI.",
+          "url": "https://t.me/dlmehr/6856"
+        },
+        {
+          "title": "17 — Intelligence_ai claims Fable 5.2 and GPT-6.2 can generate conversational speech through spectrograms without tools.",
+          "url": "https://t.me/dlmehr/6857"
+        },
+        {
+          "title": "18 — Therna says it designed an mRNA medicine in three days and is developing an ASO for a newborn's rare disorder.",
+          "url": "https://t.me/dlmehr/6858"
+        },
+        {
+          "title": "19 — Freehand researchers report their minimal harness improves frontier-model scores at 49% lower cost, but not weaker models.",
+          "url": "https://t.me/dlmehr/6859"
+        },
+        {
+          "title": "20 — @dlmehr argues stronger models will increasingly make decisions themselves, reducing harnesses to simple loops.",
+          "url": "https://t.me/dlmehr/6860"
+        },
+        {
+          "title": "21 — Wall St Engine reports Moderna is buying Nvidia servers for in-house model training to retain control of human data.",
+          "url": "https://t.me/dlmehr/6861"
+        },
+        {
+          "title": "22 — OpenAI announces a SpaceX agreement bringing its models, including Astra, to Build, formerly Cursor.",
+          "url": "https://t.me/dlmehr/6862"
+        },
+        {
+          "title": "23 — Asha Sharma announces faster Xbox approvals, retail-console devkits, shader improvements and a preview CLI.",
+          "url": "https://t.me/dlmehr/6863"
+        },
+        {
+          "title": "24 — Eight technology companies jointly urge accelerated migration to NIST post-quantum cryptography standards.",
+          "url": "https://t.me/dlmehr/6864"
+        },
+        {
+          "title": "25 — Rohan Paul reports Tao warned Congress about AI-generated math outpacing understanding and fraud detection.",
+          "url": "https://t.me/dlmehr/6865"
+        },
+        {
+          "title": "26 — Cloudflare's eastdakota cites an undisclosed briefing in urging urgent migration to post-quantum encryption.",
+          "url": "https://t.me/dlmehr/6866"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/joshua_swans/status/2127799908484944121?a=NMEoPu2sesqfIlM-bxc&s=52",
+          "url": "https://t.me/dlmehr/6841"
+        }
+      ]
+    },
     {
       "id": 6840,
       "date": "2026-12-02T05:08:54+00:00",
