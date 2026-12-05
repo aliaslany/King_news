@@ -1,6 +1,128 @@
 {
-  "updatedAt": "2026-12-04T05:55:52.208933+00:00",
+  "updatedAt": "2026-12-05T14:19:35.625743+00:00",
   "news": [
+    {
+      "id": 6896,
+      "date": "2026-12-05T05:08:03+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/6896",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — جرد کاپلان از Anthropic با انتشار منحنی خطای پیش‌آموزش مدل‌های این شرکت، مزایا و محدودیت‌های این معیار برای تنظیم سرعت پیشرفت هوش مصنوعی را بررسی کرد.",
+          "url": "https://t.me/dlmehr/6884"
+        },
+        {
+          "title": "۲ — سازندگان Juice-1 آن را مدلی برای سلیقهٔ طراحی معرفی کردند و مدعی شدند در آزمون اختصاصی‌شان از Opus، Fable، Astra و Gemini 4 بهتر عمل می‌کند.",
+          "url": "https://t.me/dlmehr/6885"
+        },
+        {
+          "title": "۳ — شرکت Alterra Labs می‌گوید با آموزش تکمیلی Qwen3.8-27B، دقت آن در وظایف پرونده‌های الکترونیکی سلامتِ چندساله از ۳۵٫۷٪ به ۹۲٫۴٪ رسیده و هزینهٔ هر وظیفه کمتر از دو سنت است.",
+          "url": "https://t.me/dlmehr/6886"
+        },
+        {
+          "title": "۴ — مارتین شکریلی به نقل از منابع نامشخص مدعی شد OpenAI اثبات برابری P=BQP را به جامعهٔ اطلاعاتی ارائه کرده و الگوریتم فعلاً غیرعملی آن، در آینده اغلب سامانه‌های رمزنگاری را تهدید می‌کند.",
+          "url": "https://t.me/dlmehr/6887"
+        },
+        {
+          "title": "۵ — ویل دپیو به نقل از مدیران ارشد OpenAI، ادعای وجود اثبات برابری P=BQP در این شرکت را رد کرد و خواستار راستی‌آزمایی جدی شد.",
+          "url": "https://t.me/dlmehr/6888"
+        },
+        {
+          "title": "۶ — یوچن جین با استناد به گزارش Anthropic دربارهٔ محاسبات آموزشی بیشتر مدل‌های Claude، هزینهٔ آموزش در مقیاس مشخص را با فرض‌های خود ۱۵۷ میلیون دلار برآورد کرد که ۷۶٪ آن صرف یادگیری تقویتی می‌شود.",
+          "url": "https://t.me/dlmehr/6889"
+        },
+        {
+          "title": "۷ — نشریهٔ Kobeissi Letter از سقوط بیت‌کوین به زیر ۴۲ هزار دلار، افت روزانهٔ نزدیک به ۲۰٪ و تسویهٔ اجباری دو میلیارد دلار موقعیت اهرمی در یک ساعت خبر داد.",
+          "url": "https://t.me/dlmehr/6890"
+        },
+        {
+          "title": "۸ — پستی به نقل از جیکوب تسیمِرمن، برندهٔ مدال فیلدز، مدعی شد پیشرفت هوش مصنوعی در مسائل تراز این مدال و فرضیهٔ ریمان، او را نسبت به آیندهٔ حرفه‌اش نگران کرده است.",
+          "url": "https://t.me/dlmehr/6891"
+        },
+        {
+          "title": "۹ — پژوهشگران کشف Gaia BH27 را به‌عنوان نزدیک‌ترین سیاه‌چالهٔ شناخته‌شده گزارش کردند؛ این جرم در فاصلهٔ ۱۲۹ پارسکی، همراه یک کوتولهٔ سفید در سامانه‌ای دوتایی قرار دارد.",
+          "url": "https://t.me/dlmehr/6893"
+        },
+        {
+          "title": "۱۰ — گوگل روشی مبتنی بر DuoDiscover برای بهینه‌سازی خودکار کد معرفی کرد که به‌گفتهٔ این شرکت، عامل‌های موازی با ارزیاب‌های محلی ۲۰ تا ۵۰ برابر سریع‌تر نامزدها را می‌سنجند و پیشرفت‌ها مستقل تأیید می‌شوند.",
+          "url": "https://t.me/dlmehr/6894"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/anthropicai/status/2128932614069444731?a=2A9LooT75Gp2Hredwc0&s=52",
+          "url": "https://t.me/dlmehr/6884"
+        }
+      ]
+    },
+    {
+      "id": 6895,
+      "date": "2026-12-05T05:05:51+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/6895",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — Anthropic’s Jared Kaplan shared its pretraining loss curve, arguing that loss can help pace frontier AI but misses reinforcement-learning gains and is vulnerable to gaming.",
+          "url": "https://t.me/dlmehr/6884"
+        },
+        {
+          "title": "2 — Skirano introduced Juice-1, a model trained to work like a designer, claiming it outperforms Opus, Fable, Astra and Gemini 4 on the team’s own benchmark.",
+          "url": "https://t.me/dlmehr/6885"
+        },
+        {
+          "title": "3 — Alterra Labs reports post-training Qwen3.8-27B raised accuracy on multi-year clinical health-record tasks from 35.7% to 92.4%, at under two cents per task.",
+          "url": "https://t.me/dlmehr/6886"
+        },
+        {
+          "title": "4 — Martin Shkreli relayed an unverified claim that OpenAI disclosed a P=BQP result to intelligence officials, with a currently impractical algorithm and potential consequences for cryptography.",
+          "url": "https://t.me/dlmehr/6887"
+        },
+        {
+          "title": "5 — Will DePue says senior OpenAI sources denied having a proof of P=BQP, urging verification before accepting the circulating claim.",
+          "url": "https://t.me/dlmehr/6888"
+        },
+        {
+          "title": "6 — Yuchen Jin estimates training at 10^26 FLOPs would cost $157 million, with 76% spent on reinforcement learning, using stated GPU-cost and utilization assumptions.",
+          "url": "https://t.me/dlmehr/6889"
+        },
+        {
+          "title": "7 — The Kobeissi Letter reports Bitcoin fell below $42,000, nearly 20% down for the day, with $2 billion in leveraged positions liquidated in an hour.",
+          "url": "https://t.me/dlmehr/6890"
+        },
+        {
+          "title": "8 — Haider’s post attributes remarks to Fields Medalist Jacob Tsimerman describing anxiety over AI solving major mathematics problems and invoking the Riemann Hypothesis as a transformative milestone.",
+          "url": "https://t.me/dlmehr/6891"
+        },
+        {
+          "title": "9 — Researchers report Gaia BH27, a black hole of about 8.9 solar masses orbiting a magnetic white dwarf at 129 parsecs, as the nearest known black hole.",
+          "url": "https://t.me/dlmehr/6893"
+        },
+        {
+          "title": "10 — Google Research says its DuoDiscover-based code optimization uses parallel agents and local evaluators that score candidates 20–50 times faster, with independent milestone verification and checks on proxy accuracy.",
+          "url": "https://t.me/dlmehr/6894"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/anthropicai/status/2128932614069444731?a=2A9LooT75Gp2Hredwc0&s=52",
+          "url": "https://t.me/dlmehr/6884"
+        }
+      ]
+    },
     {
       "id": 6883,
       "date": "2026-12-04T05:08:37+00:00",
