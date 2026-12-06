@@ -1,6 +1,96 @@
 {
-  "updatedAt": "2026-12-05T14:19:35.625743+00:00",
+  "updatedAt": "2026-12-06T14:22:34.564360+00:00",
   "news": [
+    {
+      "id": 6904,
+      "date": "2026-12-06T05:08:53+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/6904",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — وب‌سایت InstaXiv می‌گوید مقاله‌های تازهٔ هوش مصنوعی در arXiv را رایگان، در قالب اسلایدهای ورق‌زدنیِ دو‌دقیقه‌ای توضیح می‌دهد.",
+          "url": "https://t.me/dlmehr/6897"
+        },
+        {
+          "title": "۲ — طبق ادعای پست، گوگل دیپ‌مایند با انتشار ۴۲ مخزن در گیت‌هاب، آثار ریاضی را در Lean 4 بازنویسی می‌کند و با هوش مصنوعی برای اثبات‌های معیوب مثال نقض می‌یابد و قضیه‌ها را اصلاح می‌کند.",
+          "url": "https://t.me/dlmehr/6898"
+        },
+        {
+          "title": "۳ — شرکت‌های Anthropic و OpenAI اعلام کردند مدل‌های منتشرنشده‌شان ضعف‌هایی در ریاضیات زیربنایی برخی رمزنگاری‌های اینترنت یافته‌اند که تهدید فوری عمومی نیست و استانداردهای پساکوانتومی NIST را درگیر نمی‌کند؛ این دو شرکت مهاجرت سامانه‌هایشان به رمزنگاری پساکوانتومی را به نیمهٔ نخست ۲۰۲۷ جلو انداخته‌اند.",
+          "url": "https://t.me/dlmehr/6899"
+        },
+        {
+          "title": "۴ — ویدئو: ۵۴. چه اتفاقی برای ریاضی افتاد؟",
+          "url": "https://t.me/dlmehr/6900"
+        },
+        {
+          "title": "۵ — نویسندهٔ پست مدعی است OpenSSH پس از هشدار NSA دربارهٔ تهدید هوش مصنوعی برای رمزنگاری، کلیدهای پیش‌فرض را بدون توضیح از ۲۵۶ به ۳۸۴ بیت تغییر داده و سپس پشتیبانی از کلیدهای مقاوم در برابر رایانه‌های کوانتومی را افزوده است.",
+          "url": "https://t.me/dlmehr/6901"
+        },
+        {
+          "title": "۶ — به ادعای پست، مدل Gemini 4 Neon با دسترسی به اینترنت، ۱۶ پردازندهٔ H100 و مهلت ۲۴ساعته، پس از ۲۵ آزمایش مدل زبانی ApexLM با معماری ترکیب متخصصان و ۵٫۳۸ میلیارد پارامتر را از صفر با ۳۷ میلیارد توکن آموزش داده و مقاله نوشته است؛ وزن‌ها، مقاله و گزارش کامل تعاملات عامل نیز منتشر شده‌اند.",
+          "url": "https://t.me/dlmehr/6902"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/makularia/status/2129153945922916801?a=ovsrwtrE2Y01qWS__ds&s=52",
+          "url": "https://t.me/dlmehr/6897"
+        }
+      ]
+    },
+    {
+      "id": 6903,
+      "date": "2026-12-06T05:06:22+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/6903",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — InstaXiv says it offers free, two-minute swipeable explanations of selected new AI research papers from arXiv.",
+          "url": "https://t.me/dlmehr/6897"
+        },
+        {
+          "title": "2 — The post claims Google DeepMind released 42 repositories auditing historical and modern mathematics papers in Lean 4, identifying faulty proofs with counterexamples and correcting theorems.",
+          "url": "https://t.me/dlmehr/6898"
+        },
+        {
+          "title": "3 — Anthropic and OpenAI say unreleased models found mathematical weaknesses in internet cryptography, posing no immediate public threat and leaving NIST post-quantum standards unaffected, and are accelerating their own migration to the first half of 2027.",
+          "url": "https://t.me/dlmehr/6899"
+        },
+        {
+          "title": "4 — Video: 54. What Happened to Math? (Persian).",
+          "url": "https://t.me/dlmehr/6900"
+        },
+        {
+          "title": "5 — A shared tweet claims OpenSSH switched default keys from 256 to 384 bits and added quantum-resistant key support around an NSA warning about AI threats to cryptography and a related Chrome announcement.",
+          "url": "https://t.me/dlmehr/6901"
+        },
+        {
+          "title": "6 — A shared tweet reports that Gemini 4 Neon, given 16 H100 GPUs, internet access and 24 hours, ran 25 experiments and trained ApexLM, a 5.38-billion-parameter mixture-of-experts model on 37 billion tokens, with weights, a research paper and interaction logs publicly released.",
+          "url": "https://t.me/dlmehr/6902"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/makularia/status/2129153945922916801?a=ovsrwtrE2Y01qWS__ds&s=52",
+          "url": "https://t.me/dlmehr/6897"
+        }
+      ]
+    },
     {
       "id": 6896,
       "date": "2026-12-05T05:08:03+00:00",
