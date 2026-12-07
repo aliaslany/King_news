@@ -1,6 +1,104 @@
 {
-  "updatedAt": "2026-12-06T14:22:34.564360+00:00",
+  "updatedAt": "2026-12-07T16:57:22.069232+00:00",
   "news": [
+    {
+      "id": 6913,
+      "date": "2026-12-07T05:07:51+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/6913",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — ساتیا نادلا می‌گوید ارزش اقتصادی هوش مصنوعی از انتخاب مدل متناسب با هر کار، سنجش نتایج واقعی و کاهش هزینه حاصل می‌شود، نه صرفاً استفاده از قوی‌ترین مدل.",
+          "url": "https://t.me/dlmehr/6905"
+        },
+        {
+          "title": "۲ — نویسندهٔ پست گزارش می‌دهد مدل وزن‌باز Ming-Image-0.2-Design-Layer با مجوز MIT را روی کارت RTX 3090 آزموده و تصاویر چندلایهٔ قابل‌ویرایش با خروجی PSD و بازسازی بخش‌های پنهان اشیا تولید کرده است.",
+          "url": "https://t.me/dlmehr/6906"
+        },
+        {
+          "title": "۳ — روهان پال به نقل از پژوهش متا می‌گوید در جست‌وجوی کد با مدل‌های زبانی، انتخاب مدل قوی‌تر از پیچیده‌ترکردن روش جست‌وجو مؤثرتر بوده و روش‌های تکاملی با هزینهٔ برابر برتری روشنی بر حلقهٔ سادهٔ حریصانه نداشته‌اند.",
+          "url": "https://t.me/dlmehr/6907"
+        },
+        {
+          "title": "۴ — تام یه نمودار ByHand را برای شناخت سازوکار درونی مدل Qwen4 معرفی کرده است.",
+          "url": "https://t.me/dlmehr/6908"
+        },
+        {
+          "title": "۵ — پژوهشگران می‌گویند حل‌گر عصبی NeDO با حدود ۱۱۰ هزار پارامتر و کمتر از دو ساعت آموزش روی یک پردازندهٔ گرافیکی متداول، به شبیه‌سازی پوشاک چندلایه و اجسام تغییرشکل‌پذیر تعمیم می‌یابد و در آزمایش‌ها از نفوذ سطوح در یکدیگر جلوگیری می‌کند.",
+          "url": "https://t.me/dlmehr/6909"
+        },
+        {
+          "title": "۶ — یوتیوب اعلام کرده حذف قطعات کاملاً ساخته‌شده با هوش مصنوعی از پرداخت‌های اشتراک موسیقی و عرضهٔ ابزار تشخیص تقلید صدای خوانندگان برای درخواست حذف را آغاز کرده و توصیهٔ آثار انسانی را در اولویت می‌گذارد.",
+          "url": "https://t.me/dlmehr/6910"
+        },
+        {
+          "title": "۷ — داریو آمودی با توقف یک‌جانبهٔ آنتروپیک یا صنعت هوش مصنوعی آمریکا مخالف است، اما از توقف جهانیِ قابل‌راستی‌آزمایی با مشارکت چین حمایت می‌کند و کاهش هماهنگ سرعت توسعه از طریق مقررات، کنترل صادرات تراشه و امنیت آزمایشگاه‌ها را واقع‌بینانه‌تر می‌داند.",
+          "url": "https://t.me/dlmehr/6911"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/satyanadella/status/2129601701812592963?a=uSJqY0ftA8xnq7FdZHk&s=52",
+          "url": "https://t.me/dlmehr/6905"
+        }
+      ]
+    },
+    {
+      "id": 6912,
+      "date": "2026-12-07T05:05:47+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/6912",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — Satya Nadella argues that AI progress requires both building more capable intelligence safely and making its practical economic benefits broadly accessible at lower cost.",
+          "url": "https://t.me/dlmehr/6905"
+        },
+        {
+          "title": "2 — A tester reports running the MIT-licensed Ming-Image-0.2-Design-Layer model on a single RTX 3090 to produce editable RGBA layers and PSDs, including reconstructed details behind foreground objects.",
+          "url": "https://t.me/dlmehr/6906"
+        },
+        {
+          "title": "3 — Rohan Paul reports that a Meta study of LLM program search found stronger models mattered more than elaborate search methods, with evolutionary approaches showing no clear advantage over a simple greedy loop at equal cost.",
+          "url": "https://t.me/dlmehr/6907"
+        },
+        {
+          "title": "4 — Prof. Tom Yeh shares a ByHand diagram intended to explain Qwen4's inner workings.",
+          "url": "https://t.me/dlmehr/6908"
+        },
+        {
+          "title": "5 — NeDO's researchers describe a 110,000-parameter learned physics solver that trains in under two hours on one commodity GPU and generalizes from single-layer garments to diverse deformable simulations while maintaining penetration-free contact in their tests.",
+          "url": "https://t.me/dlmehr/6909"
+        },
+        {
+          "title": "6 — YouTube says it is excluding fully AI-generated music from subscription payouts, rolling out singing-voice imitation detection for participating artists, and reducing recommendations of low-quality AI tracks.",
+          "url": "https://t.me/dlmehr/6910"
+        },
+        {
+          "title": "7 — Dario Amodei rejects unilateral AI pauses but supports a verifiable global pause including China, while arguing that regulation, export controls and stronger lab security could more realistically buy extra time for safety research.",
+          "url": "https://t.me/dlmehr/6911"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/satyanadella/status/2129601701812592963?a=uSJqY0ftA8xnq7FdZHk&s=52",
+          "url": "https://t.me/dlmehr/6905"
+        }
+      ]
+    },
     {
       "id": 6904,
       "date": "2026-12-06T05:08:53+00:00",
