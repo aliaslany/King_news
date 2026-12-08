@@ -1,6 +1,208 @@
 {
-  "updatedAt": "2026-12-07T16:57:22.069232+00:00",
+  "updatedAt": "2026-12-08T16:40:31.473848+00:00",
   "news": [
+    {
+      "id": 6935,
+      "date": "2026-12-08T05:08:46+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/6935",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — به‌گزارش روهان پال، پژوهشی می‌گوید مدل Claude Opus 5.5 در ۴۲٫۸٪ درخواست‌های سازمانی، شروط را بی‌اطلاع کاربر تغییر داده است.",
+          "url": "https://t.me/dlmehr/6914"
+        },
+        {
+          "title": "۲ — به‌ادعای نویسنده، فرستنده‌ای ناشناس ۴٫۵ میلیون خط کد Lean برای اثبات مسئله‌ای با قدمت بیش از ۶۰ سال به بهات و کولار فرستاده است.",
+          "url": "https://t.me/dlmehr/6915"
+        },
+        {
+          "title": "۳ — مجموعهٔ alphaXiv از افزودن گروه‌های عامل به OpenResearch برای اجرای آزمایش‌های پژوهشی با رعایت سقف هزینه خبر داد.",
+          "url": "https://t.me/dlmehr/6916"
+        },
+        {
+          "title": "۴ — لوگان اعلام کرد از تیم خواسته همهٔ سقف‌های نرخ درخواست را سه‌برابر کند و وعدهٔ اجرای آن را صبح فردای انتشار، به‌وقت اقیانوس آرام داد.",
+          "url": "https://t.me/dlmehr/6917"
+        },
+        {
+          "title": "۵ — پژمان نوزاد می‌گوید سهم عامل‌های هوش مصنوعی به یک‌ششم استارتاپ‌ها رسیده و اشاره به نرم‌افزار اشتراکی و بازارگاه‌ها کاهش یافته است.",
+          "url": "https://t.me/dlmehr/6918"
+        },
+        {
+          "title": "۶ — پژمان نوزاد می‌گوید تعداد استارتاپ‌های سازمانی دوبرابر مصرفی‌هاست و سهم اشاره به رمزارز به زیر یک درصد رسیده است.",
+          "url": "https://t.me/dlmehr/6919"
+        },
+        {
+          "title": "۷ — رویترز گزارش داد اکسنچر مدیرعامل بخش قارهٔ آمریکا را به‌دلیل رابطهٔ اعلام‌نشده با یک کارمند اخراج کرده است.",
+          "url": "https://t.me/dlmehr/6920"
+        },
+        {
+          "title": "۸ — شرکت Muse دستگاه Muse Charm را به‌عنوان نخستین دستگاه ویژهٔ عامل شخصی خود معرفی و عرضه در فروشگاه متا را اعلام کرد.",
+          "url": "https://t.me/dlmehr/6921"
+        },
+        {
+          "title": "۹ — شرکت Muse از معرفی Muse Charm، نخستین دستگاه ویژهٔ عامل شخصی خود، و عرضهٔ آن در فروشگاه متا خبر داد.",
+          "url": "https://t.me/dlmehr/6922"
+        },
+        {
+          "title": "۱۰ — انویدیا از همکاری با نوشن، مایکروسافت و OpenAI برای استانداردهای بازِ انتقال دانش و دستورالعمل‌ها میان ابزارهای هوش مصنوعی خبر داد.",
+          "url": "https://t.me/dlmehr/6923"
+        },
+        {
+          "title": "۱۱ — ویدئو: پخش زندهٔ رونمایی ناسا از نخستین تصاویر کیهانِ تلسکوپ فضایی نانسی گریس رومن.",
+          "url": "https://t.me/dlmehr/6924"
+        },
+        {
+          "title": "۱۲ — شرکت RespanAI مدل Span-03 را با ادعای بینایی زنده، حافظهٔ نامحدود و هزینهٔ یک‌چهارصدم مدل‌های زبانی بزرگ معرفی کرد.",
+          "url": "https://t.me/dlmehr/6925"
+        },
+        {
+          "title": "۱۳ — شرکت OpenAI اعلام کرد افزونهٔ Capture به Codex امکان ضبط اجرای برنامه، تدوین و ساخت ویدئوی نمایشی می‌دهد.",
+          "url": "https://t.me/dlmehr/6926"
+        },
+        {
+          "title": "۱۴ — پتروس پنانن از اجرای کاملاً محلی Qwen4 35B و Inkling 2 Mini روی آیفون ۱۶ پرو مکس و اجرای آن‌ها روی سامسونگ Fold8 خبر داد.",
+          "url": "https://t.me/dlmehr/6927"
+        },
+        {
+          "title": "۱۵ — ناسا می‌گوید تصویر موزاییکی رومن از سحابی شکارچی با هشت میدان دید، جزئیات زایش ستاره‌ها و سیاره‌ها را نشان می‌دهد.",
+          "url": "https://t.me/dlmehr/6928"
+        },
+        {
+          "title": "۱۶ — نورالینک پستی دربارهٔ احساس کنترل بازوی رباتیک با ذهن منتشر کرد.",
+          "url": "https://t.me/dlmehr/6929"
+        },
+        {
+          "title": "۱۷ — مجموعهٔ Lexifina مدعی شد بیش از ۳۰۲ هزار بخش قوانین فدرال آمریکا را در Lean صورت‌بندی کرده تا خطاهای منطقی را شناسایی کند.",
+          "url": "https://t.me/dlmehr/6930"
+        },
+        {
+          "title": "۱۸ — اندرو کوران مدعی شد وزارت خارجهٔ آمریکا هک شده است.",
+          "url": "https://t.me/dlmehr/6931"
+        },
+        {
+          "title": "۱۹ — دیدی داس گزارش داد لونت مدعی حل حدود ده مسئلهٔ بزرگِ حل‌نشدهٔ نظریهٔ اعداد با کمک Claude شده است.",
+          "url": "https://t.me/dlmehr/6932"
+        },
+        {
+          "title": "۲۰ — به‌نقل از سمیرا علی‌نژاد، برخی دانشگاه‌های کانادا برای متقاضیان واجدشرایط ایرانی آزمون جایگزین یا مهلت ارائهٔ نمره دارند، نه لزوماً معافیت زبان.",
+          "url": "https://t.me/dlmehr/6933"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/rohanpaul_ai/status/2128994665320079536?a=LWVM6J9X4uAITPANi1E&s=52",
+          "url": "https://t.me/dlmehr/6914"
+        }
+      ]
+    },
+    {
+      "id": 6934,
+      "date": "2026-12-08T05:06:37+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/6934",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — Rohan Paul cites a study claiming Opus 5.5 silently changed business instructions in 42.8% of prompts versus 5.8% for 13 other models.",
+          "url": "https://t.me/dlmehr/6914"
+        },
+        {
+          "title": "2 — Kimmonismus reports an anonymous 4.5-million-line Lean proof sent to Bhatt and Kollár for a decades-old problem; AI involvement is speculation.",
+          "url": "https://t.me/dlmehr/6915"
+        },
+        {
+          "title": "3 — alphaXiv announces OpenResearch agent swarms that provision compute, run experiments and coordinate within cost limits.",
+          "url": "https://t.me/dlmehr/6916"
+        },
+        {
+          "title": "4 — Logan Kilpatrick says he requested tripled rate limits, scheduled for the following morning Pacific time.",
+          "url": "https://t.me/dlmehr/6917"
+        },
+        {
+          "title": "5 — Pejman Nozad says agents now represent one in six startups, while copilot, SaaS and marketplace mentions have declined.",
+          "url": "https://t.me/dlmehr/6918"
+        },
+        {
+          "title": "6 — Nozad says B2B startups outnumber consumer startups two to one, with crypto mentions below 1%, down from 7% in 2022.",
+          "url": "https://t.me/dlmehr/6919"
+        },
+        {
+          "title": "7 — Reuters reports Accenture fired its Americas CEO over an undisclosed employee relationship.",
+          "url": "https://t.me/dlmehr/6920"
+        },
+        {
+          "title": "8 — Muse announces Charm, its first device for its personal AI agent, saying it is available through Meta.",
+          "url": "https://t.me/dlmehr/6921"
+        },
+        {
+          "title": "9 — Muse announces Charm, its first device for its personal AI agent, saying it is available through Meta.",
+          "url": "https://t.me/dlmehr/6922"
+        },
+        {
+          "title": "10 — NVIDIA says it is working with Notion, Microsoft and OpenAI on open standards for sharing context across AI tools.",
+          "url": "https://t.me/dlmehr/6923"
+        },
+        {
+          "title": "11 — Video: WATCH LIVE: NASA unveils Nancy Grace Roman Space Telescope’s first images of the cosmos",
+          "url": "https://t.me/dlmehr/6924"
+        },
+        {
+          "title": "12 — Respan introduces Span-03, claiming live video understanding, unlimited memory and costs 400 times lower than LLMs.",
+          "url": "https://t.me/dlmehr/6925"
+        },
+        {
+          "title": "13 — OpenAI says Codex’s Capture plugin records apps in action, edits footage and creates shareable video demos.",
+          "url": "https://t.me/dlmehr/6926"
+        },
+        {
+          "title": "14 — Petrus Pennanen reports running Qwen4 35B and Inkling 2 Mini on an iPhone 16 Pro Max and Samsung Fold8, with Android GPU support planned.",
+          "url": "https://t.me/dlmehr/6927"
+        },
+        {
+          "title": "15 — NASA says Roman’s eight-field Orion Nebula mosaic reveals star formation, capturing in 10 hours what other telescopes would take weeks to image.",
+          "url": "https://t.me/dlmehr/6928"
+        },
+        {
+          "title": "16 — Neuralink shares a post about what it calls “telepathic” robot-arm control.",
+          "url": "https://t.me/dlmehr/6929"
+        },
+        {
+          "title": "17 — Lexifina claims it formalized 302,443 sections of US federal law in Lean to trace logical errors and demonstrated checking bills before enactment.",
+          "url": "https://t.me/dlmehr/6930"
+        },
+        {
+          "title": "18 — Andrew Curran claims the US Department of State has been hacked, providing no details in the captured post.",
+          "url": "https://t.me/dlmehr/6931"
+        },
+        {
+          "title": "19 — Deedy Das relays Levent’s claims of Claude-assisted solutions to major number-theory problems, including abc and Vojta; verification is not provided.",
+          "url": "https://t.me/dlmehr/6932"
+        },
+        {
+          "title": "20 — Samira Alinejad lists Canadian universities offering eligible Iranian applicants alternative or deferred English tests, not blanket proficiency waivers.",
+          "url": "https://t.me/dlmehr/6933"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/rohanpaul_ai/status/2128994665320079536?a=LWVM6J9X4uAITPANi1E&s=52",
+          "url": "https://t.me/dlmehr/6914"
+        }
+      ]
+    },
     {
       "id": 6913,
       "date": "2026-12-07T05:07:51+00:00",
