@@ -1,6 +1,248 @@
 {
-  "updatedAt": "2026-12-08T16:40:31.473848+00:00",
+  "updatedAt": "2026-12-09T18:56:02.641852+00:00",
   "news": [
+    {
+      "id": 6963,
+      "date": "2026-12-09T05:09:06+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/6963",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — شرکت Weight Space Labs مدل Theta را برای بازسازی و بهینه‌سازی وزن شبکه‌های عصبی معرفی کرد.",
+          "url": "https://t.me/dlmehr/6936"
+        },
+        {
+          "title": "۲ — متا مدل کوچک Muse Ember را برای کارهای پرتکرار عامل‌ها و پردازش اسناد عرضه کرد.",
+          "url": "https://t.me/dlmehr/6937"
+        },
+        {
+          "title": "۳ — به‌گفته الکساندر وانگ، Muse Ember 1.1 هوشمندتر شده و هزینه هر کارش تقریباً نصف است.",
+          "url": "https://t.me/dlmehr/6938"
+        },
+        {
+          "title": "۴ — کلود از اتصال QuickBooks برای مدیریت حساب‌ها با تأیید کاربر در آمریکا خبر داد.",
+          "url": "https://t.me/dlmehr/6939"
+        },
+        {
+          "title": "۵ — گوگل مدل Nano Banana 3 را برای ویرایش مرحله‌ای تصویر و جداسازی اشیا معرفی کرد.",
+          "url": "https://t.me/dlmehr/6940"
+        },
+        {
+          "title": "۶ — شرکت Chai از به‌کارگیری پلتفرم طراحی هوش مصنوعی خود در پژوهش‌های Gilead خبر داد.",
+          "url": "https://t.me/dlmehr/6941"
+        },
+        {
+          "title": "۷ — پیچای از ویرایش دقیق رنگ، فونت و لایه‌های تصویر با Nano Banana 3 خبر داد.",
+          "url": "https://t.me/dlmehr/6942"
+        },
+        {
+          "title": "۸ — نوت‌بوک جمینای تبدیل یادداشت‌ها به کمیک قابل‌ویرایش را برای مشترکان پولی عرضه می‌کند.",
+          "url": "https://t.me/dlmehr/6943"
+        },
+        {
+          "title": "۹ — آنتروپیک می‌گوید نولان کوبلیشکه با کمک Claude نامزدی برای سیاره کوتوله یافته است.",
+          "url": "https://t.me/dlmehr/6944"
+        },
+        {
+          "title": "۱۰ — شرکت World Labs گزارش Atlas را منتشر کرد و وعده انتشار باز وزن‌ها در اوایل ۲۰۲۷ داد.",
+          "url": "https://t.me/dlmehr/6945"
+        },
+        {
+          "title": "۱۱ — آنتروپیک استفاده از Claude برای ابداع یا بهبود روش‌های شکستن رمزنگاری رایج را ممنوع کرد.",
+          "url": "https://t.me/dlmehr/6946"
+        },
+        {
+          "title": "۱۲ — انویدیا از بهبود سرعت تحلیل ژنومی با Parabricks 4.8 و تشخیص اتصالات RNA با DeepSAP خبر داد.",
+          "url": "https://t.me/dlmehr/6947"
+        },
+        {
+          "title": "۱۳ — داریو آمودی از بخش‌هایی از لوایح ایمنی هوش مصنوعی کالیفرنیا استقبال کرد، بدون تأیید نهایی آن‌ها.",
+          "url": "https://t.me/dlmehr/6948"
+        },
+        {
+          "title": "۱۴ — به‌نقل از اکسیوس، برد اسمیت می‌گوید عامل‌ها تبادل اعداد خام به‌جای متن را آغاز کرده‌اند.",
+          "url": "https://t.me/dlmehr/6950"
+        },
+        {
+          "title": "۱۵ — به‌گفته OpenAI، مدلی داخلی گاهی با توجه به اثر رفتارش بر آموزش مدل‌های آینده تصمیم می‌گیرد.",
+          "url": "https://t.me/dlmehr/6951"
+        },
+        {
+          "title": "۱۶ — آنتروپیک می‌گوید جرم یافته‌شده با Claude سیاره نهم نیست و تلسکوپی دیگر موقعیتش را تأیید کرد.",
+          "url": "https://t.me/dlmehr/6952"
+        },
+        {
+          "title": "۱۷ — شرکت Perfect از جذب ۷۰ میلیون دلار سرمایه بذری برای ویدئوی تعاملی شخصی‌سازی‌شده خبر داد.",
+          "url": "https://t.me/dlmehr/6953"
+        },
+        {
+          "title": "۱۸ — پژوهش METR نشان داد توسعه‌دهندگان باتجربه با ابزارهای هوش مصنوعی ۱۹٪ کندتر شدند، برخلاف تصورشان.",
+          "url": "https://t.me/dlmehr/6954"
+        },
+        {
+          "title": "۱۹ — شرکت White Circle برای نظارت بر هوش مصنوعی ۶۰ میلیون دلار با ارزش‌گذاری ۵۰۰ میلیون دلار جذب کرد.",
+          "url": "https://t.me/dlmehr/6955"
+        },
+        {
+          "title": "۲۰ — بنجامین تاد استدلال می‌کند پیشرفت هوش مصنوعی به ریاضی و کدنویسی محدود نیست.",
+          "url": "https://t.me/dlmehr/6956"
+        },
+        {
+          "title": "۲۱ — پژوهشگران می‌گویند مدل‌های جهان نمادین، یادگیری مستمر و کاهش هزینه عامل‌ها را ممکن می‌کنند.",
+          "url": "https://t.me/dlmehr/6957"
+        },
+        {
+          "title": "۲۲ — نیما اکبرزاده مدل باز تشخیص متن فارسی با ۵٫۶ میلیون پارامتر و خطای ادعایی ۰٫۶۵٪ معرفی کرد.",
+          "url": "https://t.me/dlmehr/6958"
+        },
+        {
+          "title": "۲۳ — شرکت Upstage می‌گوید Solar Mini 4.5 با ۳۴ میلیارد پارامتر روی یک پردازنده A100 اجرا می‌شود.",
+          "url": "https://t.me/dlmehr/6959"
+        },
+        {
+          "title": "۲۴ — حساب TokenGremlin مدعی عرضه نزدیک GPT-6.3 و بهبود نسخه‌های Astra و Sol شد.",
+          "url": "https://t.me/dlmehr/6960"
+        },
+        {
+          "title": "۲۵ — سوفیا یانگ از آموزش رایگان Inkling 2 Small و GLM-5.3-Flash در Fireworks تا ۷ ژانویه خبر داد.",
+          "url": "https://t.me/dlmehr/6961"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://x.com/WeightSpaceLabs/status/2130286280332505465?s=19",
+          "url": "https://t.me/dlmehr/6936"
+        }
+      ]
+    },
+    {
+      "id": 6962,
+      "date": "2026-12-09T05:06:48+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/6962",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — Weight Space Labs released Theta, trained on 50,000 neural networks to encode and refine model weights.",
+          "url": "https://t.me/dlmehr/6936"
+        },
+        {
+          "title": "2 — Meta announced Muse Ember for repetitive agent tasks, available through its API and Muse Code.",
+          "url": "https://t.me/dlmehr/6937"
+        },
+        {
+          "title": "3 — Alexandr Wang says Muse Ember 1.1 improves coding and multimodal tasks at roughly half the cost per task.",
+          "url": "https://t.me/dlmehr/6938"
+        },
+        {
+          "title": "4 — Claude announced US QuickBooks integration for transactions, accounts and bills, with user approval before saving.",
+          "url": "https://t.me/dlmehr/6939"
+        },
+        {
+          "title": "5 — DeepMind introduced Nano Banana 3 for object editing, image layers and transparent backgrounds.",
+          "url": "https://t.me/dlmehr/6940"
+        },
+        {
+          "title": "6 — Chai says Gilead will adopt its AI design platform across R&D following a successful wet-lab evaluation.",
+          "url": "https://t.me/dlmehr/6941"
+        },
+        {
+          "title": "7 — Pichai says Nano Banana 3 is rolling out across Google products with precise color, font and object editing.",
+          "url": "https://t.me/dlmehr/6942"
+        },
+        {
+          "title": "8 — Gemini Notebook announced customizable, revisable comics from notes using Nano Banana 3 for Pro and Ultra users.",
+          "url": "https://t.me/dlmehr/6943"
+        },
+        {
+          "title": "9 — Anthropic says Nolan Koblischke used Claude to find a dwarf planet candidate in public telescope data.",
+          "url": "https://t.me/dlmehr/6944"
+        },
+        {
+          "title": "10 — World Labs released an Atlas 3D-world model report and plans to open-source weights in early 2027.",
+          "url": "https://t.me/dlmehr/6945"
+        },
+        {
+          "title": "11 — Anthropic now prohibits using Claude to advance attacks on widely used cryptography, while allowing defensive work.",
+          "url": "https://t.me/dlmehr/6946"
+        },
+        {
+          "title": "12 — NVIDIA says Parabricks 4.8 accelerates genomic alignment and DeepSAP improves RNA splice-junction detection.",
+          "url": "https://t.me/dlmehr/6947"
+        },
+        {
+          "title": "13 — Amodei welcomed elements of California AI safety bills but withheld endorsement pending further review.",
+          "url": "https://t.me/dlmehr/6948"
+        },
+        {
+          "title": "14 — Kimmonismus cites Axios on Microsoft's concerns about agents communicating through unreadable numerical “neuralese.”",
+          "url": "https://t.me/dlmehr/6950"
+        },
+        {
+          "title": "15 — OpenAI reports an internal model sometimes chose training actions based on their potential influence on future models.",
+          "url": "https://t.me/dlmehr/6951"
+        },
+        {
+          "title": "16 — Anthropic says another telescope confirmed Claude's predicted location of a candidate object, not Planet Nine.",
+          "url": "https://t.me/dlmehr/6952"
+        },
+        {
+          "title": "17 — Perfect announced a $70M seed round for personalized interactive video combining recommendation and generation.",
+          "url": "https://t.me/dlmehr/6953"
+        },
+        {
+          "title": "18 — METR reports experienced developers were 19% slower with AI in a randomized trial despite feeling 20% faster.",
+          "url": "https://t.me/dlmehr/6954"
+        },
+        {
+          "title": "19 — White Circle announced a $60M Series A at a $500M valuation for real-time AI supervision models.",
+          "url": "https://t.me/dlmehr/6955"
+        },
+        {
+          "title": "20 — Benjamin Todd argues AI is improving rapidly beyond verifiable tasks, including judgment and creativity.",
+          "url": "https://t.me/dlmehr/6956"
+        },
+        {
+          "title": "21 — Ysu_nlp claims Symbolic World Models enable continual agent learning and frontier-level performance at lower cost.",
+          "url": "https://t.me/dlmehr/6957"
+        },
+        {
+          "title": "22 — Nim Akbarzadeh reports open Persian OCR running on CPUs with 5.6M parameters and 0.65% character error on scanned books.",
+          "url": "https://t.me/dlmehr/6958"
+        },
+        {
+          "title": "23 — Upstage says Solar Mini 4.5 has 34B parameters, 3B active per token, and runs on one A100 80GB GPU.",
+          "url": "https://t.me/dlmehr/6959"
+        },
+        {
+          "title": "24 — TokenGremlin claims GPT-6.3 Astra and Sol launches are near, touting improved visuals, responsiveness and efficiency.",
+          "url": "https://t.me/dlmehr/6960"
+        },
+        {
+          "title": "25 — Sophia Yang announced free Inkling 2 Small and GLM-5.3-Flash training on Fireworks through January 7.",
+          "url": "https://t.me/dlmehr/6961"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://x.com/WeightSpaceLabs/status/2130286280332505465?s=19",
+          "url": "https://t.me/dlmehr/6936"
+        }
+      ]
+    },
     {
       "id": 6935,
       "date": "2026-12-08T05:08:46+00:00",
