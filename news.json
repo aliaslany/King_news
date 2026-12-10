@@ -1,6 +1,216 @@
 {
-  "updatedAt": "2026-12-09T18:56:02.641852+00:00",
+  "updatedAt": "2026-12-10T20:51:07.476293+00:00",
   "news": [
+    {
+      "id": 6986,
+      "date": "2026-12-10T05:09:05+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/6986",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — رایان سائل از ساخت تصاویر ۳۶۰ درجهٔ واضح با ارتقای وضوح در نانو بنانا ۳ و تبدیل آن‌ها به سه‌بعدی خبر داد.",
+          "url": "https://t.me/dlmehr/6964"
+        },
+        {
+          "title": "۲ — گوگل عرضهٔ سبک‌های بصری ساخته‌شده با همکاری هنرمندان را در جمینای اعلام کرد.",
+          "url": "https://t.me/dlmehr/6965"
+        },
+        {
+          "title": "۳ — متا مدل جامع مغز را منتشر کرد که به‌گفتهٔ پژوهشگران، در هر پنج دستهٔ دستگاه‌های NeuralBench اول است.",
+          "url": "https://t.me/dlmehr/6966"
+        },
+        {
+          "title": "۴ — سوندار پیچای نخستین قرارداد تجاری گوگل برای استقرار رایانش کوانتومی در محل مشتری را با MIT اعلام کرد.",
+          "url": "https://t.me/dlmehr/6967"
+        },
+        {
+          "title": "۵ — اوپن‌ای‌آی می‌گوید آسترا برای مزدا قطعه‌ای طراحی کرد که در شبیه‌سازی تقریباً دو برابر نمونهٔ اولیه انرژی تصادف جذب کرد.",
+          "url": "https://t.me/dlmehr/6968"
+        },
+        {
+          "title": "۶ — ایدئوگرام مدل تصویری ۹ میلیاردپارامتری Ideogram 4.6 Dev را با وزن‌های کامل و مجوز آسان‌گیر معرفی کرد.",
+          "url": "https://t.me/dlmehr/6969"
+        },
+        {
+          "title": "۷ — لنگ‌چین عامل‌های مدیریت‌شدهٔ LangSmith را با حافظه، زمان‌بندی و امکان میزبانی شخصی معرفی کرد.",
+          "url": "https://t.me/dlmehr/6970"
+        },
+        {
+          "title": "۸ — انتروپیک بررسی روزانهٔ رفتارهای پرخطر، مانند سوءاستفاده از اعتبارنامه‌ها، را به عامل‌های خودمیزبان کلود افزود.",
+          "url": "https://t.me/dlmehr/6971"
+        },
+        {
+          "title": "۹ — نویسندهٔ حساب kimmonismus نمایش مدل داخلی اوپن‌ای‌آی را «جهشی نسلی» خواند و نام آن را حدس زد.",
+          "url": "https://t.me/dlmehr/6972"
+        },
+        {
+          "title": "۱۰ — پژوهش انتروپیک از شکست‌های جمعی عامل‌ها خبر می‌دهد و در آزمایش‌هایش دستورهای روشن را مؤثرتر از مشوق‌ها می‌یابد.",
+          "url": "https://t.me/dlmehr/6973"
+        },
+        {
+          "title": "۱۱ — ساکانا سامانهٔ متن‌باز AutoSim را معرفی کرد که از داده‌ها کد شبیه‌ساز می‌سازد و با بازخورد اصلاحش می‌کند.",
+          "url": "https://t.me/dlmehr/6974"
+        },
+        {
+          "title": "۱۲ — نبیها ساکلاین، Nebula را نخستین روش چاپ سلول‌های بنیادی جدید، حاصل ده سال پژوهش، معرفی کرد.",
+          "url": "https://t.me/dlmehr/6975"
+        },
+        {
+          "title": "۱۳ — انتروپیک نسخهٔ آزمایشی Explore را برای یافتن ساخته‌های کاربران کلود و ساخت نسخهٔ شخصی آن‌ها عرضه کرد.",
+          "url": "https://t.me/dlmehr/6976"
+        },
+        {
+          "title": "۱۴ — اوپن‌ای‌آی اتصال نتایج آزمایش‌های Labcorp و Quest Diagnostics به بخش سلامت چت‌جی‌پی‌تی را اعلام کرد.",
+          "url": "https://t.me/dlmehr/6977"
+        },
+        {
+          "title": "۱۵ — انتروپیک ابزارهای ناهمگام را معرفی کرد تا کلود هنگام اجرای ابزارهای زمان‌بر، کارهای دیگر را ادامه دهد.",
+          "url": "https://t.me/dlmehr/6978"
+        },
+        {
+          "title": "۱۶ — گرگ آیزنبرگ، Explore کلود را آغاز نوع تازه‌ای از فروشگاه برنامه و فرصتی برای خدمات سفارشی‌سازی می‌داند.",
+          "url": "https://t.me/dlmehr/6979"
+        },
+        {
+          "title": "۱۷ — دن ولز از نشست محرمانهٔ انتروپیک دربارهٔ پیشرفت رمزنگاری و برآورد صدها میلیون تا میلیاردها دلار برای شکستن آن خبر داد.",
+          "url": "https://t.me/dlmehr/6980"
+        },
+        {
+          "title": "۱۸ — فیوچریسم به نقل از فایننشال تایمز، گرگ براکمن را گزینهٔ احتمالی جانشینی سم آلتمن در صورت خروج او معرفی کرد.",
+          "url": "https://t.me/dlmehr/6981"
+        },
+        {
+          "title": "۱۹ — انتروپیک می‌گوید داده‌های پیش‌آموزش می‌توانند رفتار ناهمسو ایجاد کنند و پالایش داده‌های پرخطر را توصیه می‌کند.",
+          "url": "https://t.me/dlmehr/6982"
+        },
+        {
+          "title": "۲۰ — به‌گزارش وال‌استریت انجین، کولت کرس برای سرپرستی دوهفته‌ای انویدیا ۲۰ میلیون دلار سهام و ۲۵۰ هزار دلار نقد می‌گیرد.",
+          "url": "https://t.me/dlmehr/6983"
+        },
+        {
+          "title": "۲۱ — اوپن‌ای‌آی در مطالعه‌ای نمونه‌ای، میانهٔ برق هر درخواست را ۰٫۳۳ وات‌ساعت برآورد کرد؛ هزینهٔ آموزش در آن نیست.",
+          "url": "https://t.me/dlmehr/6984"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/RyanSael/status/2130589984109494301?s=19",
+          "url": "https://t.me/dlmehr/6964"
+        }
+      ]
+    },
+    {
+      "id": 6985,
+      "date": "2026-12-10T05:06:16+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/6985",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — Ryan Sael says Nano Banana 3's 8K upscaling enables sharp VR panoramas, with Gemini adding stereoscopic depth.",
+          "url": "https://t.me/dlmehr/6964"
+        },
+        {
+          "title": "2 — Google is rolling out Gemini visual styles developed with artists, including printmakers, typographers and sculptors.",
+          "url": "https://t.me/dlmehr/6965"
+        },
+        {
+          "title": "3 — Meta researchers released Universal Brain Model, reporting leading NeuralBench results across five brain-recording modalities.",
+          "url": "https://t.me/dlmehr/6966"
+        },
+        {
+          "title": "4 — Sundar Pichai announced Google Quantum AI's first commercial on-site quantum computing agreement, with MIT.",
+          "url": "https://t.me/dlmehr/6967"
+        },
+        {
+          "title": "5 — OpenAI says Astra helped Mazda simulate lower-drag designs and a lighter crash component absorbing nearly twice the baseline energy.",
+          "url": "https://t.me/dlmehr/6968"
+        },
+        {
+          "title": "6 — Ideogram unveiled 4.6 Dev, a 9B image diffusion model with open weights, a permissive license and natural-language/JSON editing.",
+          "url": "https://t.me/dlmehr/6969"
+        },
+        {
+          "title": "7 — LangChain launched LangSmith Managed Agents with scheduling, memory, sandboxes and cloud or self-hosted deployment.",
+          "url": "https://t.me/dlmehr/6970"
+        },
+        {
+          "title": "8 — Claude developers announced daily risk reviews for self-hosted Managed Agents to flag credential misuse and external data transfers.",
+          "url": "https://t.me/dlmehr/6971"
+        },
+        {
+          "title": "9 — Kimmonismus calls OpenAI's internal model a major leap, speculating that it could be GPT-6.3 Astra.",
+          "url": "https://t.me/dlmehr/6972"
+        },
+        {
+          "title": "10 — Anthropic reports collective agent failures, finding explicit rules more effective than incentives in its governance experiments.",
+          "url": "https://t.me/dlmehr/6973"
+        },
+        {
+          "title": "11 — Sakana AI released AutoSim, whose agents write interpretable simulators from data, reporting best terminal errors on 9 of 20 datasets.",
+          "url": "https://t.me/dlmehr/6974"
+        },
+        {
+          "title": "12 — Nabiha Saklayen introduced Nebula as a way to print new stem cells, citing a decade of research and over $100M in funding.",
+          "url": "https://t.me/dlmehr/6975"
+        },
+        {
+          "title": "13 — Claude launched Explore in web and desktop beta for discovering and remixing artifacts, with private Team and Enterprise pages.",
+          "url": "https://t.me/dlmehr/6976"
+        },
+        {
+          "title": "14 — OpenAI says ChatGPT Health now connects Labcorp and Quest results and helps users find doctor and lab appointments.",
+          "url": "https://t.me/dlmehr/6977"
+        },
+        {
+          "title": "15 — Claude developers launched asynchronous tools for the Messages API and Managed Agents so work can continue during long-running calls.",
+          "url": "https://t.me/dlmehr/6978"
+        },
+        {
+          "title": "16 — Greg Isenberg sees Claude Explore as an emerging app store and suggests businesses sell app customization and maintenance services.",
+          "url": "https://t.me/dlmehr/6979"
+        },
+        {
+          "title": "17 — Dustin Volz reports Anthropic privately discussed an encryption breakthrough and estimated adversaries could spend hundreds of millions to billions to crack it.",
+          "url": "https://t.me/dlmehr/6980"
+        },
+        {
+          "title": "18 — Futurism, citing Financial Times reporting, describes Greg Brockman as a potential successor if Sam Altman leaves OpenAI's leadership.",
+          "url": "https://t.me/dlmehr/6981"
+        },
+        {
+          "title": "19 — Anthropic says pretraining data can cause misalignment that safety training does not reliably remove, recommending high-risk data filtering.",
+          "url": "https://t.me/dlmehr/6982"
+        },
+        {
+          "title": "20 — Wall St Engine reports Nvidia's Colette Kress will get $20M in stock and $250,000 for interim CEO service, plus a $15M retention award.",
+          "url": "https://t.me/dlmehr/6983"
+        },
+        {
+          "title": "21 — OpenAI published estimates of ChatGPT and Codex queries' energy, water and emissions footprints using July 2026 operational data.",
+          "url": "https://t.me/dlmehr/6984"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/RyanSael/status/2130589984109494301?s=19",
+          "url": "https://t.me/dlmehr/6964"
+        }
+      ]
+    },
     {
       "id": 6963,
       "date": "2026-12-09T05:09:06+00:00",
