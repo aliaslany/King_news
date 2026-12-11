@@ -1,6 +1,192 @@
 {
-  "updatedAt": "2026-12-10T20:51:07.476293+00:00",
+  "updatedAt": "2026-12-11T21:56:18.187323+00:00",
   "news": [
+    {
+      "id": 7006,
+      "date": "2026-12-11T05:08:10+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7006",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — به‌گفتهٔ rpinho_sci، مدل Gemini در ۴۴ دقیقه ۱۲۸ جرم متحرک ثبت‌نشده، شامل ۳۰ نامزد فرانپتونی، در داده‌های تلسکوپ رومن یافت.",
+          "url": "https://t.me/dlmehr/6987"
+        },
+        {
+          "title": "۲ — تیم Qwen مدل Qwen-SVG را برای تولید تصویر، ویدئو، متن و صدا با نمایش مشترکِ کدنویسی‌شده و قابل‌ویرایش معرفی کرد.",
+          "url": "https://t.me/dlmehr/6988"
+        },
+        {
+          "title": "۳ — گوگل دیپ‌مایند مدل AlphaFold Kinome را برای پیش‌بینی پردازش پیام‌ها در سلول و نزدیک‌شدن به ساخت سلول مجازی معرفی کرد.",
+          "url": "https://t.me/dlmehr/6989"
+        },
+        {
+          "title": "۴ — به‌گزارش KobeissiLetter، داریو آمودی، مدیرعامل Anthropic، شخصیت سال ۲۰۲۶ مجلهٔ تایم شد.",
+          "url": "https://t.me/dlmehr/6990"
+        },
+        {
+          "title": "۵ — شرکت ElevenCreative می‌گوید Voice Changer v2 گفتار و آواز را با حفظ زمان‌بندی و احساس به بیش از ۱۷ هزار صدا تبدیل می‌کند.",
+          "url": "https://t.me/dlmehr/6991"
+        },
+        {
+          "title": "۶ — به‌گفتهٔ lasse_ai، سرعت Qwen4-35B با بازاستفاده از متنِ زمینه روی RTX 5090 به ۲۶۴۸ توکن‌برثانیه می‌رسد، نه در گفت‌وگوی معمولی.",
+          "url": "https://t.me/dlmehr/6992"
+        },
+        {
+          "title": "۷ — شرکت Anthropic در بررسی دیدگاه نزدیک نیم‌میلیون نفر، ایمنی بیشتر را خواستهٔ اصلی جهانی و دسترسی بهتر را اولویت کشورهای کم‌درآمد گزارش کرد.",
+          "url": "https://t.me/dlmehr/6993"
+        },
+        {
+          "title": "۸ — سوندار پیچای مدل‌های Gemini Transcribe 1 و نسخهٔ زندهٔ آن را معرفی کرد؛ نسخهٔ نخست تا هشت ساعت صوت را با زمان‌بندی کلمات پردازش می‌کند.",
+          "url": "https://t.me/dlmehr/6994"
+        },
+        {
+          "title": "۹ — طبق ارزیابی Artificial Analysis، مدل MAI Code 2.1 با امتیاز ۵۳ هم‌سطح GPT-6.2 Astra شد، با هزینهٔ هر کار ۰٫۵۲ در برابر ۵٫۱۲ دلار.",
+          "url": "https://t.me/dlmehr/6995"
+        },
+        {
+          "title": "۱۰ — شرکت OpenAI می‌گوید GPT-6.2 Astra با نوشتن نرم‌افزار خود، تصاویر میکروسکوپی الکترونی برودتی را طی چند ساعت به نقشهٔ سه‌بعدی پروتئین تبدیل کرد.",
+          "url": "https://t.me/dlmehr/6996"
+        },
+        {
+          "title": "۱۱ — سازندگان Telepath گیرهٔ عینکِ تبدیل حرکت بی‌صدای لب به متن را پیش‌فروش می‌کنند؛ نمونهٔ فعلی فقط ده عبارت می‌شناسد و عرضه برای ۲۰۲۷ تخمین زده شده است.",
+          "url": "https://t.me/dlmehr/6997"
+        },
+        {
+          "title": "۱۲ — شرکت Bland مدل گفتاربه‌گفتار Oatmeal-1 را برای آزمودن عامل‌های صوتی با شبیه‌سازی تماس‌گیرندگان، سروصدا و قطع صحبت عرضه کرد.",
+          "url": "https://t.me/dlmehr/6998"
+        },
+        {
+          "title": "۱۳ — داریو آمودی در گفت‌وگو با «۶۰ دقیقه» گفت هوش مصنوعی پیچیده‌تر و پیش‌بینی‌ناپذیرتر از رفع یک باگ است و هوانگ و زاکربرگ پیچیدگی آن را درک نمی‌کنند.",
+          "url": "https://t.me/dlmehr/6999"
+        },
+        {
+          "title": "۱۴ — به‌ادعای LuminaBench، اقتصاددانان Anthropic احتمال ظهور هوش مصنوعی بسیار فراتر از انسان در بیشتر کارهای شناختی تا پایان ۲۰۲۸ را بیش از ۵۰ درصد برآورد کرده‌اند.",
+          "url": "https://t.me/dlmehr/7000"
+        },
+        {
+          "title": "۱۵ — به‌گزارش LuminaBench، مدل داخلی هفتم Anthropic به امتیاز ۱۸۶ در شاخص AECI رسیده و Claude بیش از ۹۰ درصد کدهای جدید شرکت را می‌نویسد.",
+          "url": "https://t.me/dlmehr/7001"
+        },
+        {
+          "title": "۱۶ — به‌ادعای AcerFur، مدل هفتم Anthropic بدون زنجیرهٔ فکر جهش بزرگی در توانایی نشان داده است.",
+          "url": "https://t.me/dlmehr/7002"
+        },
+        {
+          "title": "۱۷ — شرکت Zyphra برای مدل انتشاری ZAYA1.5-8B-Diffusion امتیاز ۶۱٫۱ درصد در SWE-bench Verified و سرعت حدود ۱۲۰۰ توکن‌برثانیه روی یک B200 گزارش کرد.",
+          "url": "https://t.me/dlmehr/7003"
+        },
+        {
+          "title": "۱۸ — شرکت Anthropic خطر پژوهش‌وتوسعهٔ خودکار را «نامطمئن» ارزیابی کرد و پیش‌آموزش مدل مرزی بعدی را برای تقویت ایمنی و امنیت تا ژانویه عقب انداخت.",
+          "url": "https://t.me/dlmehr/7004"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://x.com/rpinho_sci/status/2130747149994373476?s=46",
+          "url": "https://t.me/dlmehr/6987"
+        }
+      ]
+    },
+    {
+      "id": 7005,
+      "date": "2026-12-11T05:06:14+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7005",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — RPinho reports Gemini found 128 uncataloged moving objects in Roman telescope data, including 30 distant Solar System candidates.",
+          "url": "https://t.me/dlmehr/6987"
+        },
+        {
+          "title": "2 — Alibaba introduced Qwen-SVG, representing images, video, text and audio in shared, editable code.",
+          "url": "https://t.me/dlmehr/6988"
+        },
+        {
+          "title": "3 — DeepMind introduced AlphaFold Kinome, which it says predicts how cells process signals.",
+          "url": "https://t.me/dlmehr/6989"
+        },
+        {
+          "title": "4 — The Kobeissi Letter reports Anthropic CEO Dario Amodei was named TIME's 2026 Person of the Year.",
+          "url": "https://t.me/dlmehr/6990"
+        },
+        {
+          "title": "5 — ElevenCreative says Voice Changer v2 converts recordings into 17,000+ voices while preserving timing, emotion and delivery.",
+          "url": "https://t.me/dlmehr/6991"
+        },
+        {
+          "title": "6 — TensorFold's developer reports Qwen4-35B reaching 2,648 tokens/s by reusing context, not in normal chats, versus roughly 630 for fresh edits.",
+          "url": "https://t.me/dlmehr/6992"
+        },
+        {
+          "title": "7 — Anthropic's interviews with 490,074 people found safety the top global request, but access the priority in lower-income countries.",
+          "url": "https://t.me/dlmehr/6993"
+        },
+        {
+          "title": "8 — Pichai announced Gemini Transcribe 1 and Live 1 for long-form and streaming audio, with up to 1,000 custom terms supported.",
+          "url": "https://t.me/dlmehr/6994"
+        },
+        {
+          "title": "9 — Artificial Analysis reports MAI Code 2.1 matching Astra's 53-point coding score at $0.52 per task versus $5.12, using promotional pricing.",
+          "url": "https://t.me/dlmehr/6995"
+        },
+        {
+          "title": "10 — OpenAI says GPT-6.2 Astra wrote software to turn raw cryo-EM images into a detailed 3D protein map in hours rather than weeks.",
+          "url": "https://t.me/dlmehr/6996"
+        },
+        {
+          "title": "11 — Telepath opened preorders for a silent-speech glasses attachment; its site says the prototype recognizes only ten phrases.",
+          "url": "https://t.me/dlmehr/6997"
+        },
+        {
+          "title": "12 — Bland launched Oatmeal-1 to simulate callers for voice-agent testing, with call-based fine-tuning, interruptions and noisy environments.",
+          "url": "https://t.me/dlmehr/6998"
+        },
+        {
+          "title": "13 — Amodei told 60 Minutes that Huang and Zuckerberg underestimate AI's complexity and unpredictability, urging serious safety precautions.",
+          "url": "https://t.me/dlmehr/6999"
+        },
+        {
+          "title": "14 — LuminaBench claims Anthropic economists forecast a greater-than-50% chance of vastly superhuman AI by the end of 2028.",
+          "url": "https://t.me/dlmehr/7000"
+        },
+        {
+          "title": "15 — LuminaBench reports Anthropic's internal Model 7 scores 186 AECI and claims Claude writes over 90% of the company's new code.",
+          "url": "https://t.me/dlmehr/7001"
+        },
+        {
+          "title": "16 — AcerFur claims Anthropic's Model 7 shows a large capability jump without chain-of-thought reasoning.",
+          "url": "https://t.me/dlmehr/7002"
+        },
+        {
+          "title": "17 — Zyphra says its 8.8B ZAYA1.5 diffusion model scores 61.1% on SWE-bench Verified and decodes about 1,200 tokens/s on one B200.",
+          "url": "https://t.me/dlmehr/7003"
+        },
+        {
+          "title": "18 — Anthropic now rates automated AI R&D risk as “uncertain” and misalignment risk as “low,” delaying frontier pretraining until January for safeguards.",
+          "url": "https://t.me/dlmehr/7004"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://x.com/rpinho_sci/status/2130747149994373476?s=46",
+          "url": "https://t.me/dlmehr/6987"
+        }
+      ]
+    },
     {
       "id": 6986,
       "date": "2026-12-10T05:09:05+00:00",
