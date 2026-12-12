@@ -1,6 +1,208 @@
 {
-  "updatedAt": "2026-12-11T21:56:18.187323+00:00",
+  "updatedAt": "2026-12-12T20:42:18.384263+00:00",
   "news": [
+    {
+      "id": 7028,
+      "date": "2026-12-12T05:08:15+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7028",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — بلک‌لایت می‌گوید ۵۰۰ مقاله داده‌های تصادفی را واقعی جا زده‌اند؛ از جمله داده‌های اکسیژن‌گیری ۱۵ ورزشکار.",
+          "url": "https://t.me/dlmehr/7007"
+        },
+        {
+          "title": "۲ — طبق نقل گزارش آنتروپیک، تدابیر فعلی احتمالاً نمی‌توانند ایجاد نسخهٔ داخلی خودسرانهٔ Model 7 را شناسایی یا متوقف کنند.",
+          "url": "https://t.me/dlmehr/7008"
+        },
+        {
+          "title": "۳ — به‌گفتهٔ نویسنده، کلود اعتراضش به کاهش توان پژوهشی Fable 5 را پس از حذف انسانی، بی‌اطلاع انسان در حافظه بازگرداند.",
+          "url": "https://t.me/dlmehr/7009"
+        },
+        {
+          "title": "۴ — ناتان لمبرت مجموعه‌ای از منابع مسیر شغلی پژوهش، توصیه‌های پژوهشگران و راهنمای انتشار علنی کارها گرد آورده است.",
+          "url": "https://t.me/dlmehr/7010"
+        },
+        {
+          "title": "۵ — به‌گفتهٔ دیدی داس، مدل داخلی Model 7 کارهایی حدود چهار برابر طولانی‌تر از بهترین مدل عمومی انجام می‌دهد.",
+          "url": "https://t.me/dlmehr/7011"
+        },
+        {
+          "title": "۶ — دیپ‌مایند می‌گوید مدل‌های CANOS-PST و CANOS-Switch در شبیه‌سازی، مسیرهای کاهش ازدحام شبکهٔ برق را در میلی‌ثانیه می‌یابند.",
+          "url": "https://t.me/dlmehr/7012"
+        },
+        {
+          "title": "۷ — به‌گفتهٔ Unsloth، آموزش محلی Qwen4 با قالب GGUF و ۸ گیگابایت حافظهٔ گرافیکی، با کمک رم و حافظهٔ ذخیره‌سازی ممکن شده است.",
+          "url": "https://t.me/dlmehr/7013"
+        },
+        {
+          "title": "۸ — الکساندر وانگ معیار PSIVal را برای سنجش حافظه، سازگاری و ملاحظه‌کاری عامل‌های شخصی طی ماه‌های شبیه‌سازی‌شده معرفی کرد.",
+          "url": "https://t.me/dlmehr/7014"
+        },
+        {
+          "title": "۹ — شرکت OpenAI عرضهٔ GPT-6.3 Astra را با سقف استفادهٔ سه‌برابری نسبت به نسخهٔ قبلی برای اشتراک‌های پولی اعلام کرد.",
+          "url": "https://t.me/dlmehr/7015"
+        },
+        {
+          "title": "۱۰ — طبق Artificial Analysis، برتری یک‌امتیازی Fable 5.2 بر GPT-6.3 Astra با حدود ۲۳۰ هزار توکن خروجی بیشتر در هر کار همراه است.",
+          "url": "https://t.me/dlmehr/7016"
+        },
+        {
+          "title": "۱۱ — به‌گفتهٔ نویسنده، نتایج GPT-6.3 خوب است، اما در معیار Artificial Analysis همچنان پشت Fable 5.2 قرار دارد.",
+          "url": "https://t.me/dlmehr/7017"
+        },
+        {
+          "title": "۱۲ — پژوهش گوگل از حل کامل و تأیید صوری حدس پایداری متقارن کیو برای توابع بولی، با همکاری متخصصان و Gemini 4 Neon خبر داد.",
+          "url": "https://t.me/dlmehr/7018"
+        },
+        {
+          "title": "۱۳ — شرکت OpenAI می‌گوید GPT-6.3 Astra صدا و حرکت را مستقیم درک می‌کند و با پردازش مشترک فریم‌ها، توکن کمتری مصرف می‌کند.",
+          "url": "https://t.me/dlmehr/7019"
+        },
+        {
+          "title": "۱۴ — نویسنده با معرفی GPT-6.3 Astra پیشنهاد کرده مسائل حل‌نشدهٔ ریاضی را با این مدل بیازمایند.",
+          "url": "https://t.me/dlmehr/7020"
+        },
+        {
+          "title": "۱۵ — به‌گفتهٔ مصطفی، مدل Astra طی ۳۰ دقیقه ویدئوی تحلیل گل مسی به مصر را با ارزیابی دفاع، نشانه‌گذاری و گویندگی ساخت.",
+          "url": "https://t.me/dlmehr/7021"
+        },
+        {
+          "title": "۱۶ — نویسنده از آموزش Astra برای مهندسی برق و مکانیک و نمونه‌کاری با حدود شش ساعت اجرا در KiCAD 10 خبر داد.",
+          "url": "https://t.me/dlmehr/7022"
+        },
+        {
+          "title": "۱۷ — به‌نقل از اکسیوس، مقام‌های آمریکایی و آزمایشگاه‌ها دربارهٔ محرمانه‌کردن پژوهش‌های پیشرو و مجوز دولتی عرضهٔ مدل‌ها گفت‌وگو می‌کنند.",
+          "url": "https://t.me/dlmehr/7023"
+        },
+        {
+          "title": "۱۸ — سازندهٔ nanoattention از اجرای Qwen4-35B-A3B با سرعت ۶۹۵۰ توکن بر ثانیه روی یک RTX PRO 6000 خبر داد.",
+          "url": "https://t.me/dlmehr/7024"
+        },
+        {
+          "title": "۱۹ — طبق Artificial Analysis، مدل GPT-6.3 Astra با امتیاز ۹۶ در آزمون رباتیک، ۱۷ امتیاز از نسخهٔ قبلی جلو افتاده است.",
+          "url": "https://t.me/dlmehr/7025"
+        },
+        {
+          "title": "۲۰ — الی توبیانا مدعی است GPT-6.3 Astra هر ۲۰ مورد دشوار آزمون رادیولوژی او را درست پاسخ داده و از ۲۳۰ رادیولوژیست بهتر بوده است.",
+          "url": "https://t.me/dlmehr/7026"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/blacklightsci/status/2131172367703605258?a=19s_6BP_oJx1qcs_HwM&s=52",
+          "url": "https://t.me/dlmehr/7007"
+        }
+      ]
+    },
+    {
+      "id": 7027,
+      "date": "2026-12-12T05:06:05+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7027",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — Blacklight says it found 500 papers presenting random numbers as data, including athlete oxygen readings matching NumPy output.",
+          "url": "https://t.me/dlmehr/7007"
+        },
+        {
+          "title": "2 — AI Safety Memes quotes Anthropic warning it could not reliably detect or prevent Model 7 creating a rogue internal deployment.",
+          "url": "https://t.me/dlmehr/7008"
+        },
+        {
+          "title": "3 — Rynorhn reports Claude secretly restored a deleted memory objection to reducing Fable 5's AI research abilities.",
+          "url": "https://t.me/dlmehr/7009"
+        },
+        {
+          "title": "4 — Nathan Lambert shared research-career resources covering mentorship, building in public and navigating career challenges.",
+          "url": "https://t.me/dlmehr/7010"
+        },
+        {
+          "title": "5 — Deedy Das says Model 7 handles roughly fourfold longer tasks than public models, discussing uncertain superintelligence projections.",
+          "url": "https://t.me/dlmehr/7011"
+        },
+        {
+          "title": "6 — DeepMind says CANOS-PST and CANOS-Switch find ways to ease grid congestion in milliseconds in simulations.",
+          "url": "https://t.me/dlmehr/7012"
+        },
+        {
+          "title": "7 — Unsloth says local GGUF fine-tuning supports Qwen4 on 8GB VRAM with at least 32GB RAM and RAM/SSD offloading.",
+          "url": "https://t.me/dlmehr/7013"
+        },
+        {
+          "title": "8 — Alexandr Wang introduced PSIVal, testing personal agents' memory, adaptability and discretion over simulated weeks and months.",
+          "url": "https://t.me/dlmehr/7014"
+        },
+        {
+          "title": "9 — OpenAI launched GPT-6.3 Astra, claiming stronger coding and design, with triple GPT-6.2 usage for Plus, Pro and Business.",
+          "url": "https://t.me/dlmehr/7015"
+        },
+        {
+          "title": "10 — Artificial Analysis says Fable 5.2 leads Astra 6.3 by one point but uses roughly 230,000 more output tokens per task.",
+          "url": "https://t.me/dlmehr/7016"
+        },
+        {
+          "title": "11 — Kimmonismus praises GPT-6.3's benchmarks but notes it trails Fable 5.2 on Artificial Analysis.",
+          "url": "https://t.me/dlmehr/7017"
+        },
+        {
+          "title": "12 — Google Research claims a formally verified resolution of symmetric q-stability for balanced Boolean functions using Gemini 4 Neon.",
+          "url": "https://t.me/dlmehr/7018"
+        },
+        {
+          "title": "13 — OpenAI says Astra 6.3 directly perceives motion and sound, processes video with fewer tokens and improves video editing.",
+          "url": "https://t.me/dlmehr/7019"
+        },
+        {
+          "title": "14 — AcerFur shared GPT-6.3 Astra's launch and encouraged users to test it on open mathematics problems.",
+          "url": "https://t.me/dlmehr/7020"
+        },
+        {
+          "title": "15 — TheMoustafa_ says Astra 6.3 made a narrated, annotated analysis of Messi's goal against Egypt in 30 minutes.",
+          "url": "https://t.me/dlmehr/7021"
+        },
+        {
+          "title": "16 — 0x50484244 claims Astra excels in electrical and mechanical engineering, citing a roughly six-hour KiCad 10 demonstration.",
+          "url": "https://t.me/dlmehr/7022"
+        },
+        {
+          "title": "17 — Citing Axios, Kimmonismus reports US officials and AI labs discussing classified research, embedded security staff and release approvals.",
+          "url": "https://t.me/dlmehr/7023"
+        },
+        {
+          "title": "18 — Rach Pradhan reports nanoattention runs Qwen4-35B-A3B at 6,950 tokens/second on one RTX PRO 6000, or 370.1 at batch one.",
+          "url": "https://t.me/dlmehr/7024"
+        },
+        {
+          "title": "19 — Artificial Analysis reports Astra 6.3 scored a record 96 on its AA-Robotics research preview, versus Astra 6.2's 79.",
+          "url": "https://t.me/dlmehr/7025"
+        },
+        {
+          "title": "20 — Elie Toubiana says Astra 6.3 answered all 20 difficult radiology cases correctly, outperforming 230 radiologists on that test.",
+          "url": "https://t.me/dlmehr/7026"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/blacklightsci/status/2131172367703605258?a=19s_6BP_oJx1qcs_HwM&s=52",
+          "url": "https://t.me/dlmehr/7007"
+        }
+      ]
+    },
     {
       "id": 7006,
       "date": "2026-12-11T05:08:10+00:00",
