@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-12-12T20:42:18.384263+00:00",
+  "updatedAt": "2026-12-13T19:54:24.998567+00:00",
   "news": [
+    {
+      "id": 7034,
+      "date": "2026-12-13T05:08:07+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7034",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — به‌گفتهٔ مک‌کنزی، هوش مصنوعی بیشتر مهارت‌های انسانی را منسوخ نمی‌کند، بلکه کاربردشان را تغییر می‌دهد و ممکن است اهمیت مذاکره، رهبری و حل مسئله را افزایش دهد.",
+          "url": "https://t.me/dlmehr/7029"
+        },
+        {
+          "title": "۲ — ویدئو: ۵۵. چطور حرفه‌ای سخنرانی کنیم؟ — سخنرانی در جمع، به زبان فارسی.",
+          "url": "https://t.me/dlmehr/7031"
+        },
+        {
+          "title": "۳ — نویسندهٔ حساب kimmonismus مدعی است OpenAI با انتشار ۱۲ مقالهٔ ریاضی، حل مسائلی از جمله فرضیهٔ تعمیم‌یافتهٔ ریمان، حدس abc و حدس شانوئل را اعلام کرده و برای این سه مورد اثبات‌های قابل‌بررسی ماشینی در Lean ارائه داده است.",
+          "url": "https://t.me/dlmehr/7032"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/mckinsey/status/2131571034729967664?s=46",
+          "url": "https://t.me/dlmehr/7029"
+        }
+      ]
+    },
+    {
+      "id": 7033,
+      "date": "2026-12-13T05:06:06+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7033",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — McKinsey says AI will change how human skills are used rather than make most obsolete, potentially increasing the importance of negotiation, leadership, and problem-solving.",
+          "url": "https://t.me/dlmehr/7029"
+        },
+        {
+          "title": "2 — Video: 55. How to Speak in Public (Persian).",
+          "url": "https://t.me/dlmehr/7031"
+        },
+        {
+          "title": "3 — @kimmonismus claims OpenAI released 12 mathematics papers, including solutions to the extended Riemann hypothesis, abc conjecture, and Schanuel’s conjecture with Lean proofs, drawing on a framework for studying matrix-multiplication complexity.",
+          "url": "https://t.me/dlmehr/7032"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/mckinsey/status/2131571034729967664?s=46",
+          "url": "https://t.me/dlmehr/7029"
+        }
+      ]
+    },
     {
       "id": 7028,
       "date": "2026-12-12T05:08:15+00:00",
