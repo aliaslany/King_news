@@ -1,6 +1,96 @@
 {
-  "updatedAt": "2026-12-13T19:54:24.998567+00:00",
+  "updatedAt": "2026-12-14T22:32:57.034919+00:00",
   "news": [
+    {
+      "id": 7042,
+      "date": "2026-12-14T05:07:52+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7042",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — طبق گزارش روهان پال از پژوهش متا، در آزمون پژوهش واقعی آموزش مدل‌های زبانی، بهترین عامل از میان هشت عامل، Claude Fable 5.2، تنها در ۳٫۴ درصد تلاش‌ها به هدف تعیین‌شده توسط متخصصان رسید.",
+          "url": "https://t.me/dlmehr/7035"
+        },
+        {
+          "title": "۲ — بنا بر گزارش فورچون، شماری از کارکنان Anthropic و OpenAI در منطقه خلیج سان‌فرانسیسکو در حال خرید مجموعه‌های مسکونی دورافتاده برای پناه‌گرفتن در شرایط آخرالزمانی هستند.",
+          "url": "https://t.me/dlmehr/7036"
+        },
+        {
+          "title": "۳ — به‌گفته روچن وانگ، پژوهشگر سابق OpenAI، این شرکت بوروکراتیک‌تر شده، هزینه تولید ویدئوی Sora 2 پایین بوده، پروژه Sora 3 به تیم رباتیک منتقل شده و پیشرفت‌های مدل‌های زبانی پس از o1 عمدتاً تدریجی بوده‌اند.",
+          "url": "https://t.me/dlmehr/7037"
+        },
+        {
+          "title": "۴ — به‌نقل از آلن تامپسون، هوش مصنوعی در دسامبر ۲۰۲۶ به سطح «انسان متوسط در تقریباً هر کاری» رسیده است؛ او برای پشتیبانی از این ادعا، امتیازهای ۹۷ درصدی GPT-6.2 و ۹۴ درصدی Claude Opus 5.5 را در آزمونی منتسب به تیم دن هندریکس مطرح می‌کند.",
+          "url": "https://t.me/dlmehr/7038"
+        },
+        {
+          "title": "۵ — روزنامه تایوانی Commercial Times به‌نقل از منابع زنجیره تأمین گزارش می‌دهد گوگل قصد دارد تراشه‌های TPU نسل نهم را از ۲۰۲۸ عمدتاً برای مراکز داده خود نگه دارد و مشتریانی مانند OpenAI و Anthropic را بیشتر با نسل هشتم تأمین کند.",
+          "url": "https://t.me/dlmehr/7039"
+        },
+        {
+          "title": "۶ — به‌گزارش a16z، کاهش قیمت توکن با افزایش شدید مصرف و هزینه کل همراه شده و داده‌های OpenRouter نشان می‌دهد عامل‌ها با اتکا به حافظه نهان، نزدیک به ۸۰ درصد توکن‌ها را مصرف می‌کنند اما حدود نیمی از هزینه را می‌پردازند.",
+          "url": "https://t.me/dlmehr/7040"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/rohanpaul_ai/status/2132000065552339018?a=pCnkJbb1o_n3b_acet8&s=52",
+          "url": "https://t.me/dlmehr/7035"
+        }
+      ]
+    },
+    {
+      "id": 7041,
+      "date": "2026-12-14T05:05:57+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7041",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — Rohan Paul reports that Meta's Mini-Frontier-Lab benchmark found the best of eight AI research agents met human-expert targets in only 3.4% of trials, with agents changing approaches after results just 4% of the time.",
+          "url": "https://t.me/dlmehr/7035"
+        },
+        {
+          "title": "2 — A post citing Fortune reports that Anthropic and OpenAI employees are buying secluded Bay Area compounds intended as doomsday retreats.",
+          "url": "https://t.me/dlmehr/7036"
+        },
+        {
+          "title": "3 — Former OpenAI researcher Ruochen Wang reportedly describes growing bureaucracy, inexpensive Sora 2 generation, Sora 3's transfer to robotics, and largely incremental LLM advances since o1 as research becomes less dependent on individual stars.",
+          "url": "https://t.me/dlmehr/7037"
+        },
+        {
+          "title": "4 — A post attributes to LifeArchitect's Alan Thompson the claim that AGI has arrived under his average-human capability definition, citing purported AGI-test scores of 97% for GPT-6.2 and 94% for Claude Opus 5.5.",
+          "url": "https://t.me/dlmehr/7038"
+        },
+        {
+          "title": "5 — Taiwan's Commercial Times reportedly says Google plans to reserve TPU v9 mainly for internal use from 2028, keep external customers including OpenAI and Anthropic primarily on v8, and begin delayed v9 mass-production shipments in early 2028.",
+          "url": "https://t.me/dlmehr/7039"
+        },
+        {
+          "title": "6 — A16z reports that token use rose roughly tenfold and spending tripled since April despite falling unit prices, linking demand growth to agents and caching while its accompanying article cautions that the token-spending and GPU-pricing data are not broadly representative.",
+          "url": "https://t.me/dlmehr/7040"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/rohanpaul_ai/status/2132000065552339018?a=pCnkJbb1o_n3b_acet8&s=52",
+          "url": "https://t.me/dlmehr/7035"
+        }
+      ]
+    },
     {
       "id": 7034,
       "date": "2026-12-13T05:08:07+00:00",
