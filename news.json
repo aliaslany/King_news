@@ -1,6 +1,108 @@
 {
-  "updatedAt": "2026-12-14T22:32:57.034919+00:00",
+  "updatedAt": "2026-12-16T01:07:54.798124+00:00",
   "news": [
+    {
+      "id": 7055,
+      "date": "2026-12-15T05:13:09+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7055",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — شرکت DeepSeek مدل V4.1-Flash-1214 را در وب، اپ و رابط برنامه‌نویسی عرضه کرد و می‌گوید قابلیت‌های عامل‌محور و سرعت اجرای کارها با فراخوانی موازی ابزارها بهبود یافته، اما همچنان با مدل‌های اختصاصی پیشرو فاصله دارد.",
+          "url": "https://t.me/dlmehr/7043"
+        },
+        {
+          "title": "۲ — شرکت DeepSeek از تقویت توان توسعهٔ کرنل و طراحی چارچوب در V4.1-Flash-1214 برای کمک به آموزش خود خبر داد و دو معیار داخلی برای ارزیابی زیرساخت آموزشی و نوشتن کرنل‌های شتاب‌دهندهٔ Ascend 950DT معرفی کرد.",
+          "url": "https://t.me/dlmehr/7044"
+        },
+        {
+          "title": "۳ — به‌گزارش MaxForAI، سون جون‌هان، دانشجوی دکتری دانشگاه ژجیانگ، مدعی حل کامل JEPA و دستیابی به مقیاس‌پذیری و یادگیری متقابل میان مدالیته‌ها شده و وعدهٔ انتشار متن‌باز داده، اما هنوز مقاله، کد یا دادهٔ آزمایشی منتشر نشده است.",
+          "url": "https://t.me/dlmehr/7045"
+        },
+        {
+          "title": "۴ — شرکت Fish Audio مدل گفتاربه‌گفتارِ وزن‌باز Realtime-1 Mini با ۳۵ میلیارد پارامتر را معرفی کرد که به‌گفتهٔ شرکت، بدون تبدیل اولیهٔ صدا به متن، هم‌زمان گوش می‌دهد و سخن می‌گوید و احساسات را تشخیص می‌دهد.",
+          "url": "https://t.me/dlmehr/7047"
+        },
+        {
+          "title": "۵ — سرویس Claude قابلیت آزمایشی ساخت ویجت صفحهٔ اصلی با توصیف خواستهٔ کاربر را برای iOS و Android معرفی کرد؛ این ویجت‌ها می‌توانند اطلاعات برنامه‌های متصل را دریافت و به‌روز کنند.",
+          "url": "https://t.me/dlmehr/7048"
+        },
+        {
+          "title": "۶ — شرکت OpenAI عرضهٔ Skydive برای انجام کارهای رایانه با فرمان صوتی یا متنی را در برنامهٔ ChatGPT روی macOS آغاز کرد؛ دسترسی برای کاربران Pro خارج از منطقهٔ اقتصادی اروپا، بریتانیا و سوئیس و کاربران Business Premium در سراسر جهان اعلام شده است.",
+          "url": "https://t.me/dlmehr/7049"
+        },
+        {
+          "title": "۷ — در پست بازنشرشدهٔ poldidawg، به‌نقل از سم ادعا شده که سامانهٔ کار با رایانهٔ Skydive متعلق به OpenAI نسبت به سامانهٔ قبلی بیش از ۱۰ برابر سریع‌تر و بسیار هوشمندتر است.",
+          "url": "https://t.me/dlmehr/7050"
+        },
+        {
+          "title": "۸ — شرکت OpenAI در مطلبی دربارهٔ حفظ درک و کنترل انسانی بر هوش مصنوعی اعلام کرد خودبهبودی بازگشتی کامل را دنبال نمی‌کند و بر فهم‌پذیری کار مدل‌ها، پاسخ‌گویی انسانی و هدایت انسانی پژوهش، حتی به‌بهای کندترشدن پیشرفت، تأکید کرد.",
+          "url": "https://t.me/dlmehr/7051"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/deepseek_ai/status/2132452693746864478?a=OdXrfPeUHPuETF6lcAE&s=52",
+          "url": "https://t.me/dlmehr/7043"
+        }
+      ]
+    },
+    {
+      "id": 7054,
+      "date": "2026-12-15T05:12:27+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7054",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — DeepSeek released V4.1-Flash-1214 on the web, in its app and via API. It says parallel tool calls help the model finish tasks faster without changes to existing API calls.",
+          "url": "https://t.me/dlmehr/7043"
+        },
+        {
+          "title": "2 — DeepSeek says the model can help build its own training infrastructure. It introduced two internal tests for infrastructure engineering and writing kernels for Ascend chips.",
+          "url": "https://t.me/dlmehr/7044"
+        },
+        {
+          "title": "3 — MaxForAI reports that Zhejiang University doctoral student Sun Junhan claims his JEPA approach scales and lets different types of data improve learning across modalities. No paper, code or experimental results were available at the time of the report.",
+          "url": "https://t.me/dlmehr/7045"
+        },
+        {
+          "title": "4 — Fish Audio introduced Realtime-1 Mini, a 35-billion-parameter open-weight model that listens and speaks simultaneously. It processes speech directly rather than transcribing it first.",
+          "url": "https://t.me/dlmehr/7047"
+        },
+        {
+          "title": "5 — Claude can now build home screen widgets from a description and keep them updated with data from connected apps. The feature is in beta on iOS and Android.",
+          "url": "https://t.me/dlmehr/7048"
+        },
+        {
+          "title": "6 — OpenAI is rolling out Skydive for voice and typed control of a Mac through ChatGPT. It is available to Business Premium users worldwide and Pro users outside the EEA, UK and Switzerland.",
+          "url": "https://t.me/dlmehr/7049"
+        },
+        {
+          "title": "7 — A post shared by poldidawg quotes Sam Altman as saying Skydive is more than ten times faster than the previous computer-use system. The post provides no benchmark details.",
+          "url": "https://t.me/dlmehr/7050"
+        },
+        {
+          "title": "8 — OpenAI outlined how it aims to keep AI research under human direction, make model output easier to evaluate and keep people accountable for decisions.",
+          "url": "https://t.me/dlmehr/7051"
+        }
+      ]
+    },
     {
       "id": 7042,
       "date": "2026-12-14T05:07:52+00:00",
