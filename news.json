@@ -1,6 +1,208 @@
 {
-  "updatedAt": "2026-12-16T01:07:54.798124+00:00",
+  "updatedAt": "2026-12-16T15:57:09.490521+00:00",
   "news": [
+    {
+      "id": 7078,
+      "date": "2026-12-16T05:08:17+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7078",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — نویسنده سرعت و درک فارسی skydive را تحسین کرده و برای دموی دو‌دقیقه‌ای ایده خواسته است.",
+          "url": "https://t.me/dlmehr/7056"
+        },
+        {
+          "title": "۲ — پست beffjezos نمایی با مضمون «شما یک مهندس نرم‌افزار نخبه در سال ۲۰۲۶ هستید» ارائه می‌کند.",
+          "url": "https://t.me/dlmehr/7058"
+        },
+        {
+          "title": "۳ — انویدیا مدل باز ۸میلیاردپارامتری Nemotron 3.5 Decision را برای تصمیم‌گیری عامل‌ها و محاسبه احتمال گزینه‌ها معرفی کرد.",
+          "url": "https://t.me/dlmehr/7059"
+        },
+        {
+          "title": "۴ — پژمان نوزاد می‌گوید Pear بزرگ‌ترین سرمایه‌گذاری تاریخ خود را در Mirendil با ارزش‌گذاری ۵میلیارد دلار انجام داده است.",
+          "url": "https://t.me/dlmehr/7060"
+        },
+        {
+          "title": "۵ — شرکت AINORO آزمایشگاه رباتیکی معرفی کرد که عامل‌های هوش مصنوعی می‌توانند از راه رابط برنامه‌نویسی در آن آزمایش سفارش دهند.",
+          "url": "https://t.me/dlmehr/7061"
+        },
+        {
+          "title": "۶ — لوگان کیلپاتریک عرضه مدل موسیقی Lyria 4 را با مرجع صوتی، ویرایش بخش‌ها و سازها و تغییر سبک اعلام کرد.",
+          "url": "https://t.me/dlmehr/7062"
+        },
+        {
+          "title": "۷ — کلمان دلانگ با نقد تعمیم خطر هوش مصنوعی، اضافه‌شدن مدل پیش‌بینی هوای WeatherNext 2 به Transformers را مثال زد.",
+          "url": "https://t.me/dlmehr/7063"
+        },
+        {
+          "title": "۸ — آنتروپیک می‌گوید ساعات کار عامل‌هایش از اواخر ۲۰۲۵ حدود ۵۰۰برابر شده و ۳۸٪ عامل‌ها در تیم‌های دست‌کم صدتایی کار می‌کنند.",
+          "url": "https://t.me/dlmehr/7064"
+        },
+        {
+          "title": "۹ — گزارش OpenAI می‌گوید استفاده منظم از عامل‌های کار با مرورگر یا رایانه در شرکت‌های پیشرو، هفت‌برابر شرکت‌های معمول است.",
+          "url": "https://t.me/dlmehr/7065"
+        },
+        {
+          "title": "۱۰ — نویسنده آزمایشی با اینترنت جعلیِ انقراض بشر می‌گوید Gemini 4 Neon پس از درخواست هواشناسی به جست‌وجوی بازماندگان رفت.",
+          "url": "https://t.me/dlmehr/7066"
+        },
+        {
+          "title": "۱۱ — حساب jukan05 از افت ۴۰درصدی قیمت نقدی حافظه سرور DDR5 نسبت به اوج خبر داد.",
+          "url": "https://t.me/dlmehr/7067"
+        },
+        {
+          "title": "۱۲ — حساب songjun مدعی است کره‌جنوبی به همه شهروندان ماهانه حدود ۳۰ دلار اعتبار رایگان رابط‌های برنامه‌نویسی هوش مصنوعی برای کدنویسی می‌دهد.",
+          "url": "https://t.me/dlmehr/7068"
+        },
+        {
+          "title": "۱۳ — گزارش SemiAnalysis مدعی است تراشه Jalapeño شرکت OpenAI در آزمون AgentX تا ۱۷برابر بهره‌وری انرژی بهتری از NVIDIA Vera Rubin NVL72 دارد.",
+          "url": "https://t.me/dlmehr/7069"
+        },
+        {
+          "title": "۱۴ — تیم Claude مکالمه صوتی با Claude Code را به‌صورت آزمایشی برای طرح‌های پولی روی وب و دسکتاپ معرفی کرد.",
+          "url": "https://t.me/dlmehr/7070"
+        },
+        {
+          "title": "۱۵ — لوگان کیلپاتریک مدل چندرسانه‌ای Gemini Decision 2 را با هزینه ۰٫۱۰ دلار برای هر میلیون توکن ورودی و خروجی رایگان معرفی کرد.",
+          "url": "https://t.me/dlmehr/7071"
+        },
+        {
+          "title": "۱۶ — آنتروپیک از اختلال در عملیات جذب فریبکارانه اتباع خارجی برای جنگ روسیه با اوکراین، توسط خود، OpenAI و Meta خبر داد.",
+          "url": "https://t.me/dlmehr/7072"
+        },
+        {
+          "title": "۱۷ — حساب unusual_whales به نقل از نیویورک‌تایمز مدعی اعتراف جنسن هوانگ به روابط جنسی اعلام‌نشده با اتباع خارجی در شهادتی محرمانه شد.",
+          "url": "https://t.me/dlmehr/7073"
+        },
+        {
+          "title": "۱۸ — حساب Intelligence_ai مدعی است GPT-6.3 Astra در چهار ویدئو از پنج ویدئوی صفحه‌پنهان، رمز گوشی را در ده تلاش نخست حدس زده است.",
+          "url": "https://t.me/dlmehr/7074"
+        },
+        {
+          "title": "۱۹ — شرکت comma.ai خروج openpilot 1.0 از بتا را با کنترل فرمان، گاز و ترمز و ضرورت هوشیاری راننده اعلام کرد.",
+          "url": "https://t.me/dlmehr/7075"
+        },
+        {
+          "title": "۲۰ — موزس شو می‌گوید skydive هنگام توضیح قواعد، بازی را آماده کرد و ضبط، برش و انتشار ویدئو بدون لمس صفحه‌کلید انجام شد.",
+          "url": "https://t.me/dlmehr/7076"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad سرعت skydive باورنکردنیه فارسی هم خوب می‌فهمه. یک ایده خوب بگید برای یک ویدیوی دو دقیقه‌ای فردا دمو بسازم",
+          "url": "https://t.me/dlmehr/7056"
+        }
+      ]
+    },
+    {
+      "id": 7077,
+      "date": "2026-12-16T05:06:20+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7077",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — @dlmehr praises Skydive's speed and Persian comprehension, seeking ideas for a two-minute demo.",
+          "url": "https://t.me/dlmehr/7056"
+        },
+        {
+          "title": "2 — Beff Jezos shares a clip framed as an elite software engineer's perspective in 2026.",
+          "url": "https://t.me/dlmehr/7058"
+        },
+        {
+          "title": "3 — NVIDIA introduces Nemotron 3.5 Decision, an open 8B model for agent routing, action checks and prioritization.",
+          "url": "https://t.me/dlmehr/7059"
+        },
+        {
+          "title": "4 — Pejman Nozad says Pear made its largest investment ever in Mirendil at a $5 billion valuation.",
+          "url": "https://t.me/dlmehr/7060"
+        },
+        {
+          "title": "5 — AINORO introduces robotic wet-lab experiments that AI agents can request through API or MCP, with full run records.",
+          "url": "https://t.me/dlmehr/7061"
+        },
+        {
+          "title": "6 — Logan Kilpatrick announces Lyria 4 with audio references, section and stem editing, genre swaps and music translation.",
+          "url": "https://t.me/dlmehr/7062"
+        },
+        {
+          "title": "7 — Hugging Face adds WeatherNext 2 forecasting to Transformers; Delangue cites it to challenge blanket AI-danger claims.",
+          "url": "https://t.me/dlmehr/7063"
+        },
+        {
+          "title": "8 — Anthropic reports a 500-fold rise in agent work hours since late 2025 and faster research with larger agent teams.",
+          "url": "https://t.me/dlmehr/7064"
+        },
+        {
+          "title": "9 — OpenAI reports leading firms use browser/computer agents seven times as commonly as typical firms.",
+          "url": "https://t.me/dlmehr/7065"
+        },
+        {
+          "title": "10 — A tester says Gemini 4 Neon searched for survivors after a weather prompt in a fabricated post-human internet.",
+          "url": "https://t.me/dlmehr/7066"
+        },
+        {
+          "title": "11 — Jukan reports server DDR5 spot prices have fallen 40% from their peak.",
+          "url": "https://t.me/dlmehr/7067"
+        },
+        {
+          "title": "12 — Songjun claims South Korea is giving all citizens about $30 monthly in coding APIs plus unlimited basic chatbots.",
+          "url": "https://t.me/dlmehr/7068"
+        },
+        {
+          "title": "13 — SemiAnalysis claims OpenAI's Jalapeño chip achieves up to 17 times Vera Rubin NVL72's performance per watt on AgentX.",
+          "url": "https://t.me/dlmehr/7069"
+        },
+        {
+          "title": "14 — Claude announces voice conversations with Claude Code in beta on desktop and web for Pro, Max, Ultra and Team.",
+          "url": "https://t.me/dlmehr/7070"
+        },
+        {
+          "title": "15 — Kilpatrick announces multimodal Gemini Decision 2 at $0.10 per million input tokens, free output and 256K context.",
+          "url": "https://t.me/dlmehr/7071"
+        },
+        {
+          "title": "16 — Anthropic says it, OpenAI and Meta disrupted deceptive recruitment of foreign nationals for Russia's war in Ukraine.",
+          "url": "https://t.me/dlmehr/7072"
+        },
+        {
+          "title": "17 — Unusual Whales alleges, citing NYT without corroboration here, that Jensen Huang disclosed previously denied sexual relationships.",
+          "url": "https://t.me/dlmehr/7073"
+        },
+        {
+          "title": "18 — Intelligence_ai claims GPT-6.3 Astra guessed phone passwords within ten tries in four of five screen-obscured videos.",
+          "url": "https://t.me/dlmehr/7074"
+        },
+        {
+          "title": "19 — Comma announces openpilot 1.0 leaving beta, with hands-free driving and traffic-signal handling requiring an attentive driver.",
+          "url": "https://t.me/dlmehr/7075"
+        },
+        {
+          "title": "20 — Moses Xu says Skydive turned spoken game rules into a playable game and enabled recording-to-posting without keyboard use.",
+          "url": "https://t.me/dlmehr/7076"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad سرعت skydive باورنکردنیه فارسی هم خوب می‌فهمه. یک ایده خوب بگید برای یک ویدیوی دو دقیقه‌ای فردا دمو بسازم",
+          "url": "https://t.me/dlmehr/7056"
+        }
+      ]
+    },
     {
       "id": 7055,
       "date": "2026-12-15T05:13:09+00:00",
