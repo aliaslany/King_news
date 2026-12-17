@@ -1,6 +1,160 @@
 {
-  "updatedAt": "2026-12-16T15:57:09.490521+00:00",
+  "updatedAt": "2026-12-17T11:39:23.734430+00:00",
   "news": [
+    {
+      "id": 7094,
+      "date": "2026-12-17T05:08:42+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7094",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — سوندار پیچای مدل امنیت سایبری Gemini Titanium را با قابلیت کشف و رفع آسیب‌پذیری و دسترسی محدود به شرکای تأییدشده معرفی کرد.",
+          "url": "https://t.me/dlmehr/7079"
+        },
+        {
+          "title": "۲ — پادکست Anthropic از کاربرد عامل‌های هوش مصنوعی در پژوهش زیستی و شناسایی خانواده‌ای بالقوه تازه از ژن‌ها پس از حدود ۲۱ ساعت جست‌وجو گزارش می‌دهد.",
+          "url": "https://t.me/dlmehr/7080"
+        },
+        {
+          "title": "۳ — نوت‌بوک‌ال‌ام قالب آزمایشی مرور صوتی فراگیر را با موسیقی، جلوه‌های صوتی و امکان تعیین نقش و تعداد مجریان تا ۱۰ نفر معرفی کرد.",
+          "url": "https://t.me/dlmehr/7081"
+        },
+        {
+          "title": "۴ — شرکت Physical Intelligence مدل چندوجهی π₁ را معرفی کرد که به‌گفته شرکت، دستورهای پیچیده و کارهای طولانی‌تری مانند آشپزی و ساخت دسته‌سیم را انجام می‌دهد.",
+          "url": "https://t.me/dlmehr/7082"
+        },
+        {
+          "title": "۵ — شرکت Nous Research برنامه رسمی Hermes Mobile را برای آیفون، آیپد و اندروید با قابلیت پژوهش، نگارش، کدنویسی و خودکارسازی از گوشی عرضه کرده است.",
+          "url": "https://t.me/dlmehr/7083"
+        },
+        {
+          "title": "۶ — تیم a16z Frontier در مجموعه ۲۵ پیش‌بینی برای ۲۰۲۷، همکاری عامل‌ها، بازار خدمات آن‌ها و کاربردهای تجاری رایانش با نورون‌های زنده را بررسی می‌کند.",
+          "url": "https://t.me/dlmehr/7084"
+        },
+        {
+          "title": "۷ — سوندار پیچای مدل‌های Gemini Live 1 و Gemini Live Duplex 1 را معرفی کرد؛ اولی برای عامل‌های صوتی و دومی با توانایی دیدن، شنیدن و صحبت‌کردن هم‌زمان.",
+          "url": "https://t.me/dlmehr/7085"
+        },
+        {
+          "title": "۸ — کاربر localghost مدعی است Astra 6.3 حتی بدون صفحه‌کلید یا با جای‌گیری نادرست انگشتان، متن موردنظر او را تشخیص می‌دهد.",
+          "url": "https://t.me/dlmehr/7086"
+        },
+        {
+          "title": "۹ — الکساندر وانگ مدل‌های muse video 2 و muse image 2 را معرفی کرد و از تولید، گسترش و ویرایش محتوا همراه با ساخت هم‌زمان صدا و تصویر خبر داد.",
+          "url": "https://t.me/dlmehr/7087"
+        },
+        {
+          "title": "۱۰ — کاربر DeonMen مدعی کسب بیش از ۶۰ تطبیق در Hinge طی یک شب با ChatGPT Skydive است؛ ابزار منتشرشده‌اش صرفاً الگوی نگارش پیام با بازبینی و ارسال دستی است.",
+          "url": "https://t.me/dlmehr/7088"
+        },
+        {
+          "title": "۱۱ — شرکت Axiom از همکاری با بنیاد OpenSSL برای راستی‌آزمایی صوری نرم‌افزاری خبر داد که به‌گفته آن، امنیت ۳٫۲ میلیارد دستگاه را تأمین می‌کند.",
+          "url": "https://t.me/dlmehr/7089"
+        },
+        {
+          "title": "۱۲ — بنیاد Open Intelligence در نامه‌ای به کنگره، با حمایت چهره‌هایی چون اندرو اِن‌جی، خواستار رد شکل فعلی طرح TRACE و الزام احراز هویت برای دسترسی به برخی مدل‌های خارجی شد.",
+          "url": "https://t.me/dlmehr/7090"
+        },
+        {
+          "title": "۱۳ — حساب رسمی Claude، خدمت Radical Health را معرفی کرد که به بیماران سرطان در سراسر آمریکا نظر تخصصی درمانی و پشتیبانی شبانه‌روزی پرستاری ارائه می‌دهد و با کمک Claude ساخته شده است.",
+          "url": "https://t.me/dlmehr/7091"
+        },
+        {
+          "title": "۱۴ — شرکت Voltai محصول Bitlevel را برای راستی‌آزمایی صوری تراشه معرفی کرد و مدعی شد بدون نیاز به تخصص این حوزه، برای طرح‌های بزرگ نیز قابل استفاده است.",
+          "url": "https://t.me/dlmehr/7092"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/sundarpichai/status/2133230996388827377?a=BwNGnllm75dk_7il6T0&s=52",
+          "url": "https://t.me/dlmehr/7079"
+        }
+      ]
+    },
+    {
+      "id": 7093,
+      "date": "2026-12-17T05:07:11+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7093",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — Sundar Pichai announced Gemini Titanium, a cybersecurity model Google says leads exploit and patching benchmarks, available to vetted partners through Fairwind Beacon.",
+          "url": "https://t.me/dlmehr/7079"
+        },
+        {
+          "title": "2 — Anthropic's podcast explores AI-assisted scientific discovery, describing a multi-agent genome-mining system that flagged an unusual gene family after roughly 21 hours.",
+          "url": "https://t.me/dlmehr/7080"
+        },
+        {
+          "title": "3 — NotebookLM announced beta Immersive Audio Overviews with music, sound effects, customizable show formats and up to ten hosts with assigned roles.",
+          "url": "https://t.me/dlmehr/7081"
+        },
+        {
+          "title": "4 — Physical Intelligence introduced Pi 1, an action-native multimodal model it says handles longer, complex tasks, demonstrating cooking, grocery unloading and wire-harness assembly.",
+          "url": "https://t.me/dlmehr/7082"
+        },
+        {
+          "title": "5 — Nous Research's official Hermes Mobile app is listed for iPhone, iPad and Android, offering research, writing, coding and automation from a phone.",
+          "url": "https://t.me/dlmehr/7083"
+        },
+        {
+          "title": "6 — a16z Frontier published 25 predictions for 2027, covering specialized agent collaboration, agent marketplaces, scientific discovery and early commercial computing with living neurons.",
+          "url": "https://t.me/dlmehr/7084"
+        },
+        {
+          "title": "7 — Pichai announced Gemini Live 1 for voice agents and Live Duplex 1 for simultaneous seeing, listening and speaking, claiming first and third places on a speech-to-speech index.",
+          "url": "https://t.me/dlmehr/7085"
+        },
+        {
+          "title": "8 — Localghost claims Astra 6.3 can infer intended typing without a keyboard, even with incorrect finger positions, suggesting possibilities for new computer input methods.",
+          "url": "https://t.me/dlmehr/7086"
+        },
+        {
+          "title": "9 — Alexandr Wang announced Muse Video 2 and Muse Image 2, describing generation, extension and editing capabilities with audio produced alongside visuals.",
+          "url": "https://t.me/dlmehr/7087"
+        },
+        {
+          "title": "10 — DeonMen claims AI-assisted Hinge use yielded over 60 matches and ten scheduled dates overnight; the linked skill only drafts messages for users to review and send.",
+          "url": "https://t.me/dlmehr/7088"
+        },
+        {
+          "title": "11 — Axiom announced an OpenSSL Foundation partnership for formal software verification, saying its initial target is software securing 3.2 billion devices.",
+          "url": "https://t.me/dlmehr/7089"
+        },
+        {
+          "title": "12 — The Open Intelligence Foundation urges Congress to reject the TRACE Act's current form, arguing model-access identity requirements threaten open AI, privacy and free speech.",
+          "url": "https://t.me/dlmehr/7090"
+        },
+        {
+          "title": "13 — Anthropic highlighted Radical Health's use of Claude, saying the service offers US cancer patients expert treatment opinions and round-the-clock nursing support.",
+          "url": "https://t.me/dlmehr/7091"
+        },
+        {
+          "title": "14 — Voltai launched Bitlevel, claiming its chip formal-verification product scales to large designs and can be used without specialist formal-methods expertise.",
+          "url": "https://t.me/dlmehr/7092"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/sundarpichai/status/2133230996388827377?a=BwNGnllm75dk_7il6T0&s=52",
+          "url": "https://t.me/dlmehr/7079"
+        }
+      ]
+    },
     {
       "id": 7078,
       "date": "2026-12-16T05:08:17+00:00",
