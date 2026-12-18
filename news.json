@@ -1,6 +1,208 @@
 {
-  "updatedAt": "2026-12-17T11:39:23.734430+00:00",
+  "updatedAt": "2026-12-18T11:16:08.744179+00:00",
   "news": [
+    {
+      "id": 7116,
+      "date": "2026-12-18T05:08:35+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7116",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — به‌گزارش نویسنده، مدل وزن‌باز ۲۷میلیاردی Noema-1.5 از Sabi در ۸ مورد از ۱۱ آزمون از GPT-6 Luna بهتر بوده است.",
+          "url": "https://t.me/dlmehr/7095"
+        },
+        {
+          "title": "۲ — به‌گفتهٔ Unsloth، تنظیم دقیق Qwen4 با ۸ گیگابایت حافظهٔ گرافیکی ممکن شده و نوت‌بوک رایگان آن در دسترس است.",
+          "url": "https://t.me/dlmehr/7096"
+        },
+        {
+          "title": "۳ — کاربری می‌گوید با دوربین رو به بوم خالی، از Skydive خواسته نقاشی‌کردن یک تصویرِ صفحه را به او آموزش دهد.",
+          "url": "https://t.me/dlmehr/7097"
+        },
+        {
+          "title": "۴ — مدیر کانال اعلام کرد دو هفتهٔ آینده کمتر آنلاین است و از مخاطبان خواست خبرهای جالب را در چت بفرستند.",
+          "url": "https://t.me/dlmehr/7098"
+        },
+        {
+          "title": "۵ — شرکت Anthropic چندصد حدس زیست‌شناختی Claude را منتشر کرد و تا ۱۰۰ میلیون دلار کمک‌هزینه برای آزمودن آن‌ها اختصاص داد.",
+          "url": "https://t.me/dlmehr/7099"
+        },
+        {
+          "title": "۶ — شرکت Mistral مدل‌های باز Mistral 5 Nano و Flash، موسوم به NemoChonks، را با پیش‌آموزش مشترک NVIDIA معرفی کرد.",
+          "url": "https://t.me/dlmehr/7100"
+        },
+        {
+          "title": "۷ — شرکت General Reasoning مدل ۲۰میلیاردی ChatY2K را با دانش محدود به پایان ۱۹۹۹ برای ارزیابی کشف علمی و پیش‌بینی معرفی کرد.",
+          "url": "https://t.me/dlmehr/7101"
+        },
+        {
+          "title": "۸ — نویسنده مدعی است در میان یافته‌های احتمالی Claude، سرنخی از بیست‌وسومین اسیدآمینهٔ کدگذاری‌شدهٔ ژنتیکی وجود دارد.",
+          "url": "https://t.me/dlmehr/7102"
+        },
+        {
+          "title": "۹ — شرکت Thinking Machines مدل Inkling Interaction را برای تعامل هم‌زمان با صدا، ویدئو و صفحه‌نمایش و اجرای موازی کارها معرفی کرد.",
+          "url": "https://t.me/dlmehr/7103"
+        },
+        {
+          "title": "۱۰ — شرکت OpenAI نخستین گزارش اثرگذاری منفعت عمومی خود را دربارهٔ پیشرفت هوش مصنوعی، دسترسی، کنترل انسانی و رشد مسئولانه منتشر کرد.",
+          "url": "https://t.me/dlmehr/7104"
+        },
+        {
+          "title": "۱۱ — نویسنده مدعی است روش تازهٔ ضرب ماتریسی، بدون تغییر سخت‌افزار، سرعت پردازنده‌های گرافیکی پرچم‌دار را ۲۰ تا ۳۷ درصد افزایش می‌دهد.",
+          "url": "https://t.me/dlmehr/7105"
+        },
+        {
+          "title": "۱۲ — ناتان لمبرت درس بازضبط‌شده‌ای دربارهٔ یادگیری تقویتی مدل‌های زبانی، سامانه‌های ناهمگام و مرکزدهی امتیاز منتشر کرد.",
+          "url": "https://t.me/dlmehr/7106"
+        },
+        {
+          "title": "۱۳ — مجموعهٔ Y Combinator سایت Astra Games را برای نمایش بازی‌ها، جهان‌های سه‌بعدی و ویدئوهای ساخته‌شده با هوش مصنوعی راه‌اندازی کرد.",
+          "url": "https://t.me/dlmehr/7107"
+        },
+        {
+          "title": "۱۴ — مؤسسهٔ Ai2 کد تنظیم دقیق مدل‌های ۴ و ۸میلیاردی Molmo 3 را برای سازگارکردن آن‌ها با داده‌های کاربران منتشر کرد.",
+          "url": "https://t.me/dlmehr/7108"
+        },
+        {
+          "title": "۱۵ — تیم Devin گزارش داد جایگزینی Opus 5.5 با Gemini 4 Neon در بخشی از نشست‌ها، تکمیل کار را ۴٫۸ درصد افزایش داده است.",
+          "url": "https://t.me/dlmehr/7109"
+        },
+        {
+          "title": "۱۶ — پژوهشگران Microsoft Research گزارش دادند تیم ۱۶عاملی Agensh 1.5 با بودجهٔ زمانی برابر، از تک‌عامل ارزان‌تر و موفق‌تر عمل کرده است.",
+          "url": "https://t.me/dlmehr/7110"
+        },
+        {
+          "title": "۱۷ — پژوهشگران SuperSafe چارچوبی معرفی کردند که ربات Unitree G1 را با یک سیاست کنترلی، هم‌زمان به تقلید حرکات و اجتناب از موانع قادر می‌کند.",
+          "url": "https://t.me/dlmehr/7111"
+        },
+        {
+          "title": "۱۸ — پژوهشی گزارش داد جلوگیری از تکرار اطلاعات مشترک، دقت گروه ۱۷عاملی Gemma را از ۱۰٫۲ درصد به بالای ۹۱ درصد رسانده است.",
+          "url": "https://t.me/dlmehr/7112"
+        },
+        {
+          "title": "۱۹ — ساموئل رودریگز تأکید کرد حدس‌های زیستی Claude جای آزمایش را نمی‌گیرند و تسریع اعتبارسنجی، شرط پیشرفت پزشکی است.",
+          "url": "https://t.me/dlmehr/7113"
+        },
+        {
+          "title": "۲۰ — نویسنده مدعی است با مدل تعاملی Thinking Machines می‌توان از بشقاب برای کنترل خودرو استفاده کرد.",
+          "url": "https://t.me/dlmehr/7114"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://x.com/kimmonismus/status/2133486927470874662?s=20",
+          "url": "https://t.me/dlmehr/7095"
+        }
+      ]
+    },
+    {
+      "id": 7115,
+      "date": "2026-12-18T05:06:41+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7115",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — A shared report says Sabi's open-weight 27B Noema-1.5 beats GPT-6 Luna on eight of 11 benchmarks.",
+          "url": "https://t.me/dlmehr/7095"
+        },
+        {
+          "title": "2 — Unsloth says Qwen4 35B fine-tuning fits in 8GB VRAM, with free notebooks and up to 3x faster training.",
+          "url": "https://t.me/dlmehr/7096"
+        },
+        {
+          "title": "3 — Covacut describes asking Skydive to teach screenshot painting with a webcam pointed at a blank canvas.",
+          "url": "https://t.me/dlmehr/7097"
+        },
+        {
+          "title": "4 — The channel author expects to be less active for two weeks and invites readers to share interesting news in chat.",
+          "url": "https://t.me/dlmehr/7098"
+        },
+        {
+          "title": "5 — Anthropic published hundreds of unconfirmed Claude biology conjectures and offered up to $100 million to test them.",
+          "url": "https://t.me/dlmehr/7099"
+        },
+        {
+          "title": "6 — Mistral announced open-weight Mistral 5 Nano and Flash, jointly pretrained with NVIDIA, with 7B and 24B active parameters.",
+          "url": "https://t.me/dlmehr/7100"
+        },
+        {
+          "title": "7 — General Reasoning introduced ChatY2K, a 20B model with a December 1999 knowledge cutoff, for discovery and forecasting research.",
+          "url": "https://t.me/dlmehr/7101"
+        },
+        {
+          "title": "8 — A shared post highlights a possible 23rd genetically encoded amino acid among Anthropic's unconfirmed biology findings.",
+          "url": "https://t.me/dlmehr/7102"
+        },
+        {
+          "title": "9 — Thinking Machines launched Inkling Interaction for real-time voice, video and screen collaboration alongside parallel agent tasks.",
+          "url": "https://t.me/dlmehr/7103"
+        },
+        {
+          "title": "10 — OpenAI's first Public Benefit Impact Report covers research, access, safety and responsible growth, claiming 1.2 billion weekly users.",
+          "url": "https://t.me/dlmehr/7104"
+        },
+        {
+          "title": "11 — Zuzanna Pathway claims a matrix-multiplication advance speeds flagship NVIDIA and AMD GPUs by 20–37% without hardware changes.",
+          "url": "https://t.me/dlmehr/7105"
+        },
+        {
+          "title": "12 — Nathan Lambert shared a lecture on LLM reinforcement learning, asynchronous systems, training-inference mismatch and score centering.",
+          "url": "https://t.me/dlmehr/7106"
+        },
+        {
+          "title": "13 — Y Combinator launched Astra Games to showcase AI-made 3D games, worlds and videos, with prompts to remix.",
+          "url": "https://t.me/dlmehr/7107"
+        },
+        {
+          "title": "14 — Ai2 released fine-tuning code for Molmo 3's 4B and 8B vision-language models to adapt them to custom data.",
+          "url": "https://t.me/dlmehr/7108"
+        },
+        {
+          "title": "15 — Devin's team reports Gemini 4 Neon improved completion and reduced complaints versus Opus 5.5, while Opus led on verification and UI polish.",
+          "url": "https://t.me/dlmehr/7109"
+        },
+        {
+          "title": "16 — Microsoft Research reports Agensh 1.5's 16-agent teams improved coding cost-performance over one agent at equal agent-hour budgets.",
+          "url": "https://t.me/dlmehr/7110"
+        },
+        {
+          "title": "17 — SuperSafe researchers report one learned policy lets a Unitree G1 track 40 human motions while evading obstacles.",
+          "url": "https://t.me/dlmehr/7111"
+        },
+        {
+          "title": "18 — Researchers report sharing only missing facts curbs multi-agent echo, raising 17-agent Gemma accuracy from 10.2% to above 91%.",
+          "url": "https://t.me/dlmehr/7112"
+        },
+        {
+          "title": "19 — S. G. Rodriques praises Claude Conjectures but argues experimental verification, not just intelligence, limits biological progress.",
+          "url": "https://t.me/dlmehr/7113"
+        },
+        {
+          "title": "20 — Vitoria Lima claims Thinking Machines' interaction model enables driving a car using a plate as the control.",
+          "url": "https://t.me/dlmehr/7114"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://x.com/kimmonismus/status/2133486927470874662?s=20",
+          "url": "https://t.me/dlmehr/7095"
+        }
+      ]
+    },
     {
       "id": 7094,
       "date": "2026-12-17T05:08:42+00:00",
