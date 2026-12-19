@@ -1,6 +1,104 @@
 {
-  "updatedAt": "2026-12-18T11:16:08.744179+00:00",
+  "updatedAt": "2026-12-19T10:44:41.376197+00:00",
   "news": [
+    {
+      "id": 7125,
+      "date": "2026-12-19T05:08:57+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7125",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — مگنوس کارلسن در گفت‌وگو با جو روگن می‌گوید شانسی برای شکست موتور شطرنج گوشی در بالاترین سطح ندارد و شبکه‌های عصبی، به‌ویژه در شناخت امنیت بلندمدت شاه، درک شطرنج‌بازان را دگرگون کرده‌اند.",
+          "url": "https://t.me/dlmehr/7117"
+        },
+        {
+          "title": "۲ — گوگل دیپ‌مایند از عرضهٔ Gemini Helium با تمرکز بر سرعت و بهره‌وری خبر داد و مدعی عملکرد برتر در ردهٔ خود در برنامه‌نویسی، استدلال و گردش‌کارهای پیچیده شد.",
+          "url": "https://t.me/dlmehr/7118"
+        },
+        {
+          "title": "۳ — آنتروپیک اعلام کرد نسخهٔ تازهٔ FlashProve، نمونهٔ پژوهشی اثبات رمزنگاری‌شدهٔ سازگاری پاسخ‌ها با مدل تعهدشده، تا ۳۰ برابر کارآمدتر شده و امکان اثبات اجرای تدابیر ایمنی و پنهان‌سازی معماری مدل را فراهم می‌کند.",
+          "url": "https://t.me/dlmehr/7119"
+        },
+        {
+          "title": "۴ — طبق پژوهش داخلی OpenAI دربارهٔ نظارت انسانی، تصمیم‌های طراحی پژوهشِ Codex از آوریل تا نوامبر ۱۶ برابر شد و پژوهشگران در پرسش‌های پاسخ‌داده‌شده دربارهٔ مهم‌ترین تصمیم‌های عامل، تنها ۵۱ درصد پاسخ درست دادند.",
+          "url": "https://t.me/dlmehr/7120"
+        },
+        {
+          "title": "۵ — آنتروپیک اعلام کرد از نسخهٔ بعدی Opus پژوهش پیش‌آموزش مدل‌های زبانی بزرگ را با اطلاع کاربر و امکان بازگشت به مدل قدیمی‌تر مسدود می‌کند و از زمان Fable 5.2 نیز رشد توان پژوهشی مدل‌های عمومی را محدود کرده، اما برنامه‌نویسی معمول و یادگیری ماشینِ غیرزبانی هدف این محدودیت‌ها نیستند.",
+          "url": "https://t.me/dlmehr/7121"
+        },
+        {
+          "title": "۶ — متا از انتشار Muse Glimmer 1.5، مدل چندوجهی ۳۰ میلیاردپارامتری با وزن‌های باز و مجوز Apache 2.0، خبر داد که به‌گفتهٔ این شرکت روی رایانهٔ سازگار با یک پردازندهٔ گرافیکی مصرفی اجرا می‌شود و در برنامه‌نویسی و کارهای عاملی عملکردی پیشرو در ردهٔ خود دارد.",
+          "url": "https://t.me/dlmehr/7122"
+        },
+        {
+          "title": "۷ — به‌گفتهٔ OpenAI، مدل‌های این شرکت در همکاری با Etched، با دریافت مستندات معماری تراشه‌ای خارج از داده‌های آموزشی خود، هستهٔ محاسباتی Kimi-K3 MLA را از صفر ساختند و طی ۲۸ ساعت به ۹۷ درصد سقف عملکرد برآوردشده رساندند.",
+          "url": "https://t.me/dlmehr/7123"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/yourfavherzern/status/2133747402473357330?s=35",
+          "url": "https://t.me/dlmehr/7117"
+        }
+      ]
+    },
+    {
+      "id": 7124,
+      "date": "2026-12-19T05:06:28+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7124",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — Magnus Carlsen told Joe Rogan he cannot beat a top-level phone chess engine and said neural networks have transformed players' understanding of long-term king safety.",
+          "url": "https://t.me/dlmehr/7117"
+        },
+        {
+          "title": "2 — Google DeepMind announced Gemini Helium, claiming speed, efficiency and best-in-class capabilities for coding, reasoning and complex workflows.",
+          "url": "https://t.me/dlmehr/7118"
+        },
+        {
+          "title": "3 — Anthropic says its updated FlashProve inference-verification prototype offers up to 30-fold higher proving throughput, longer contexts, private model architectures and proofs that safeguards were applied.",
+          "url": "https://t.me/dlmehr/7119"
+        },
+        {
+          "title": "4 — OpenAI reports that Codex research-design decisions rose 16-fold from April to November, while researchers correctly answered only 51% of attempted questions about decisions they rated most important.",
+          "url": "https://t.me/dlmehr/7120"
+        },
+        {
+          "title": "5 — Anthropic says its next Opus will block LLM pretraining research with fallback to older models, alongside training changes limiting public models' AI-research gains and a delay of at least six weeks to its next major pretraining run.",
+          "url": "https://t.me/dlmehr/7121"
+        },
+        {
+          "title": "6 — Meta released Muse Glimmer 1.5, a 30-billion-parameter open-weights multimodal model under Apache 2.0, claiming stronger coding and agent capabilities on supported local hardware with a single consumer GPU.",
+          "url": "https://t.me/dlmehr/7122"
+        },
+        {
+          "title": "7 — OpenAI says its models built and optimized a Kimi-K3 MLA kernel for Etched's chip architecture, absent from their training data, reaching 97% of its estimated performance ceiling in 28 hours.",
+          "url": "https://t.me/dlmehr/7123"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/yourfavherzern/status/2133747402473357330?s=35",
+          "url": "https://t.me/dlmehr/7117"
+        }
+      ]
+    },
     {
       "id": 7116,
       "date": "2026-12-18T05:08:35+00:00",
