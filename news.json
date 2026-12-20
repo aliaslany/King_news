@@ -1,6 +1,104 @@
 {
-  "updatedAt": "2026-12-19T10:44:41.376197+00:00",
+  "updatedAt": "2026-12-20T10:47:50.514812+00:00",
   "news": [
+    {
+      "id": 7135,
+      "date": "2026-12-20T05:08:21+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7135",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — شرکت Prime Intellect مدل بازگشتی INTELLECT-4 را با ۲۸۴ میلیارد پارامتر کل و ۱۳ میلیارد پارامتر فعال، وزن‌های باز با مجوز MIT و دسترسی رایگان در Prime Agent برای برنامه‌نویسی بلندمدت و هماهنگی چندعامل معرفی کرد.",
+          "url": "https://t.me/dlmehr/7126"
+        },
+        {
+          "title": "۲ — نویسندهٔ پست مدعی است Qwen3-8B را بدون تغییر فایل وزن‌ها، با نگاشت صفحات حافظهٔ لینوکس و فقط ۱۸ تا ۲۳ کیبی‌بایت داده تنظیم کرده و در آزمون‌های ریاضی و SQL به ۹۹ درصد کیفیت LoRA، بدون محاسبات اضافی روی پردازنده، رسیده است.",
+          "url": "https://t.me/dlmehr/7128"
+        },
+        {
+          "title": "۳ — مایکل دل، ابزار Skydive شرکت OpenAI در ویندوز و Quick Write از Claude را بزرگ‌ترین تغییر تعامل با رایانه از زمان ماوس توصیف کرد و بر درخواست کارها از رایانه با گفتار تأکید داشت.",
+          "url": "https://t.me/dlmehr/7129"
+        },
+        {
+          "title": "۴ — اندرو کوران از حل یک مسئلهٔ دیگر هزاره خبر داد و به مقاله‌ای ارجاع داد که مدعی اثبات بخش برابری رتبه در حدس برچ و سوینرتون‌دایر برای منحنی‌های بیضوی روی اعداد گویاست.",
+          "url": "https://t.me/dlmehr/7130"
+        },
+        {
+          "title": "۵ — پایگاه alphaXiv گزارش داد مدلی داخلی از OpenAI راه‌حلی برای حدس برچ و سوینرتون‌دایر پیشنهاد کرده است؛ مقالهٔ مدعی اثبات برابری رتبه، در نسخهٔ بازنگری‌شده به ۸۹۶ صفحه رسیده است.",
+          "url": "https://t.me/dlmehr/7131"
+        },
+        {
+          "title": "۶ — نویسندهٔ پست از انتشار مجوز «MIT + NO CLAUDE» خبر داد که به‌گفتهٔ او استفادهٔ Anthropic از کد و مشتقات آن، حتی وزن‌های مدل، را ممنوع می‌کند و پروژه‌هایی از جمله llm.asm به آن روی آورده‌اند.",
+          "url": "https://t.me/dlmehr/7132"
+        },
+        {
+          "title": "۷ — بهراد نیشابور از توسعهٔ Lor در Mirendil برای شتاب‌بخشی به پژوهش هوش مصنوعی گفت؛ در مقابل، Anthropic اعلام کرد در نسخهٔ بعدی Opus پژوهش پیش‌آموزش مدل‌های زبانی را مسدود و سرعت بهبود توان پژوهشی مدل‌های عمومی را محدود می‌کند.",
+          "url": "https://t.me/dlmehr/7133"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://x.com/PrimeIntellect/status/2134141352564969675?s=19",
+          "url": "https://t.me/dlmehr/7126"
+        }
+      ]
+    },
+    {
+      "id": 7134,
+      "date": "2026-12-20T05:05:58+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7134",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — Prime Intellect introduced INTELLECT-4, a recursive language model for long-horizon coding, knowledge work and multi-agent orchestration, with 284B total parameters, 13B active parameters and MIT-licensed open weights.",
+          "url": "https://t.me/dlmehr/7126"
+        },
+        {
+          "title": "2 — A developer claims to have adapted Qwen3-8B through Linux memory-page mappings without changing its weights file, using 18–23 KiB per adaptation and achieving 99% of LoRA quality on SQL and math tasks with no extra CPU FLOPs.",
+          "url": "https://t.me/dlmehr/7128"
+        },
+        {
+          "title": "3 — Michael Dell called OpenAI’s Skydive on Windows and Claude’s Quick Write the biggest shift in computer interaction since the mouse, highlighting spoken instructions to PCs.",
+          "url": "https://t.me/dlmehr/7129"
+        },
+        {
+          "title": "4 — Andrew Curran declared another Millennium Problem solved, sharing a manuscript claiming to prove the rank equality in the Birch and Swinnerton-Dyer conjecture for elliptic curves over the rationals.",
+          "url": "https://t.me/dlmehr/7130"
+        },
+        {
+          "title": "5 — AlphaXiv reported that an internal OpenAI model proposed a solution to the Birch and Swinnerton-Dyer rank conjecture, with its accompanying page describing a revised 896-page manuscript rather than independent confirmation.",
+          "url": "https://t.me/dlmehr/7131"
+        },
+        {
+          "title": "6 — A post reports adoption of an “MIT + NO CLAUDE” license that excludes Anthropic and purports to extend restrictions to derivatives and trained model weights, while noting that company-specific exclusions disqualify it as open source.",
+          "url": "https://t.me/dlmehr/7132"
+        },
+        {
+          "title": "7 — Behnam Neyshabur promoted Mirendil’s frontier models and Lor as tools for broadening AI research access, contrasting that approach with Anthropic’s announced blocks on LLM pretraining research in its next Opus model and limits on improvements in LLM research capabilities.",
+          "url": "https://t.me/dlmehr/7133"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://x.com/PrimeIntellect/status/2134141352564969675?s=19",
+          "url": "https://t.me/dlmehr/7126"
+        }
+      ]
+    },
     {
       "id": 7125,
       "date": "2026-12-19T05:08:57+00:00",
