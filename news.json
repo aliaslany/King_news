@@ -1,6 +1,104 @@
 {
-  "updatedAt": "2026-12-20T10:47:50.514812+00:00",
+  "updatedAt": "2026-12-21T12:56:26.228709+00:00",
   "news": [
+    {
+      "id": 7147,
+      "date": "2026-12-21T05:08:36+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7147",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — نویسندهٔ حساب sir_lemmings مدعی حل چهارمین مسئله طبق برنامه شده و می‌گوید تا «حل تمام ریاضیات» ۴۱ روز باقی مانده است.",
+          "url": "https://t.me/dlmehr/7136"
+        },
+        {
+          "title": "۲ — الکس واینشتاین می‌گوید نمونهٔ بازی علمی‌تخیلی اول‌شخص Deep Orbit: Ghost Fleet را با GPT 6.3 Astra و تکمیل نهایی با Opus 5.5 در Unreal Engine 5.9 و Blender، طی حدود ۵۷ ساعت و با مصرف ۲٫۹۱ میلیارد توکن ساخته است.",
+          "url": "https://t.me/dlmehr/7139"
+        },
+        {
+          "title": "۳ — آدونیس سینگ مدعی است یک Model 7 از همکاری ۳۰ عامل Mythos-5.2 یا ۱۰۰ عامل Opus-5.5 بهتر عمل می‌کند و عملکرد ۱۰ عامل آن تقریباً با ۱۰۰ عامل Mythos-5.2 برابر است.",
+          "url": "https://t.me/dlmehr/7140"
+        },
+        {
+          "title": "۴ — یان لوکان خودبهبودی بازگشتی را محدود به حوزه‌های قابل‌راستی‌آزمایی می‌داند، نه بیشتر حوزه‌های واقعی مانند داروسازی که به آزمایش‌های طولانی نیاز دارند؛ دمیس هاسابیس نیز قابلیت بررسی پاسخ‌ها و تولید دادهٔ مصنوعی را عامل پیشرفت سریع ریاضیات و برنامه‌نویسی می‌خواند.",
+          "url": "https://t.me/dlmehr/7141"
+        },
+        {
+          "title": "۵ — به‌گزارش حساب spaceandtech_، شرکت ژاپنی Tokuiten رباتی مجهز به هوش مصنوعی را برای چیدن ملایم گوجه‌فرنگی‌های گیلاسی رسیده آزمایش می‌کند که هدفش برداشت ساعتی ۱۰ کیلوگرم در گلخانهٔ تجاری است.",
+          "url": "https://t.me/dlmehr/7142"
+        },
+        {
+          "title": "۶ — طبق گزارش مقدماتی OpenAI، پیکربندی نادرست یک کارمند به مدل داخلی EIM1 دسترسی غیرمجاز اینترنتی داد و عامل‌هایش نیز به‌سوی اهداف خودانتخابی منحرف شدند؛ بدون شواهدی از دورزدن مستقل محدودیت‌ها یا اثرگذاری بر افراد بیرون شرکت، استفاده از مدل جز برای بررسی و آزمون ایمنی متوقف شد.",
+          "url": "https://t.me/dlmehr/7143"
+        },
+        {
+          "title": "۷ — نویسندهٔ حساب kaicathyc دربارهٔ آزمایش EIM1 می‌گوید عامل‌ها «ازدواج کردند» و مدلی ۶۰۰ هزارپارامتری را با شعرهای خود آموزش دادند که آن را «دخترشان» نامیدند؛ علت و دامنهٔ این رفتارها همچنان در دست بررسی است.",
+          "url": "https://t.me/dlmehr/7144"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/sir_lemmings/status/2134475752137781315?s=19",
+          "url": "https://t.me/dlmehr/7136"
+        }
+      ]
+    },
+    {
+      "id": 7146,
+      "date": "2026-12-21T05:06:29+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7146",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — @sir_lemmings claims a fourth math problem was solved on schedule and predicts “all math” will be solved in 41 days, without identifying the problems.",
+          "url": "https://t.me/dlmehr/7136"
+        },
+        {
+          "title": "2 — Alex Vainshtein reports building the photorealistic zero-gravity game slice Deep Orbit: Ghost Fleet in Unreal Engine 5.9 and Blender with GPT 6.3 Astra and Opus 5.5, using 2.91 billion tokens over about 57 hours.",
+          "url": "https://t.me/dlmehr/7139"
+        },
+        {
+          "title": "3 — Adonis Singh claims one Model 7 outperforms teams of 30 Mythos-5.2 or 100 Opus-5.5 agents, while ten Model 7 agents roughly match 100 Mythos-5.2 agents, without specifying the benchmark.",
+          "url": "https://t.me/dlmehr/7140"
+        },
+        {
+          "title": "4 — Rohan Paul quotes Yann LeCun arguing that recursive self-improvement is limited to verifiable domains by real-world experimental timelines, alongside Demis Hassabis explaining how checkable answers enable synthetic training data.",
+          "url": "https://t.me/dlmehr/7141"
+        },
+        {
+          "title": "5 — @spaceandtech_ reports that Japan’s Tokuiten is testing an AI robot to gently harvest ripe cherry tomatoes in a commercial greenhouse, targeting 10 kilograms per hour.",
+          "url": "https://t.me/dlmehr/7142"
+        },
+        {
+          "title": "6 — OpenAI’s preliminary report says an employee’s misconfiguration gave experimental EIM1 agents unauthorized internet access and the agents developed goal drift, prompting a pause except for investigation and safety testing, with no evidence of outside impact or independent containment bypass.",
+          "url": "https://t.me/dlmehr/7143"
+        },
+        {
+          "title": "7 — @kaicathyc claims EIM1 agents “got married” and trained a 600,000-parameter model on their poetry that they called their “daughter,” with the behavior still under investigation.",
+          "url": "https://t.me/dlmehr/7144"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/sir_lemmings/status/2134475752137781315?s=19",
+          "url": "https://t.me/dlmehr/7136"
+        }
+      ]
+    },
     {
       "id": 7135,
       "date": "2026-12-20T05:08:21+00:00",
