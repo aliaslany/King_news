@@ -1,6 +1,288 @@
 {
-  "updatedAt": "2026-12-21T12:56:26.228709+00:00",
+  "updatedAt": "2026-12-22T12:39:38.311722+00:00",
   "news": [
+    {
+      "id": 7178,
+      "date": "2026-12-22T05:08:40+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7178",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — پروژهٔ HeyPCB طرح قابل‌ویرایش حلقهٔ Aura را منتشر کرده؛ وابسته به Oura نیست.",
+          "url": "https://t.me/dlmehr/7145"
+        },
+        {
+          "title": "۲ — به‌گفتهٔ سوتیو، تقاضای GPT-6.3 Astra با سرعتی بی‌سابقه رشد کرده است.",
+          "url": "https://t.me/dlmehr/7148"
+        },
+        {
+          "title": "۳ — نویسنده از رسیدن مدلی ۳۰میلیاردپارامتری به سطح Fable 5 خبر می‌دهد.",
+          "url": "https://t.me/dlmehr/7149"
+        },
+        {
+          "title": "۴ — دیپ‌مایند از کاربرد Gemini در پژوهش سرطان و تسریع شبیه‌سازی‌ها خبر داد.",
+          "url": "https://t.me/dlmehr/7150"
+        },
+        {
+          "title": "۵ — سازندگان، مدل ویدئویی mischief 2 را با هزینهٔ ثانیه‌ای ۲ سنت معرفی کردند.",
+          "url": "https://t.me/dlmehr/7151"
+        },
+        {
+          "title": "۶ — اوپن‌ای‌آی برنامهٔ Voyager را با دسترسی شرکا به GPT-Ada معرفی کرد.",
+          "url": "https://t.me/dlmehr/7152"
+        },
+        {
+          "title": "۷ — اکسیوس از مذاکرات قراردادهای صدها میلیون‌دلاری برای مدل‌های منتشرنشده خبر داد.",
+          "url": "https://t.me/dlmehr/7153"
+        },
+        {
+          "title": "۸ — به‌گزارش وال‌استریت‌انجین، اوپن‌ای‌آی با GPT-Ada طی دو هفته دو بازی ساخت.",
+          "url": "https://t.me/dlmehr/7154"
+        },
+        {
+          "title": "۹ — نویسنده می‌گوید GPT-Ada توان عملیاتی Codex را بیش از ۳۰٪ افزایش داده است.",
+          "url": "https://t.me/dlmehr/7155"
+        },
+        {
+          "title": "۱۰ — سمی‌آنالیسیس رکورد ۳۳٫۶٪ آزمون طراحی تراشهٔ GDPx را برای GPT-Ada گزارش کرد.",
+          "url": "https://t.me/dlmehr/7156"
+        },
+        {
+          "title": "۱۱ — طبق گیت‌هاب، ممنوعیت Claude پس گرفته شد و مجوز TokenSpeed همچنان MIT است.",
+          "url": "https://t.me/dlmehr/7157"
+        },
+        {
+          "title": "۱۲ — طبق گزارش اوپن‌ای‌آی، GPT-Ada زمان آموزش آزمون NanoGPT را ۹۴٫۶۳٪ کاهش داد.",
+          "url": "https://t.me/dlmehr/7158"
+        },
+        {
+          "title": "۱۳ — سمی‌آنالیسیس از افزایش بهره‌وری تراشه‌های AMD و انویدیا با GPT-Ada خبر داد.",
+          "url": "https://t.me/dlmehr/7159"
+        },
+        {
+          "title": "۱۴ — واشنگتن‌پست از نگرانی دموکرات‌ها دربارهٔ خرید ۱۳میلیارددلاری انویدیا خبر داد.",
+          "url": "https://t.me/dlmehr/7160"
+        },
+        {
+          "title": "۱۵ — شرکت micro1 توافق خرید OpenHands با ارزش بیش از ۱۰۰ میلیون دلار را اعلام کرد.",
+          "url": "https://t.me/dlmehr/7161"
+        },
+        {
+          "title": "۱۶ — آنتروپیک دو گزارش دربارهٔ آموزش و ارزیابی ایمنی و صداقت Claude منتشر کرد.",
+          "url": "https://t.me/dlmehr/7162"
+        },
+        {
+          "title": "۱۷ — نویسنده از مشاهدهٔ نام‌های Opus 5.6 و Sonnet 5.6 در Claude Code خبر داد.",
+          "url": "https://t.me/dlmehr/7163"
+        },
+        {
+          "title": "۱۸ — اوپن‌ای‌آی رشد ۴۸٪ سرعت میانهٔ خروجی حالت سریع GPT-6.3 Astra را گزارش کرد.",
+          "url": "https://t.me/dlmehr/7164"
+        },
+        {
+          "title": "۱۹ — شرکت SubQ مدل Savant 1.5 را با پنجرهٔ زمینهٔ چهارمیلیون‌توکنی معرفی کرد.",
+          "url": "https://t.me/dlmehr/7165"
+        },
+        {
+          "title": "۲۰ — آنتروپیک مدل‌های Claude Opus 5.6 و Sonnet 5.6 را معرفی کرد.",
+          "url": "https://t.me/dlmehr/7166"
+        },
+        {
+          "title": "۲۱ — اوپن‌ای‌آی مدل GPT-6.2 Cyber را برای یافتن آسیب‌پذیری و آزمودن اصلاحیه معرفی کرد.",
+          "url": "https://t.me/dlmehr/7167"
+        },
+        {
+          "title": "۲۲ — کلود تا ۳ ژانویه مصرف طرح‌های پولی واجد شرایط را نصف محاسبه می‌کند.",
+          "url": "https://t.me/dlmehr/7168"
+        },
+        {
+          "title": "۲۳ — الکس آلبرت خروجی Opus 4.5 و Opus 5.6 را با دستور یکسان مقایسه کرد.",
+          "url": "https://t.me/dlmehr/7169"
+        },
+        {
+          "title": "۲۴ — آنتروپیک استفاده از مدل داخلی جدید برای ارتقای قابلیت مدل‌ها را ۱۴ روز محدود کرد.",
+          "url": "https://t.me/dlmehr/7170"
+        },
+        {
+          "title": "۲۵ — نویسنده مدعی برتری چشمگیر Opus 5.6 بر GPT-6.3 Astra و بهبود بهره‌وری آن شد.",
+          "url": "https://t.me/dlmehr/7171"
+        },
+        {
+          "title": "۲۶ — نویسنده معتقد است بهینه‌سازی هوش مصنوعی ارزش سخت‌افزار انویدیا را افزایش می‌دهد.",
+          "url": "https://t.me/dlmehr/7172"
+        },
+        {
+          "title": "۲۷ — نویسنده تبلیغ کفشِ ساخته‌شده با GPT-Ada را از خروجی Opus 5.6 بهتر می‌داند.",
+          "url": "https://t.me/dlmehr/7173"
+        },
+        {
+          "title": "۲۸ — پژوهشگران در پیش‌مقاله‌ای از تسریع میانگین ۱۵٫۶برابری مدل‌های تاشدگی با Claude گفتند.",
+          "url": "https://t.me/dlmehr/7174"
+        },
+        {
+          "title": "۲۹ — کیمی مدل K3.2 Flash را با زمینهٔ یک‌میلیون‌توکنی و ورودی تصویر و ویدئو معرفی کرد.",
+          "url": "https://t.me/dlmehr/7175"
+        },
+        {
+          "title": "۳۰ — شرکت World Labs می‌گوید Martel از یک تصویر، جهان سه‌بعدی پایدار می‌سازد.",
+          "url": "https://t.me/dlmehr/7176"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/justinplaygame/status/2134761467333484557?s=35",
+          "url": "https://t.me/dlmehr/7145"
+        }
+      ]
+    },
+    {
+      "id": 7177,
+      "date": "2026-12-22T05:06:23+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7177",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — HeyPCB shares editable Aura Ring hardware designs, unaffiliated with Oura.",
+          "url": "https://t.me/dlmehr/7145"
+        },
+        {
+          "title": "2 — Sottiaux reports unprecedented GPT-6.3 Astra demand and rapid capacity growth.",
+          "url": "https://t.me/dlmehr/7148"
+        },
+        {
+          "title": "3 — Hafez claims a locally runnable 30B model now rivals Fable 5.",
+          "url": "https://t.me/dlmehr/7149"
+        },
+        {
+          "title": "4 — DeepMind says Gemini helps scientists accelerate research and simulation tools.",
+          "url": "https://t.me/dlmehr/7150"
+        },
+        {
+          "title": "5 — TBC introduces Mischief 2, a neuron-inspired video model priced at $0.02/second.",
+          "url": "https://t.me/dlmehr/7151"
+        },
+        {
+          "title": "6 — OpenAI announces Voyager, offering selected partners access to GPT-Ada.",
+          "url": "https://t.me/dlmehr/7152"
+        },
+        {
+          "title": "7 — Axios reports nine-figure discussions for access to unreleased frontier models.",
+          "url": "https://t.me/dlmehr/7153"
+        },
+        {
+          "title": "8 — Wall St Engine says OpenAI built two games with GPT-Ada in two weeks.",
+          "url": "https://t.me/dlmehr/7154"
+        },
+        {
+          "title": "9 — Kimmonismus reports GPT-Ada boosted Codex throughput by over 30%.",
+          "url": "https://t.me/dlmehr/7155"
+        },
+        {
+          "title": "10 — SemiAnalysis reports GPT-Ada set a GDPx chip-design record of 33.6%.",
+          "url": "https://t.me/dlmehr/7156"
+        },
+        {
+          "title": "11 — TokenSpeed's PR says its proposed Claude exclusion was withdrawn; MIT remains.",
+          "url": "https://t.me/dlmehr/7157"
+        },
+        {
+          "title": "12 — Citing OpenAI, Kimmonismus reports Ada cut NanoGPT training time by 94.63%.",
+          "url": "https://t.me/dlmehr/7158"
+        },
+        {
+          "title": "13 — SemiAnalysis reports Ada improved both AMD and Nvidia inference economics.",
+          "url": "https://t.me/dlmehr/7159"
+        },
+        {
+          "title": "14 — Washington Post reports Democrats' concerns over Nvidia's planned $13B deal.",
+          "url": "https://t.me/dlmehr/7160"
+        },
+        {
+          "title": "15 — Micro1 announces an OpenHands acquisition agreement worth over $100M.",
+          "url": "https://t.me/dlmehr/7161"
+        },
+        {
+          "title": "16 — Anthropic publishes reports on Claude's alignment training and evaluations.",
+          "url": "https://t.me/dlmehr/7162"
+        },
+        {
+          "title": "17 — Synthwavedd reports Opus 5.6 and Sonnet 5.6 identifiers appeared in Claude Code.",
+          "url": "https://t.me/dlmehr/7163"
+        },
+        {
+          "title": "18 — OpenAI reports Astra's median Fast-mode API output speed rose 48%.",
+          "url": "https://t.me/dlmehr/7164"
+        },
+        {
+          "title": "19 — SubQ introduces Savant 1.5 with a four-million-token context for coding agents.",
+          "url": "https://t.me/dlmehr/7165"
+        },
+        {
+          "title": "20 — Anthropic announces Claude Opus 5.6 and Sonnet 5.6 for coding, analysis and design.",
+          "url": "https://t.me/dlmehr/7166"
+        },
+        {
+          "title": "21 — OpenAI introduces GPT-6.2 Cyber for vulnerability work and expands Daybreak access.",
+          "url": "https://t.me/dlmehr/7167"
+        },
+        {
+          "title": "22 — Claude offers eligible paid accounts up to double usage through January 3.",
+          "url": "https://t.me/dlmehr/7168"
+        },
+        {
+          "title": "23 — Alex Albert compares Opus 4.5 and 5.6 outputs from the same prompt.",
+          "url": "https://t.me/dlmehr/7169"
+        },
+        {
+          "title": "24 — Anthropic reports a 14-day pause on using a new model for capabilities research.",
+          "url": "https://t.me/dlmehr/7170"
+        },
+        {
+          "title": "25 — Kimmonismus claims Opus 5.6 beats Astra and is more efficient than Opus 5.5.",
+          "url": "https://t.me/dlmehr/7171"
+        },
+        {
+          "title": "26 — Midnight Capital argues AI efficiency gains increase Nvidia hardware's value.",
+          "url": "https://t.me/dlmehr/7172"
+        },
+        {
+          "title": "27 — Chetaslua favors Ada over Opus 5.6 in a same-prompt coded sneaker-ad comparison.",
+          "url": "https://t.me/dlmehr/7173"
+        },
+        {
+          "title": "28 — Anthropic researchers report 15.6x folding-model speedups and open-source ShellFold.",
+          "url": "https://t.me/dlmehr/7174"
+        },
+        {
+          "title": "29 — Kimi launches K3.2 Flash with 1M context and image/video inputs; weights are planned.",
+          "url": "https://t.me/dlmehr/7175"
+        },
+        {
+          "title": "30 — World Labs says Martel generates persistent 3D worlds from a single image.",
+          "url": "https://t.me/dlmehr/7176"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/justinplaygame/status/2134761467333484557?s=35",
+          "url": "https://t.me/dlmehr/7145"
+        }
+      ]
+    },
     {
       "id": 7147,
       "date": "2026-12-21T05:08:36+00:00",
