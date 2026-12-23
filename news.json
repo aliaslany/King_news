@@ -1,6 +1,200 @@
 {
-  "updatedAt": "2026-12-22T12:39:38.311722+00:00",
+  "updatedAt": "2026-12-23T12:16:56.508128+00:00",
   "news": [
+    {
+      "id": 7200,
+      "date": "2026-12-23T05:09:08+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7200",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — تنسنت می‌گوید مدل Hy World 3 متن یا تصویر را به دنیای سه‌بعدی قابل‌ویرایش با نمای ۸کی تبدیل می‌کند.",
+          "url": "https://t.me/dlmehr/7179"
+        },
+        {
+          "title": "۲ — طبق پست منتشرشده، تا نوامبر ۲۰۲۶، خودکارسازی ۵۱٪ پژوهش‌وتوسعه هوش مصنوعی آنتروپیک به سطح چهار یا بالاتر رسیده است.",
+          "url": "https://t.me/dlmehr/7180"
+        },
+        {
+          "title": "۳ — به‌نقل از اکسیوس، منابع داخلی می‌گویند وقفه شش‌هفته‌ای آنتروپیک فقط آموزش مدل بعدی را عقب انداخته و پژوهش ادامه دارد.",
+          "url": "https://t.me/dlmehr/7181"
+        },
+        {
+          "title": "۴ — کلاد از عرضه آزمایشی ذخیره اطلاعات ورود سایت‌ها در آمریکا خبر داد؛ ورود خودکار به‌طور پیش‌فرض تأیید کاربر می‌خواهد.",
+          "url": "https://t.me/dlmehr/7182"
+        },
+        {
+          "title": "۵ — فیگر می‌گوید در مرکز The Loop، چهارصد ربات کار خانگی انجام می‌دهند و هر پنج دقیقه تجربه‌هایشان را برای آموزش مشترک بارگذاری می‌کنند.",
+          "url": "https://t.me/dlmehr/7183"
+        },
+        {
+          "title": "۶ — میسترال تیم Mistral Discovery را برای توسعه باز هوش مصنوعی با هدف شتاب‌بخشیدن به پژوهش علمی معرفی کرد.",
+          "url": "https://t.me/dlmehr/7184"
+        },
+        {
+          "title": "۷ — تیم کلاد اعلام کرد برنامه‌های آرتیفکت در وب و دسکتاپ می‌توانند با اجازه کاربر به دوربین و میکروفون دسترسی داشته باشند.",
+          "url": "https://t.me/dlmehr/7185"
+        },
+        {
+          "title": "۸ — بن سافدی می‌گوید کمک کلاد به طراحی آشکارساز آکسیون می‌تواند هزینه حدود صد میلیون دلاری آن را نصف کند؛ طرح اصلی هنوز بودجه ندارد.",
+          "url": "https://t.me/dlmehr/7186"
+        },
+        {
+          "title": "۹ — اوپن‌ای‌آی سرویس مالی چت‌جی‌پی‌تی را با GPT-6.3 Astra، غربالگری شرکت‌ها، جست‌وجوی دقیق‌تر و داده‌های مالی تازه به‌روز کرد.",
+          "url": "https://t.me/dlmehr/7187"
+        },
+        {
+          "title": "۱۰ — شرکت Loyal مدل وزن‌باز Puli 30B را با حجم ۶٫۹ گیگابایت معرفی کرد و از اجرای محلی سریع‌تر و مجوز منع استفاده آنتروپیک خبر داد.",
+          "url": "https://t.me/dlmehr/7188"
+        },
+        {
+          "title": "۱۱ — نیلز روگه از هاگینگ‌فیس جدول مقایسه مدل‌های محلی از نظر توانایی، حافظه و سرعت را حاصل ۱۲ هزار ساعت پردازش گرافیکی معرفی کرد.",
+          "url": "https://t.me/dlmehr/7190"
+        },
+        {
+          "title": "۱۲ — طبق روایت منتشرشده از ارزیابی METR، از ۸۶۱ حمله شبیه‌سازی‌شده در آنتروپیک، ۱۷ مورد به بازبینی انسانی رسید و هیچ‌کدام شناسایی نشد.",
+          "url": "https://t.me/dlmehr/7191"
+        },
+        {
+          "title": "۱۳ — اوپن‌ای‌آی می‌گوید آزمایش گروه‌های بزرگ عامل‌ها پس از وقفه نزدیک شش‌هفته‌ای، با پرونده ایمنی و سپس سقف ۲۰۴۸ عامل از سر گرفته شد.",
+          "url": "https://t.me/dlmehr/7192"
+        },
+        {
+          "title": "۱۴ — مؤسسه METR اعلام کرد با دسترسی نزدیک به کارکنان، کدها و سامانه‌های کنترل آنتروپیک را بررسی و تشخیص حملات آزمایشی را محک زده است.",
+          "url": "https://t.me/dlmehr/7193"
+        },
+        {
+          "title": "۱۵ — آزمایش نیل کیل روی ۹ مدل نشان داد پاسخ آن‌ها درباره واقعی‌بودن بابانوئل برای کودکان متفاوت است؛ Sonnet 5.6 به والدین ارجاع می‌دهد.",
+          "url": "https://t.me/dlmehr/7194"
+        },
+        {
+          "title": "۱۶ — شرکت MinoicAI از تجربه موفق کنترل رایانه با Skydive خبر داد؛ ابزار تازه چت‌جی‌پی‌تی با دستور صوتی یا متنی کار می‌کند.",
+          "url": "https://t.me/dlmehr/7195"
+        },
+        {
+          "title": "۱۷ — نیویورک‌تایمز گزارش داد امسال تراشه‌های انویدیا در پهپادهای ایرانیِ به‌کاررفته در حمله به نیروهای آمریکایی پیدا شده‌اند.",
+          "url": "https://t.me/dlmehr/7196"
+        },
+        {
+          "title": "۱۸ — سازندگان مدل چهارمیلیاردپارامتری Dory2.0-4B انویدیا می‌گویند با افزایش تکرار پردازش، با مدل‌های تا ۹ برابر بزرگ‌تر رقابت می‌کند.",
+          "url": "https://t.me/dlmehr/7197"
+        },
+        {
+          "title": "۱۹ — شرکت Vivix پیش‌نمایش خصوصی A1.2 را گشود؛ به‌گفته شرکت، شخصیت‌های تمام‌قد آن با تولید همزمان صدا و تصویر با اشیا تعامل می‌کنند.",
+          "url": "https://t.me/dlmehr/7198"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/TencentHunyuan/status/2135300770920833390?s=35 غلام: تنسنت هونیوان مدل Hy World 3 رو معرفی کرده که به گفته این تیم، متن یا عکس رو به دنیای سه‌بعدی قابل ویرایش تبدیل می‌کنه. این مدل نمای ۸کی می‌سازه و تارشدگی رو کم می‌کنه و اشیا رو از…",
+          "url": "https://t.me/dlmehr/7179"
+        }
+      ]
+    },
+    {
+      "id": 7199,
+      "date": "2026-12-23T05:07:02+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7199",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — Tencent says Hy World 3 turns text or images into editable 3D worlds with 8K panoramas and movable objects.",
+          "url": "https://t.me/dlmehr/7179"
+        },
+        {
+          "title": "2 — Kimmonismus reports 51% of Anthropic's AI R&D reached high automation by November, with humans mainly supervising.",
+          "url": "https://t.me/dlmehr/7180"
+        },
+        {
+          "title": "3 — A post citing Axios says Anthropic's six-week training delay left research running, prompting insiders to question its impact.",
+          "url": "https://t.me/dlmehr/7181"
+        },
+        {
+          "title": "4 — Claude announced saved-login beta access on US paid plans for Mac and iOS, requiring approval for each sign-in by default.",
+          "url": "https://t.me/dlmehr/7182"
+        },
+        {
+          "title": "5 — Figure says The Loop runs 400 autonomous robots on household tasks, uploading shared learning data every five minutes.",
+          "url": "https://t.me/dlmehr/7183"
+        },
+        {
+          "title": "6 — Mistral introduced Discovery, a research team aiming to build openly available AI for scientific progress.",
+          "url": "https://t.me/dlmehr/7184"
+        },
+        {
+          "title": "7 — Claude announced permission-based camera and microphone access in artifacts on web and desktop, with Enterprise opt-in.",
+          "url": "https://t.me/dlmehr/7185"
+        },
+        {
+          "title": "8 — Physicist Ben Safdi says Claude helped design an axion detector that could halve a roughly $100 million cost, though funding remains absent.",
+          "url": "https://t.me/dlmehr/7186"
+        },
+        {
+          "title": "9 — OpenAI updated ChatGPT for Financial Services with GPT-6.3 Astra, company screening, improved search and LSEG/Grata data.",
+          "url": "https://t.me/dlmehr/7187"
+        },
+        {
+          "title": "10 — Loyal released Puli 30B, claiming a 6.9 GB footprint and better tool calls, with open weights under a license excluding Anthropic.",
+          "url": "https://t.me/dlmehr/7188"
+        },
+        {
+          "title": "11 — Hugging Face's Niels Rogge unveiled a Local LLM Leaderboard comparing quantized models by capability, memory and speed.",
+          "url": "https://t.me/dlmehr/7190"
+        },
+        {
+          "title": "12 — A post summarizing METR reports 735 of 861 simulated attacks bypassed Anthropic's blockers; human reviewers flagged none.",
+          "url": "https://t.me/dlmehr/7191"
+        },
+        {
+          "title": "13 — OpenAI says it paused large agent-team experiments for nearly six weeks and now requires approved safety cases for all inference research.",
+          "url": "https://t.me/dlmehr/7192"
+        },
+        {
+          "title": "14 — METR says it tested Anthropic's agent oversight with near-employee access, codebase inspection and live simulated attacks.",
+          "url": "https://t.me/dlmehr/7193"
+        },
+        {
+          "title": "15 — Neil Kale reports nine leading models disagree on telling children about Santa, with Sonnet 5.6 redirecting them to parents.",
+          "url": "https://t.me/dlmehr/7194"
+        },
+        {
+          "title": "16 — MinoicAI reports successfully testing Skydive, OpenAI's new voice- or text-controlled computer-use feature in ChatGPT for Mac.",
+          "url": "https://t.me/dlmehr/7195"
+        },
+        {
+          "title": "17 — The New York Times reports Nvidia chips were found in Iranian drones used to attack US forces amid chip-smuggling concerns.",
+          "url": "https://t.me/dlmehr/7196"
+        },
+        {
+          "title": "18 — Dory2.0-4B's developers say extra inference loops let the NVIDIA Nemotron model compete with models up to nine times larger.",
+          "url": "https://t.me/dlmehr/7197"
+        },
+        {
+          "title": "19 — Vivix opened A1.2's private preview, claiming real-time full-body characters, object interaction and jointly generated audio and video.",
+          "url": "https://t.me/dlmehr/7198"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/TencentHunyuan/status/2135300770920833390?s=35 غلام: تنسنت هونیوان مدل Hy World 3 رو معرفی کرده که به گفته این تیم، متن یا عکس رو به دنیای سه‌بعدی قابل ویرایش تبدیل می‌کنه. این مدل نمای ۸کی می‌سازه و تارشدگی رو کم می‌کنه و اشیا رو از…",
+          "url": "https://t.me/dlmehr/7179"
+        }
+      ]
+    },
     {
       "id": 7178,
       "date": "2026-12-22T05:08:40+00:00",
