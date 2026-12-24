@@ -1,6 +1,152 @@
 {
-  "updatedAt": "2026-12-23T12:16:56.508128+00:00",
+  "updatedAt": "2026-12-24T09:18:46.773339+00:00",
   "news": [
+    {
+      "id": 7215,
+      "date": "2026-12-24T05:08:31+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7215",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — به‌نقل از اکسیوس، مدیران امنیتی برای احتمال نیاز به تعویض رمزنگاری ظرف کمتر از شش ماه آماده می‌شوند و OpenAI و آنتروپیک زمان ارتقا را به نیمه نخست ۲۰۲۷ جلو انداخته‌اند.",
+          "url": "https://t.me/dlmehr/7201"
+        },
+        {
+          "title": "۲ — به‌گزارش ساینس‌الرت، تحریک نخاع در هر ۴۷ بیمار دچار فلج حرکتی کامل، حرکت ارادی دست‌کم یک مفصل پا را بدون تمرین ممکن کرد؛ اثر آن بر تحرک روزمره هنوز روشن نیست.",
+          "url": "https://t.me/dlmehr/7202"
+        },
+        {
+          "title": "۳ — کاربر denko0x مدعی است مدل Opus 5.6 بدون سخت‌افزار اضافی آیپد معمولی را به ویژن پرو تبدیل می‌کند، اما جزئیات فنی این ادعا ارائه نشده است.",
+          "url": "https://t.me/dlmehr/7203"
+        },
+        {
+          "title": "۴ — طبق بررسی Epoch AI، مدل‌های وزن‌باز زیر ۴۰ میلیارد پارامتر که روی مک‌بوک ۴۸ گیگابایتی اجرا می‌شوند، به‌طور میانگین با ۱۱٫۲ ماه تأخیر به سطح مدل‌های پیشرو در شاخص توانمندی این مؤسسه می‌رسند.",
+          "url": "https://t.me/dlmehr/7204"
+        },
+        {
+          "title": "۵ — شرکت Fortytwo مدل Laser Blue را برای برنامه‌نویسی و پژوهش، با دسترسی از طریق رابط برنامه‌نویسی و استقرار محلی معرفی کرد و در آزمون‌های خود از مصرف توکن کمتر نسبت به DeepSeek V4.1 Flash خبر داد.",
+          "url": "https://t.me/dlmehr/7205"
+        },
+        {
+          "title": "۶ — حساب wallstengine مدعی تحویل خودران نخستین سایبرکب تسلا بدون فرمان و پدال به مشتری شده و قیمت آن را ۲۹٬۹۹۰ دلار با اشتراک اجباری ماهانه ۲۹۹ دلار اعلام کرده است.",
+          "url": "https://t.me/dlmehr/7206"
+        },
+        {
+          "title": "۷ — شرکت OpenAI پیش‌نمایش ساخت انیمیشن‌های قابل‌ویرایش با مدل GPT-Ada و ابزارهای سه‌بعدی را منتشر کرد؛ دسترسی زودهنگام از طریق برنامه Voyager به شرکت‌ها و مراکز پژوهشی منتخب محدود است.",
+          "url": "https://t.me/dlmehr/7207"
+        },
+        {
+          "title": "۸ — به‌اعلام کلود، ویجت‌های آیفون و اندروید اکنون با درخواست از Opus 5.6 تغییر سبک می‌دهند و تنظیمات قابل‌تغییر دارند؛ در آیفون به صفحه قفل، مرکز کنترل و دکمه اکشن نیز متصل می‌شوند.",
+          "url": "https://t.me/dlmehr/7208"
+        },
+        {
+          "title": "۹ — شرکت OpenAI از افزودن سه عامل آماده و قابل‌سفارشی‌سازی برای عیب‌یابی یکپارچه‌سازی مستمر، بازبینی کد و بررسی امنیتی به نسخه آزمایشی Agents API خبر داد.",
+          "url": "https://t.me/dlmehr/7209"
+        },
+        {
+          "title": "۱۰ — بوریس چرنی، سازنده Claude Code، اعلام کرد با پیشرفت مدل و اضافه‌شدن قابلیت‌ها، شیوه استفاده‌اش نسبت به یک سال قبل تغییر کرده و روش کنونی خود را معرفی می‌کند.",
+          "url": "https://t.me/dlmehr/7210"
+        },
+        {
+          "title": "۱۱ — سم آلتمن با ادعای کاهش داوطلبانه سرعت پیشرفت قابلیت‌های OpenAI برای تمرکز بر ایمنی، پیشنهاد ایجاد نهاد فدرال برای نظارت بر هوش مصنوعی پیشرفته و تعیین حدود توانمندی و الزامات ایمنی را مطرح کرد.",
+          "url": "https://t.me/dlmehr/7211"
+        },
+        {
+          "title": "۱۲ — شرکت OpenAI از بهبود تولید و ترکیب جلوه‌های صوتی، صدای محیط، موسیقی بی‌کلام و گفتار با کیفیت استریوی بالا در ChatGPT و Codex برای بازی‌ها و ویدئوها خبر داد.",
+          "url": "https://t.me/dlmehr/7212"
+        },
+        {
+          "title": "۱۳ — شرکت Odyssey مدل جهان Atlas را معرفی کرد که به‌گفته این شرکت، با ترسیم نقشه و حافظه مبتنی بر آن، جای اشیا را به خاطر می‌سپارد.",
+          "url": "https://t.me/dlmehr/7213"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/kimmonismus/status/2135685664200884693?s=35 غلام: رفیق، طبق گزارش اکسیوس مدیران امنیتی آماده می‌شن که شاید کمتر از شیش ماه برای تغییر رمزنگاری فعلی وقت باشه. این پست می‌گه یه پژوهشگر با GPT-6.3 Astra راه‌های تازه‌ای برای حمله به این…",
+          "url": "https://t.me/dlmehr/7201"
+        }
+      ]
+    },
+    {
+      "id": 7214,
+      "date": "2026-12-24T05:06:16+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7214",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — A post citing Axios says AI advances have accelerated encryption-replacement plans, with OpenAI and Anthropic moving timelines to the first half of 2027.",
+          "url": "https://t.me/dlmehr/7201"
+        },
+        {
+          "title": "2 — ScienceAlert reports spinal stimulation restored some voluntary leg-joint movement in all 47 study participants with motor-complete spinal injuries, but everyday mobility benefits remain unknown.",
+          "url": "https://t.me/dlmehr/7202"
+        },
+        {
+          "title": "3 — User denko0x claims Opus 5.6 gives an ordinary iPad Vision Pro-like capabilities without extra hardware, without explaining how.",
+          "url": "https://t.me/dlmehr/7203"
+        },
+        {
+          "title": "4 — Epoch AI reports laptop-sized open-weight models matched frontier benchmark capability an average of 11.2 months later, with coding agents tested on a 48GB MacBook Pro.",
+          "url": "https://t.me/dlmehr/7204"
+        },
+        {
+          "title": "5 — Fortytwo launched Laser Blue via API and on-premises, claiming its post-trained DeepSeek V4.1 Flash model uses up to tenfold fewer tokens per solved agentic task in its tests.",
+          "url": "https://t.me/dlmehr/7205"
+        },
+        {
+          "title": "6 — Wall St Engine claims Tesla delivered its first steering-wheel-free Cybercab autonomously from Austin, priced at $29,990 plus a mandatory $299 monthly driving-and-maintenance subscription.",
+          "url": "https://t.me/dlmehr/7206"
+        },
+        {
+          "title": "7 — OpenAI previewed GPT-Ada creating editable animations through code and professional 3D tools, with early access for selected organizations through Voyager.",
+          "url": "https://t.me/dlmehr/7207"
+        },
+        {
+          "title": "8 — Claude announced customizable widget styles and settings on iOS and Android, plus iPhone Lock Screen, Control Center and Action button integration.",
+          "url": "https://t.me/dlmehr/7208"
+        },
+        {
+          "title": "9 — OpenAI announced three customizable Agents API beta agents for CI diagnosis, code review and security review, drawing on its internal engineering workflows.",
+          "url": "https://t.me/dlmehr/7209"
+        },
+        {
+          "title": "10 — Claude Code creator Boris Cherny introduced an updated account of his workflow, saying new features and more capable models have changed how he uses it.",
+          "url": "https://t.me/dlmehr/7210"
+        },
+        {
+          "title": "11 — Sam Altman proposed a federal frontier-AI regulator with capability limits and safety requirements, saying OpenAI has slowed capability improvements to prioritize safety and security.",
+          "url": "https://t.me/dlmehr/7211"
+        },
+        {
+          "title": "12 — OpenAI says ChatGPT and Codex now offer improved high-fidelity stereo generation and layering of sound effects, ambience, instrumental music and speech.",
+          "url": "https://t.me/dlmehr/7212"
+        },
+        {
+          "title": "13 — Odyssey introduced Atlas, a world model it says uses map-grounded memory to remember where things are.",
+          "url": "https://t.me/dlmehr/7213"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/kimmonismus/status/2135685664200884693?s=35 غلام: رفیق، طبق گزارش اکسیوس مدیران امنیتی آماده می‌شن که شاید کمتر از شیش ماه برای تغییر رمزنگاری فعلی وقت باشه. این پست می‌گه یه پژوهشگر با GPT-6.3 Astra راه‌های تازه‌ای برای حمله به این…",
+          "url": "https://t.me/dlmehr/7201"
+        }
+      ]
+    },
     {
       "id": 7200,
       "date": "2026-12-23T05:09:08+00:00",
