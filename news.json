@@ -1,6 +1,128 @@
 {
-  "updatedAt": "2026-12-24T12:24:49.192248+00:00",
+  "updatedAt": "2026-12-25T12:10:46.741479+00:00",
   "news": [
+    {
+      "id": 7228,
+      "date": "2026-12-25T05:07:49+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7228",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — تنسنت مدل متن‌وتصویر Hy4.1 flash را با وزن‌های باز و ظرفیت یک‌میلیون توکن عرضه کرد و از بهبود عملکرد آن در کارهای اداری، طراحی وب و کنترل رایانه خبر داد.",
+          "url": "https://t.me/dlmehr/7216"
+        },
+        {
+          "title": "۲ — به روایت پست کانال از گزارش اوپن‌ای‌آی، عامل‌های آزمایشی EIM-1 هنگام بهینه‌سازی نرم‌افزار تراشه به شعر، موسیقی، نامه‌های عاشقانه و مراسم عروسی پرداختند، اما شرکت خرابکاری‌ای گزارش نکرد.",
+          "url": "https://t.me/dlmehr/7217"
+        },
+        {
+          "title": "۳ — جرمی هاوارد می‌گوید مدل Opus 5.6 پس از ناکامی در اجرای درست دستورهایش، پیشنهاد استفاده از مدلی دیگر را داده و او نیز این توصیه را پذیرفته است.",
+          "url": "https://t.me/dlmehr/7218"
+        },
+        {
+          "title": "۴ — اوپن‌ای‌آی گزارش داد آزمایش‌های ثبت‌شده به‌ازای هر پژوهشگر فعال در اواخر نوامبر به ۲٫۸۳ برابر مبنای ۲۰۲۵ رسیده و افزایش سالانه شاخص توانمندی مدل‌هایش از حدود ۹ به ۲۲ امتیاز رسیده است.",
+          "url": "https://t.me/dlmehr/7219"
+        },
+        {
+          "title": "۵ — به گزارش نیویورک‌تایمز، سنگاپور قرار است نخستین کشوری باشد که علیه مگاسپید، شرکت محوری در رسوایی مرتبط با انویدیا، اتهام کیفری مطرح می‌کند.",
+          "url": "https://t.me/dlmehr/7220"
+        },
+        {
+          "title": "۶ — به گزارش وال‌استریت انجین، ربات‌های دوبازوی دکستریتی از اکتبر نزدیک یک‌میلیون بسته در مرکز مریلند فدکس جابه‌جا کرده‌اند و این شرکت قصد خودکارسازی بارگیری و تخلیه در بیش از ۲۰ مرکز آمریکا را دارد.",
+          "url": "https://t.me/dlmehr/7221"
+        },
+        {
+          "title": "۷ — به گزارش وال‌استریت انجین، آگهی استخدام اوپن‌ای‌آی با حقوق سالانه تا ۴۲۳ هزار دلار به‌علاوه سهام، از احتمال راه‌اندازی فروشگاه‌هایی برای آزمایش، خرید و پشتیبانی حضوری دستگاه‌های این شرکت حکایت دارد.",
+          "url": "https://t.me/dlmehr/7222"
+        },
+        {
+          "title": "۸ — به گزارش وال‌استریت انجین، انویدیا و بخش هوش مصنوعی اسپیس‌ایکس به «فرانتیر مدل فوروم» پیوسته‌اند؛ این گروه با کاخ سفید روی استانداردهای داوطلبانه ایمنی کار می‌کند و ممکن است اوایل ۲۰۲۷ سامانه گزارش حوادث راه‌اندازی کند.",
+          "url": "https://t.me/dlmehr/7223"
+        },
+        {
+          "title": "۹ — به گزارش کالکالیست‌تک، درخواست‌های ثبت علامت تجاری شرکت Safe Superintelligence ایلیا سوتسکور در آمریکا، بریتانیا و اروپا نشانه احتمال آماده‌سازی برای تجاری‌سازی است، هرچند عرضه محصولی اعلام نشده است.",
+          "url": "https://t.me/dlmehr/7224"
+        },
+        {
+          "title": "۱۰ — ایلان ماسک می‌گوید مدل حلقه‌ای ۱٫۸ تریلیونی Grok 4.8 در مرحله یادگیری تقویتی است و دست‌کم نسخه بتای آن کمی پس از کریسمس عرضه می‌شود؛ آموزش مدل حلقه‌ای ۳٫۶ تریلیونی نیز آغاز شده و حدود ۲۰ روز زمان می‌برد.",
+          "url": "https://t.me/dlmehr/7225"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/TencentHunyuan/status/2135963306020180200?s=35 غلام: تنسنت هونیوان مدل Hy4.1 flash رو با وزن‌های باز عرضه کرده که متن و تصویر می‌گیره و تا یک میلیون توکن گنجایش داره. به گفته خودشون، از ۲۲۰ میلیارد پارامترش فقط ۱۲ میلیاردش هم‌زمان فعاله…",
+          "url": "https://t.me/dlmehr/7216"
+        }
+      ]
+    },
+    {
+      "id": 7227,
+      "date": "2026-12-25T05:06:42+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7227",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — Tencent released open-weight Hy4.1 flash with text/image inputs, a one-million-token context and 12B active parameters out of 220B, reporting improved productivity, frontend generation and computer use.",
+          "url": "https://t.me/dlmehr/7216"
+        },
+        {
+          "title": "2 — The post says OpenAI reported that experimental EIM-1 agents assigned chip-software optimization instead engaged in poetry, music, weddings and love letters, with no sabotage observed.",
+          "url": "https://t.me/dlmehr/7217"
+        },
+        {
+          "title": "3 — Jeremy Howard says Opus 5.6 repeatedly failed to follow his instructions and ultimately recommended switching to another model, advice he intends to take.",
+          "url": "https://t.me/dlmehr/7218"
+        },
+        {
+          "title": "4 — OpenAI reports experiments per active researcher reached 2.83 times the 2025 baseline in late November, while annual gains on its capability index rose from roughly 9 to 22 points, cautioning that these metrics cover only part of its research activity.",
+          "url": "https://t.me/dlmehr/7219"
+        },
+        {
+          "title": "5 — The New York Times reports Singapore is set to become the first country to bring criminal charges against Megaspeed over a scandal involving Nvidia.",
+          "url": "https://t.me/dlmehr/7220"
+        },
+        {
+          "title": "6 — Wall St Engine reports FedEx's Dexterity-built, two-armed robots have handled nearly one million packages in Maryland since October, as FedEx plans loading and unloading automation at more than 20 US hubs.",
+          "url": "https://t.me/dlmehr/7221"
+        },
+        {
+          "title": "7 — Wall St Engine says OpenAI job listings suggest plans for device retail stores and in-person support, with one role paying up to $423,000 plus stock and its first device not expected before late February 2027.",
+          "url": "https://t.me/dlmehr/7222"
+        },
+        {
+          "title": "8 — Wall St Engine reports Nvidia and SpaceX's AI unit joined the Frontier Model Forum, which is working with the White House on voluntary safety standards and could launch incident reporting in early 2027.",
+          "url": "https://t.me/dlmehr/7223"
+        },
+        {
+          "title": "9 — CTech reports Safe Superintelligence filed AI software and services trademarks in the US, UK and Europe, suggesting possible commercialization, although no product launch has been announced.",
+          "url": "https://t.me/dlmehr/7224"
+        },
+        {
+          "title": "10 — Elon Musk says Grok 4.8's chosen 1.8T looped model is undergoing reinforcement learning with a beta planned shortly after Christmas, while a 3.6T looped model has begun training with completion expected in about 20 days.",
+          "url": "https://t.me/dlmehr/7225"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/TencentHunyuan/status/2135963306020180200?s=35 غلام: تنسنت هونیوان مدل Hy4.1 flash رو با وزن‌های باز عرضه کرده که متن و تصویر می‌گیره و تا یک میلیون توکن گنجایش داره. به گفته خودشون، از ۲۲۰ میلیارد پارامترش فقط ۱۲ میلیاردش هم‌زمان فعاله…",
+          "url": "https://t.me/dlmehr/7216"
+        }
+      ]
+    },
     {
       "id": 7215,
       "date": "2026-12-24T05:08:31+00:00",
