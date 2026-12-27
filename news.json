@@ -1,6 +1,80 @@
 {
-  "updatedAt": "2026-12-26T11:39:29.906857+00:00",
+  "updatedAt": "2026-12-27T11:46:01.116960+00:00",
   "news": [
+    {
+      "id": 7243,
+      "date": "2026-12-27T05:07:35+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7243",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — مصطفی سلیمان می‌گوید هر هفته بیش از ۳۰۰ میلیون نفر درباره سلامت خود از هوش مصنوعی سؤال می‌کنند و بیش از ۹۰ درصد کاربران آن هزینه‌ای نمی‌پردازند.",
+          "url": "https://t.me/dlmehr/7238"
+        },
+        {
+          "title": "۲ — مصطفی سلیمان، مدیرعامل هوش مصنوعی مایکروسافت، می‌گوید مدل‌هایی با ۱۰ برابر محاسبات آموزشی فیبل ۵.۲ در آزمایشگاه‌ها وجود دارند و پیش‌بینی می‌کند نسل ۱۰۰ برابری تابستان آینده برسد و با انتشار متن‌باز پس از ۶ تا ۱۲ ماه، توان هک در سطح دولت‌ها همگانی شود.",
+          "url": "https://t.me/dlmehr/7239"
+        },
+        {
+          "title": "۳ — مایکل از آنتروپیک، آزمایشگاه‌های متن‌باز را به دست‌کم‌گرفتن خطر ابرهوش آزاد متهم می‌کند؛ در مقابل، تکنیوم از نوس ریسرچ خطر بزرگ‌تر را انحصار اکتشافات علمی، حذف مشاغل و کنارگذاشتن انسان‌ها از پیشرفت فکری به‌دست چند شرکت هوش مصنوعی می‌داند.",
+          "url": "https://t.me/dlmehr/7240"
+        },
+        {
+          "title": "۴ — راهول چابرا می‌گوید آتلانتیک به کلاه رابط مغزی سابی و پروژه BrainLLM پرداخته است؛ او هدف این پروژه را پیوند عمیق هوش مصنوعی با فرد، به‌جای کنترل آن، با درک افکار و سازگاری با رفتار و ترجیحات کاربر در محیطی خصوصی و امن توصیف می‌کند.",
+          "url": "https://t.me/dlmehr/7241"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/mustafasuleyman/status/2136825168248889544?s=35 غلام: رفیق، مصطفی سلیمان می‌گه هر هفته بیش از ۳۰۰ میلیون نفر سؤالای سلامتی‌شون رو از هوش مصنوعی می‌پرسن و بالای ۹۰ درصد این کاربرا پولی نمی‌دن. به گفته اون، دانش پزشکی دقیق، فوری و شخصی‌سازی‌شده…",
+          "url": "https://t.me/dlmehr/7238"
+        }
+      ]
+    },
+    {
+      "id": 7242,
+      "date": "2026-12-27T05:05:34+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7242",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — Mustafa Suleyman says over 300 million people ask AI health questions weekly and more than 90% pay nothing, describing personalized medical knowledge as increasingly free at the point of use.",
+          "url": "https://t.me/dlmehr/7238"
+        },
+        {
+          "title": "2 — Microsoft AI CEO Mustafa Suleyman says labs already have models trained with 10 times today's leading compute, predicts 100-fold models by next summer, and warns that open-source releases could follow within 6–12 months, putting nation-state-grade hacking capabilities in anyone's hands.",
+          "url": "https://t.me/dlmehr/7239"
+        },
+        {
+          "title": "3 — Anthropic's Michael argues that open-source labs underestimate freely available superintelligence's dangers, while Nous Research's Teknium warns that a few AI companies could monopolize scientific discovery, eliminate jobs and exclude others from participating.",
+          "url": "https://t.me/dlmehr/7240"
+        },
+        {
+          "title": "4 — Rahul Chhabra says The Atlantic featured Sabi's BrainLLM and brain-interface cap, outlining a vision of human–AI alignment through coupling rather than control, with private, secure personal AI that evolves with users' thoughts, actions and preferences.",
+          "url": "https://t.me/dlmehr/7241"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/mustafasuleyman/status/2136825168248889544?s=35 غلام: رفیق، مصطفی سلیمان می‌گه هر هفته بیش از ۳۰۰ میلیون نفر سؤالای سلامتی‌شون رو از هوش مصنوعی می‌پرسن و بالای ۹۰ درصد این کاربرا پولی نمی‌دن. به گفته اون، دانش پزشکی دقیق، فوری و شخصی‌سازی‌شده…",
+          "url": "https://t.me/dlmehr/7238"
+        }
+      ]
+    },
     {
       "id": 7237,
       "date": "2026-12-26T05:08:10+00:00",
