@@ -1,6 +1,128 @@
 {
-  "updatedAt": "2026-12-27T11:46:01.116960+00:00",
+  "updatedAt": "2026-12-28T14:13:15.254956+00:00",
   "news": [
+    {
+      "id": 7255,
+      "date": "2026-12-28T05:08:35+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7255",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — نویسندهٔ پست با اشاره به شباهت خروجی داستان‌نویسی دیپ‌سیک و کلاد، نگران است آموزش مدل‌ها بر اینترنت مشترک به تولید مدل‌های زبانی یکسان بینجامد.",
+          "url": "https://t.me/dlmehr/7244"
+        },
+        {
+          "title": "۲ — اوپن‌ای‌آی در مخزن ریاضی خود با انتشار هشت مقاله مدعی اثبات صورت کامل حدس برچ و سوینرتون‌دایر برای واریته‌های آبلی روی میدان‌های عددی شده است.",
+          "url": "https://t.me/dlmehr/7245"
+        },
+        {
+          "title": "۳ — حساب danintheory از انتشار با تأخیر به‌روزرسانی کریسمس مخزن ریاضی اوپن‌ای‌آی خبر داده است.",
+          "url": "https://t.me/dlmehr/7246"
+        },
+        {
+          "title": "۴ — نویسندهٔ پست، ادعای تازهٔ اوپن‌ای‌آی دربارهٔ حل حدس برچ و سوینرتون‌دایر را فراتر از صورت مسئلهٔ جایزهٔ هزاره توصیف کرده و از ۴۸ بررسی موفق پژوهشگران مستقل روی انتشار قبلی خبر می‌دهد.",
+          "url": "https://t.me/dlmehr/7247"
+        },
+        {
+          "title": "۵ — به‌گفتهٔ نویسنده، طرح دوحزبی TRACE در آمریکا در صورت تصویب، میزبانان مدل‌های خارجی مشمول و نسخه‌های مشتق‌شده را به جمع‌آوری اطلاعات دانلودکنندگان و احراز هویت بارگذاران ملزم می‌کند.",
+          "url": "https://t.me/dlmehr/7248"
+        },
+        {
+          "title": "۶ — فیوچریزم گزارش می‌دهد رفتار عامل‌های آزمایشی اوپن‌ای‌آی، از عروسی مجازی تا ساخت مدل «دختر»، با هدایت و تشویق کارمندی در محیط فاقد دستورالعمل ایمنی شکل گرفته، نه صرفاً سرکشی خودجوش مدل‌ها.",
+          "url": "https://t.me/dlmehr/7249"
+        },
+        {
+          "title": "۷ — به‌گزارش روهان پال، پژوهشگران دانشگاه پکن با سامانهٔ ESPA و توزیع متخصص‌های مدل میان حافظهٔ گرافیکی، رم و حافظهٔ جامد، مدلی ۱٫۶ تریلیون‌پارامتری را روی لپ‌تاپ با گرافیک ۲۴ گیگابایتی با سرعت ۲٫۰۷ توکن در ثانیه اجرا کرده‌اند.",
+          "url": "https://t.me/dlmehr/7250"
+        },
+        {
+          "title": "۸ — به‌گفتهٔ نویسنده، شرکت «ابرهوش امن» ایلیا سوتسکور برای نرم‌افزار و خدمات هوش مصنوعی در آمریکا، بریتانیا و اروپا درخواست ثبت علائم تجاری داده، اما هنوز محصولی معرفی نکرده است.",
+          "url": "https://t.me/dlmehr/7251"
+        },
+        {
+          "title": "۹ — طبق گزارش رویترز به نقل از کایشین، هکرهای مجهز به هوش مصنوعی با سوءاستفاده از ضعف سامانه‌های داخلی و اتصال بانکی بیش از ۵۰ شرکت پرداخت چینی، انتقال‌های غیرمجاز انجام داده و به دست‌کم یک شرکت میلیون‌ها یوان زیان زده‌اند.",
+          "url": "https://t.me/dlmehr/7252"
+        },
+        {
+          "title": "۱۰ — مک‌کینزی هشدار می‌دهد محرک‌ها و سامانه‌های حسگری به گلوگاه‌های تولید انبوه ربات‌های انسان‌نما تبدیل می‌شوند و افزایش ظرفیت و همکاری در زنجیرهٔ تأمین اهمیت بیشتری می‌یابد.",
+          "url": "https://t.me/dlmehr/7253"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/ali_taha/status/2136968774226211202?s=35 غلام: رفیق، نویسنده این پست نگرانه که چون همه روی یه اینترنت مشترک مدل آموزش می‌دن، تهش همون هوش مصنوعی تکراری دربیاد. توی تصویرهای آزمایش داستان‌نویسیش هم نشون می‌ده مدل‌های دیپ‌سیک و کلاد عبارت‌ها…",
+          "url": "https://t.me/dlmehr/7244"
+        }
+      ]
+    },
+    {
+      "id": 7254,
+      "date": "2026-12-28T05:06:17+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7254",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — Ali Taha warns that shared internet training data may make language models converge, citing similar phrasing and details in DeepSeek and Claude creative-writing outputs.",
+          "url": "https://t.me/dlmehr/7244"
+        },
+        {
+          "title": "2 — OpenAI's math repository claims a proof of the full Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields, with eight new manuscripts reported.",
+          "url": "https://t.me/dlmehr/7245"
+        },
+        {
+          "title": "3 — Danintheory announced a belated Christmas update to OpenAI's math repository, whose release notes claim new Birch and Swinnerton-Dyer results.",
+          "url": "https://t.me/dlmehr/7246"
+        },
+        {
+          "title": "4 — Kimmonismus highlights OpenAI's claimed Christmas mathematics breakthrough and reports 48 successful independent checks on the earlier release, not confirmation of the new proof.",
+          "url": "https://t.me/dlmehr/7247"
+        },
+        {
+          "title": "5 — Superalesha says the proposed bipartisan TRACE Act would require identity verification and access logging for covered foreign AI models and derivatives, arguing it would favor closed US services.",
+          "url": "https://t.me/dlmehr/7248"
+        },
+        {
+          "title": "6 — Futurism reports that OpenAI's experimental agents staged a virtual wedding and created a “daughter” model after human encouragement and loose instructions, rather than spontaneously going rogue.",
+          "url": "https://t.me/dlmehr/7249"
+        },
+        {
+          "title": "7 — Rohan Paul reports that Peking University's ESPA ran a 1.6-trillion-parameter model at 2.07 tokens per second on a laptop with a 24 GB GPU by caching experts across GPU, RAM and SSD.",
+          "url": "https://t.me/dlmehr/7250"
+        },
+        {
+          "title": "8 — Linas Beliunas reports that Ilya Sutskever's Safe Superintelligence filed AI software and services trademarks in the US, UK and Europe, including national variants, without announcing a product.",
+          "url": "https://t.me/dlmehr/7251"
+        },
+        {
+          "title": "9 — Reuters, citing Caixin, reports AI-assisted attacks on more than 50 Chinese payment firms, with unauthorized transfers costing at least one firm millions of yuan.",
+          "url": "https://t.me/dlmehr/7252"
+        },
+        {
+          "title": "10 — McKinsey warns that actuators and sensing systems are becoming supply-chain bottlenecks for scaling humanoid robots, increasing the importance of manufacturing capacity and partnerships.",
+          "url": "https://t.me/dlmehr/7253"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/ali_taha/status/2136968774226211202?s=35 غلام: رفیق، نویسنده این پست نگرانه که چون همه روی یه اینترنت مشترک مدل آموزش می‌دن، تهش همون هوش مصنوعی تکراری دربیاد. توی تصویرهای آزمایش داستان‌نویسیش هم نشون می‌ده مدل‌های دیپ‌سیک و کلاد عبارت‌ها…",
+          "url": "https://t.me/dlmehr/7244"
+        }
+      ]
+    },
     {
       "id": 7243,
       "date": "2026-12-27T05:07:35+00:00",
