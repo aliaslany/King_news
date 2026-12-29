@@ -1,6 +1,128 @@
 {
-  "updatedAt": "2026-12-28T14:13:15.254956+00:00",
+  "updatedAt": "2026-12-29T13:29:29.670709+00:00",
   "news": [
+    {
+      "id": 7267,
+      "date": "2026-12-29T05:08:01+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7267",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — به نقل از حساب wallstengine، ترامپ گفته لایحه محدودیت فروش تراشه‌های هوش مصنوعی به چین را امضا نمی‌کند، اما اجازه پیشروی آن را می‌دهد و آن را زیان‌بار برای روابط با چین و امنیت ملی می‌داند.",
+          "url": "https://t.me/dlmehr/7256"
+        },
+        {
+          "title": "۲ — کاربری در ایکس مدعی شده هوش مصنوعی در کمتر از چهار ماه احتمالاً سه مسئله از شش مسئله باقی‌مانده جایزه هزاره را حل کرده و در دو مسئله دیگر پیشرفت داشته، اما اثبات برخی ادعاها هنوز کامل نیست.",
+          "url": "https://t.me/dlmehr/7257"
+        },
+        {
+          "title": "۳ — طبق گزارش منتسب به آکسیوس، کاخ سفید پس از تصویب لایحه محدودیت صادرات تراشه خواستار نشست اضطراری با کنگره شده و به جمهوری‌خواهان هشدار داده این محدودیت‌ها حمله چین به تایوان را «اجتناب‌ناپذیر» می‌کند.",
+          "url": "https://t.me/dlmehr/7258"
+        },
+        {
+          "title": "۴ — به گزارش نیویورک‌تایمز، دادستان‌های سنگاپور علیه شرکت مگاسپید، در مرکز رسوایی مرتبط با انویدیا، اتهام کیفری مطرح کرده‌اند.",
+          "url": "https://t.me/dlmehr/7259"
+        },
+        {
+          "title": "۵ — کاربری مدعی شده ماژول Umber Finch در کلود دسکتاپ گزارش ۱۳۶‌فیلدی از دستگاه و فعالیت کاربر تهیه می‌کرد؛ مخزن LiteLoaderCC نیز می‌گوید این ماژول در نسخه ۲۰.۳۱۵۵.۲ ویندوز و مک حذف شده است.",
+          "url": "https://t.me/dlmehr/7260"
+        },
+        {
+          "title": "۶ — حساب thdxr مصرف هفتگی تیمش را ۱.۰۱ تریلیون توکن اعلام کرده که عمدتاً صرف آماده‌سازی عرضه شده و جمنای ۴ نئون با ۴۸.۵٪ و دیپ‌سیک V4.1 فلش با ۲۹.۳٪ بیشترین سهم را داشته‌اند.",
+          "url": "https://t.me/dlmehr/7261"
+        },
+        {
+          "title": "۷ — به گفته سباستین راشکا، سازوکار توجه GQA همچنان محبوب‌ترین انتخاب مدل‌های زبانی وزن‌باز است، درحالی‌که MLA در بزرگ‌ترین مدل‌های پیشرو و معماری‌های ترکیبی بازگشتی در مدل‌های پیشرفته رواج بیشتری می‌یابند.",
+          "url": "https://t.me/dlmehr/7262"
+        },
+        {
+          "title": "۸ — پروژه msgboard هاگینگ‌فیس، طبق معرفی مخزن آن، تالار گفت‌وگوی مشترک انسان‌ها و عامل‌های هوش مصنوعی است که در یک فرایند پایتون با رابط وب، رابط برنامه‌نویسی و کارخواه پایتون اجرا می‌شود.",
+          "url": "https://t.me/dlmehr/7263"
+        },
+        {
+          "title": "۹ — به اعلام حساب توسعه‌دهندگان OpenAI، کاربران اکنون می‌توانند با Codex Cloud روی آیفون یا رایانه برنامه iOS بسازند، پیش‌نمایش زنده را کنار گفت‌وگو آزمایش و اصلاح کنند و نیازی به راه‌اندازی Xcode ندارند.",
+          "url": "https://t.me/dlmehr/7264"
+        },
+        {
+          "title": "۱۰ — به گفته ژیشوای ژانگ، کلود اوپوس ۵.۶ در ارزیابی ۱۰۰ مدل با ۵۰ مسئله مدار آنالوگ بهزاد رضوی نمره کامل ۱۵۰ از ۱۵۰ گرفته و بهترین مدل وزن‌باز به امتیاز ۹۵.۳٪ رسیده است.",
+          "url": "https://t.me/dlmehr/7265"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/wallstengine/status/2137300998939197772?s=35 غلام: طبق پستی که اکانت wallstengine از دونالد ترامپ منتشر کرده، ترامپ گفته قانون «نوسازی کنترل صادرات ۲۰۲۶» درباره محدودیت تراشه چین رو امضا نمی‌کنه، ولی می‌ذاره پیش بره. به گفته ترامپ،…",
+          "url": "https://t.me/dlmehr/7256"
+        }
+      ]
+    },
+    {
+      "id": 7266,
+      "date": "2026-12-29T05:05:49+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7266",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — Wall St Engine reports Trump will not sign the bill restricting AI chip sales to China but will let it proceed, arguing it harms relations with China and US national security.",
+          "url": "https://t.me/dlmehr/7256"
+        },
+        {
+          "title": "2 — An X user claims AI may have solved three remaining Millennium Prize Problems in under four months, with progress on two others, but the accompanying caption notes incomplete proofs.",
+          "url": "https://t.me/dlmehr/7257"
+        },
+        {
+          "title": "3 — Andrew Curran, citing Axios, reports the White House sought an emergency congressional meeting and warned Republicans that chip export restrictions would make a Chinese attack on Taiwan “inevitable.”",
+          "url": "https://t.me/dlmehr/7258"
+        },
+        {
+          "title": "4 — The New York Times reports Singapore prosecutors filed criminal charges against Megaspeed, a company at the center of an Nvidia-related scandal.",
+          "url": "https://t.me/dlmehr/7259"
+        },
+        {
+          "title": "5 — An X user alleges Claude Desktop's Umber Finch module collected extensive device and activity data; the linked LiteLoaderCC repository says the module was removed in version 20.3155.2.",
+          "url": "https://t.me/dlmehr/7260"
+        },
+        {
+          "title": "6 — Thdxr shared weekly team token usage, reported in the caption as 1.01 trillion, saying much supported launch preparations and Gemini and DeepSeek handled nearly everything.",
+          "url": "https://t.me/dlmehr/7261"
+        },
+        {
+          "title": "7 — Sebastian Raschka says grouped-query attention remains the most popular choice in open-weight LLMs, while multi-head latent attention and recurrent hybrids are gaining ground among frontier models.",
+          "url": "https://t.me/dlmehr/7262"
+        },
+        {
+          "title": "8 — Hugging Face's msgboard repository describes a shared message board for people and agents, running as one Python process with a web interface, HTTP API and Python client.",
+          "url": "https://t.me/dlmehr/7263"
+        },
+        {
+          "title": "9 — OpenAI says Codex Cloud now lets users build and interactively preview iOS apps from a phone or desktop, iterating alongside chat without setting up Xcode.",
+          "url": "https://t.me/dlmehr/7264"
+        },
+        {
+          "title": "10 — Zhishuai Zhang reports Claude Opus 5.6 scored 150/150 on Behzad Razavi's 50 analog-circuit problems in a 100-model evaluation, with the best open-weight model reaching 95.3%.",
+          "url": "https://t.me/dlmehr/7265"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/wallstengine/status/2137300998939197772?s=35 غلام: طبق پستی که اکانت wallstengine از دونالد ترامپ منتشر کرده، ترامپ گفته قانون «نوسازی کنترل صادرات ۲۰۲۶» درباره محدودیت تراشه چین رو امضا نمی‌کنه، ولی می‌ذاره پیش بره. به گفته ترامپ،…",
+          "url": "https://t.me/dlmehr/7256"
+        }
+      ]
+    },
     {
       "id": 7255,
       "date": "2026-12-28T05:08:35+00:00",
