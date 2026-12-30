@@ -1,6 +1,112 @@
 {
-  "updatedAt": "2026-12-29T13:29:29.670709+00:00",
+  "updatedAt": "2026-12-30T12:48:16.930727+00:00",
   "news": [
+    {
+      "id": 7278,
+      "date": "2026-12-30T05:08:23+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7278",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — شرکت مور تردز کارت گرافیک MTT S180 را با ۹۶ گیگابایت حافظه معرفی کرده که طبق ادعای سازنده، توان پردازشی هم‌ردهٔ RTX 5080 دارد و برای بازی و هوش مصنوعی کاربرد دارد.",
+          "url": "https://t.me/dlmehr/7268"
+        },
+        {
+          "title": "۲ — فردی ناشناس با انتشار ۱۸ میلیون خط اثبات در Lean مدعی حل بخش‌هایی از برنامهٔ لنگلندز و فرضیهٔ بزرگ ریمان شده؛ طبق گزارش منتشرشده، اندرو سادرلند عبور از چهار بررسی از هشت بررسی را اعلام کرده، اما انطباق قضیه‌ها با ادعاها هنوز روشن نیست.",
+          "url": "https://t.me/dlmehr/7269"
+        },
+        {
+          "title": "۳ — طبق پست منتشرشده به نقل از گوگل، مهاجمی در ۲۴ و ۲۵ دسامبر با سوءاستفاده از آسیب‌پذیری مرتبط با اطلاعات ورود یک کارمند، کد Gemini 4 Hydrogen و Carbon را از محیط آزمایشی برداشته، اما نشانه‌ای از دستکاری مدل یا دسترسی به داده‌های کاربران، داده‌های آموزشی و مدل‌های منتشرنشده دیده نشده است.",
+          "url": "https://t.me/dlmehr/7270"
+        },
+        {
+          "title": "۴ — پستی به نقل از نیویورک‌تایمز از دسترسی آلیس هوانگ به مدیرعامل انویدیا، نقش تصمیم‌گیرندهٔ کانگ وی و تأمین مالی و ادارهٔ مراکز دادهٔ مگاسپید توسط علی‌بابا خبر می‌دهد؛ مگاسپید اتهام انتقال ۵۷۶ سرور در سنگاپور را رد کرده است.",
+          "url": "https://t.me/dlmehr/7271"
+        },
+        {
+          "title": "۵ — طبق پستی به نقل از نیویورک‌تایمز، الکساندر وانگ، مسئول ابرهوش متا، در نشستی خصوصی از جایگزینی نیروی کار انسانی با هوش مصنوعی و نیاز به الگویی متفاوت از سرمایه‌داری سخن گفته است.",
+          "url": "https://t.me/dlmehr/7272"
+        },
+        {
+          "title": "۶ — مارکس براونلی با نام MKBHD در پاسخ به پیام ایلان ماسک دربارهٔ لذت‌بردن از سایبرکب جدیدش، ویدئویی با عنوان «وضعیت سومین سایبرکب با مالکیت شخصی» منتشر کرده است.",
+          "url": "https://t.me/dlmehr/7273"
+        },
+        {
+          "title": "۷ — الکساندر وانگ بابت لحنش در نشست خصوصی عذرخواهی کرده، اما گزیده‌های نیویورک‌تایمز را خارج از بافت بحث دانسته و گفته هدف، بررسی سناریوهای فرضی بوده و خطرات هوش مصنوعی را قابل کاهش می‌داند.",
+          "url": "https://t.me/dlmehr/7274"
+        },
+        {
+          "title": "۸ — مصطفی سلیمان در ۱۵ پیش‌بینی برای ۲۰۲۷، جهش توان هوش مصنوعی، پیشرفت پزشکی، عرضهٔ بیش از صد هزار ربات انسان‌نما و خودکارسازی بیشتر وظایف دیجیتال را پیش‌بینی کرده و با هشدار دربارهٔ حملات سایبری و از دست رفتن کنترل، خواستار همکاری جهانی و کندسازی هماهنگ توسعه شده است.",
+          "url": "https://t.me/dlmehr/7275"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/AndrewCurran_/status/2137752658073321538?s=35 غلام: رفیق، شرکت چینی مور تردز تو کنفرانس ۲۰۲۶ پکن کارت گرافیک MTT S180 رو معرفی کرده. طبق اسلایدها و جدول منتشرشده، این کارت ۹۶ گیگابایت حافظه (۶ برابر RTX 5080) داره و توان پردازشی اعلام‌شده‌ش…",
+          "url": "https://t.me/dlmehr/7268"
+        }
+      ]
+    },
+    {
+      "id": 7277,
+      "date": "2026-12-30T05:06:14+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7277",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — Moore Threads reportedly unveiled the MTT S180 GPU in Beijing, claiming 96GB of memory and RTX 5080-class processing power for gaming and AI.",
+          "url": "https://t.me/dlmehr/7268"
+        },
+        {
+          "title": "2 — An anonymous upload reportedly contains 18 million lines of Lean claiming major Langlands and Grand Riemann Hypothesis results; Andrew Sutherland reportedly says four of eight checks passed, but whether the formal statements establish the claimed results remains unresolved.",
+          "url": "https://t.me/dlmehr/7269"
+        },
+        {
+          "title": "3 — According to the shared report, Google says an attacker stole Gemini 4 Hydrogen and Carbon code from a cloud testing environment on December 24–25, with no evidence of model tampering or access to user data, training data or unreleased models.",
+          "url": "https://t.me/dlmehr/7270"
+        },
+        {
+          "title": "4 — A post citing the New York Times alleges Megaspeed combined Alice Huang's access to Nvidia's CEO, Kang Wei's behind-the-scenes decisions and Alibaba financing; Megaspeed denies Singapore's allegation concerning transfers of 576 servers.",
+          "url": "https://t.me/dlmehr/7271"
+        },
+        {
+          "title": "5 — A post citing the New York Times says Meta AI leader Alexandr Wang told a private summer gathering that AI would replace human workers and society would need an alternative to capitalism.",
+          "url": "https://t.me/dlmehr/7272"
+        },
+        {
+          "title": "6 — MKBHD responded to Elon Musk's message about enjoying his new Cybercab with a video captioned “The state of the third privately owned Cybercab,” whose contents were unavailable in the source.",
+          "url": "https://t.me/dlmehr/7273"
+        },
+        {
+          "title": "7 — Wang apologized for his language at the private event but said the Times took hypothetical AI scenarios out of context, while the host alleged an illegal recording and Wang maintained that AI risks can be mitigated.",
+          "url": "https://t.me/dlmehr/7274"
+        },
+        {
+          "title": "8 — In “15 Predictions for AI in 2027,” Mustafa Suleyman predicts AI will surpass human capabilities by the end of 2027 and urges safety-first cooperation among labs, governments and China, even at short-term commercial cost.",
+          "url": "https://t.me/dlmehr/7275"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/AndrewCurran_/status/2137752658073321538?s=35 غلام: رفیق، شرکت چینی مور تردز تو کنفرانس ۲۰۲۶ پکن کارت گرافیک MTT S180 رو معرفی کرده. طبق اسلایدها و جدول منتشرشده، این کارت ۹۶ گیگابایت حافظه (۶ برابر RTX 5080) داره و توان پردازشی اعلام‌شده‌ش…",
+          "url": "https://t.me/dlmehr/7268"
+        }
+      ]
+    },
     {
       "id": 7267,
       "date": "2026-12-29T05:08:01+00:00",
