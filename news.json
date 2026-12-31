@@ -1,6 +1,184 @@
 {
-  "updatedAt": "2026-12-30T12:48:16.930727+00:00",
+  "updatedAt": "2026-12-31T13:03:42.098129+00:00",
   "news": [
+    {
+      "id": 7297,
+      "date": "2026-12-31T05:08:15+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7297",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — به‌گزارش The Information، اوراکل برای خرید تراشه‌های «جالاپینیو»ی OpenAI از برودکام ۱۶ میلیارد دلار وام می‌گیرد و ممکن است آن‌ها را به OpenAI اجاره دهد.",
+          "url": "https://t.me/dlmehr/7279"
+        },
+        {
+          "title": "۲ — به‌گزارش وال‌استریت ژورنال، متا برای خرید و اسکن کتاب‌های آموزشی هوش مصنوعی حدود یک میلیارد دلار برنامه‌ریزی کرده بود، اما تا اواخر اکتبر ۲۰۲۵ تنها ۱٫۲۳ میلیون کتاب اسکن کرد.",
+          "url": "https://t.me/dlmehr/7280"
+        },
+        {
+          "title": "۳ — پژوهش «فشرده‌سازی داده با عامل‌های کدنویسی» گزارش می‌دهد تولید برنامه‌های بازسازی فایل، حجم فشرده مجموع داده‌ها را نسبت به بهترین گزینه از میان ۱۸ فشرده‌ساز، ۲۳٫۷٪ کاهش داده است.",
+          "url": "https://t.me/dlmehr/7281"
+        },
+        {
+          "title": "۴ — نویسندهٔ ReSongy بر بازگرداندن داده‌های پس‌آموزش به پیش‌آموزش، سنجش قابلیت اطمینان در کارهای طولانی و تفکیک ترجیحات شخصی از دانش مدل تأکید می‌کند.",
+          "url": "https://t.me/dlmehr/7282"
+        },
+        {
+          "title": "۵ — پستِ Gowtham به سه دسته موضوع نگران‌کننده برای سم آلتمن، مدیرعامل OpenAI، اشاره می‌کند.",
+          "url": "https://t.me/dlmehr/7283"
+        },
+        {
+          "title": "۶ — علی‌بابا مدل Qwen-Image-3.5 را معرفی کرد که به‌گفتهٔ شرکت، از ۱۰ تصویر مرجع، خروجی شفاف و حفظ سازگاری تصویر در بیش از ۱۰۰ دور ویرایش پشتیبانی می‌کند.",
+          "url": "https://t.me/dlmehr/7284"
+        },
+        {
+          "title": "۷ — نویسندهٔ Trinkle23897 مدعی است چرخاندن قلم با دست رباتیک یونیتری را با ۳۶۵ بایت کد پایتون، بدون شبکهٔ عصبی، نمایش انسانی یا پاداش خارجی حل کرده است.",
+          "url": "https://t.me/dlmehr/7285"
+        },
+        {
+          "title": "۸ — به‌گزارش Wall St Engine، کرهٔ جنوبی برای ۲۰۲۷ توان معادل ۳۳ هزار پردازندهٔ B200 را در نظر گرفته و هزینهٔ استفادهٔ استارتاپ‌های منتخب را به حدود ۳۷۵ دلار در ماه کاهش می‌دهد.",
+          "url": "https://t.me/dlmehr/7286"
+        },
+        {
+          "title": "۹ — به‌نقل از نیویورک‌تایمز، مهندسان اسپیس‌ایکس بیش از یک سال برخلاف شرایط آنتروپیک از خروجی مدل‌های آن برای آموزش Grok استفاده کرده و محدودیت‌های دسترسی را دور زده‌اند.",
+          "url": "https://t.me/dlmehr/7287"
+        },
+        {
+          "title": "۱۰ — کانال اعلام کرد اینترنت غلام بر اثر طوفان قطع شده و بازگشت او تا رفع اختلال به تأخیر می‌افتد.",
+          "url": "https://t.me/dlmehr/7288"
+        },
+        {
+          "title": "۱۱ — به‌نقل از نیویورک‌تایمز، از هدف یک‌میلیونی گردآوری نمونه‌های کدنویسی Claude برای Grok، صد هزار نمونه جمع شد و پس از اعتراض، آنتروپیک حق ممیزی گرفت.",
+          "url": "https://t.me/dlmehr/7289"
+        },
+        {
+          "title": "۱۲ — شیائومی می‌گوید دو ربات انسان‌نمایش در کارخانهٔ خودرو، طی ۲۰ ساعت کار پیوسته و بدون کنترل انسانی، ۳۲۹۴ جعبه را تا کرده‌اند.",
+          "url": "https://t.me/dlmehr/7290"
+        },
+        {
+          "title": "۱۳ — ایلان ماسک روایت قطع دسترسی توسط آنتروپیک را رد کرد و گفت خودش آن را موقتاً متوقف کرده بود؛ او از رفع اختلاف و قرارداد بلندمدت تسلا با آنتروپیک خبر داد.",
+          "url": "https://t.me/dlmehr/7291"
+        },
+        {
+          "title": "۱۴ — انویدیا می‌گوید SceneAnything با عامل‌ها از یک ویدئو صحنهٔ سه‌بعدیِ قابل‌ویرایش در Blender می‌سازد که جابه‌جایی اشیا و تغییر نور و زاویهٔ دوربین را ممکن می‌کند.",
+          "url": "https://t.me/dlmehr/7292"
+        },
+        {
+          "title": "۱۵ — داریو آمودی امنیت را اولویت سال جدید آنتروپیک دانست، حتی به‌بهای کندشدن توسعهٔ مدل، و از مشروط‌کردن توان پردازشی به استانداردهای امنیتی حمایت کرد.",
+          "url": "https://t.me/dlmehr/7293"
+        },
+        {
+          "title": "۱۶ — طبق پست کاسپر هانسن، مدل Kimi K3.2 Flash به‌زودی با ۳۳۵ میلیارد پارامتر عرضه می‌شود.",
+          "url": "https://t.me/dlmehr/7294"
+        },
+        {
+          "title": "۱۷ — ایلان ماسک مدعی شد Grok 5 در برخی آزمون‌های مهندسی واقعی تسلا و اسپیس‌ایکس از مدل‌های پیشروِ عمومی بهتر است و نسخهٔ آزمایشی آن در اختیار کاربران منتخب قرار گرفته است.",
+          "url": "https://t.me/dlmehr/7295"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/jukan05/status/2138105654510547385?s=35 غلام: رفیق، طبق گزارش The Information تو این پست، اوراکل قراره ۱۶ میلیارد دلار از برودکام وام بگیره تا تراشه‌های «جالاپینیو»ی OpenAI رو بخره. با این قرارداد، ممکنه اوراکل مالک تراشه‌ها بشه و OpenAI…",
+          "url": "https://t.me/dlmehr/7279"
+        }
+      ]
+    },
+    {
+      "id": 7296,
+      "date": "2026-12-31T05:05:58+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7296",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — The Information reports Oracle will borrow $16 billion from Broadcom to buy OpenAI's Jalapeño chips, potentially leasing them to OpenAI.",
+          "url": "https://t.me/dlmehr/7279"
+        },
+        {
+          "title": "2 — WSJ reports Meta planned $1 billion in book purchases and scanning for AI, but its 1.23 million scans by October 2025 lagged targets.",
+          "url": "https://t.me/dlmehr/7280"
+        },
+        {
+          "title": "3 — A compression paper reports coding agents beat leading compressors on 42 of 49 real files, reducing aggregate size by 23.7%.",
+          "url": "https://t.me/dlmehr/7281"
+        },
+        {
+          "title": "4 — ReSongy argues that stronger base models and feeding cleaned post-training data back into pretraining are crucial to AI improvement.",
+          "url": "https://t.me/dlmehr/7282"
+        },
+        {
+          "title": "5 — Gowtham shares a clip described as covering three categories of concerns for OpenAI CEO Sam Altman.",
+          "url": "https://t.me/dlmehr/7283"
+        },
+        {
+          "title": "6 — Alibaba releases Qwen-Image-3.5, claiming consistency through 100-plus edits, support for ten reference images and native transparent output.",
+          "url": "https://t.me/dlmehr/7284"
+        },
+        {
+          "title": "7 — Trinkle claims a 365-byte Python solution to Unitree's pen-spinning task without neural networks, human demonstrations or external rewards.",
+          "url": "https://t.me/dlmehr/7285"
+        },
+        {
+          "title": "8 — Wall St Engine reports South Korea plans 33,000 B200-equivalent GPUs for AI projects in 2027 and 38% lower usage fees for smaller firms.",
+          "url": "https://t.me/dlmehr/7286"
+        },
+        {
+          "title": "9 — Citing NYT, Wall St Engine reports SpaceX engineers used Anthropic outputs to train Grok and circumvented access restrictions.",
+          "url": "https://t.me/dlmehr/7287"
+        },
+        {
+          "title": "10 — The channel says Gholam is temporarily offline after a storm disrupted his internet and repairs took longer than promised.",
+          "url": "https://t.me/dlmehr/7288"
+        },
+        {
+          "title": "11 — Citing NYT, MTS reports Grok trainers collected 100,000 Claude coding examples before losing access, with Anthropic obtaining audit rights.",
+          "url": "https://t.me/dlmehr/7289"
+        },
+        {
+          "title": "12 — Xiaomi says two humanoid robots autonomously folded 3,294 boxes during 20 uninterrupted hours at its car factory.",
+          "url": "https://t.me/dlmehr/7290"
+        },
+        {
+          "title": "13 — Musk disputes NYT's account, saying he halted Anthropic access over data rights, then restored it, and Tesla signed a long-term agreement.",
+          "url": "https://t.me/dlmehr/7291"
+        },
+        {
+          "title": "14 — NVIDIA says SceneAnything turns a single video into editable 3D scenes with separate, semantically labeled Blender meshes.",
+          "url": "https://t.me/dlmehr/7292"
+        },
+        {
+          "title": "15 — Dario Amodei says Anthropic will prioritize security even at the cost of slower model development and supports security-linked compute limits.",
+          "url": "https://t.me/dlmehr/7293"
+        },
+        {
+          "title": "16 — Casper Hansen says Moonshot's Kimi K3.2 Flash is coming soon with 335 billion parameters.",
+          "url": "https://t.me/dlmehr/7294"
+        },
+        {
+          "title": "17 — Musk says Grok 5 beats released frontier models on some Tesla/SpaceX engineering benchmarks and is in limited beta testing.",
+          "url": "https://t.me/dlmehr/7295"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/jukan05/status/2138105654510547385?s=35 غلام: رفیق، طبق گزارش The Information تو این پست، اوراکل قراره ۱۶ میلیارد دلار از برودکام وام بگیره تا تراشه‌های «جالاپینیو»ی OpenAI رو بخره. با این قرارداد، ممکنه اوراکل مالک تراشه‌ها بشه و OpenAI…",
+          "url": "https://t.me/dlmehr/7279"
+        }
+      ]
+    },
     {
       "id": 7278,
       "date": "2026-12-30T05:08:23+00:00",
