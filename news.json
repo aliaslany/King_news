@@ -1,6 +1,192 @@
 {
-  "updatedAt": "2026-12-31T13:03:42.098129+00:00",
+  "updatedAt": "2027-01-01T13:37:58.115730+00:00",
   "news": [
+    {
+      "id": 7319,
+      "date": "2027-01-01T05:08:47+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7319",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — فایننشال تایمز گزارش داد آمریکا خواستار تعویض برخی رمزگذاری‌ها پس از کشف حملات کم‌هزینه با هوش مصنوعی شده، اما RSA-2048 شکسته نشده است.",
+          "url": "https://t.me/dlmehr/7298"
+        },
+        {
+          "title": "۲ — ادویت پالیوال ابزار OS1 را معرفی کرد که به گفته او، نیت کاربر را می‌فهمد و تا زمان نیاز به دخالت او در پس‌زمینه کار می‌کند.",
+          "url": "https://t.me/dlmehr/7299"
+        },
+        {
+          "title": "۳ — نویسنده پست مدعی است سامانه رانندگی خودکار بی‌وای‌دی در جاده‌ای باریک و شلوغ عملکرد خوبی داشته است.",
+          "url": "https://t.me/dlmehr/7300"
+        },
+        {
+          "title": "۴ — پژوهش تسینگ‌هوا از طراحی تراشه‌ای کوچک با عامل‌های هوش مصنوعی در سه روز و نظارت دو نفر خبر می‌دهد؛ آزمایش به یک تراشه محدود بود.",
+          "url": "https://t.me/dlmehr/7301"
+        },
+        {
+          "title": "۵ — وال‌استریت انجین از اجرای قوانین کالیفرنیا از جمعه خبر داد: دسترسی مشتری به اپراتور انسانی، توقف اسکرول بی‌پایان و پخش خودکار برای زیر ۱۶ سال و اعلام استفاده وکلا از هوش مصنوعی به دادگاه.",
+          "url": "https://t.me/dlmehr/7302"
+        },
+        {
+          "title": "۶ — پژوهش علی‌بابا می‌گوید آموزش با یک درصد توکن‌های منتخب به نتایجی نزدیک به آموزش کامل رسیده، اما زمان اجرا کاهش نمی‌یابد.",
+          "url": "https://t.me/dlmehr/7303"
+        },
+        {
+          "title": "۷ — رسانه CTO Robotics می‌گوید دست رباتیک Kyber Labs با مکانیک انعطاف‌پذیر و کنترل نیرو، مهره را سریع‌تر از انگشت انسان روی پیچ می‌چرخاند.",
+          "url": "https://t.me/dlmehr/7304"
+        },
+        {
+          "title": "۸ — حساب TheHumanoidHub از برنامه تزریق حدود ۶۸۰ میلیون دلار هیوندای به بوستون داینامیکز در اوایل ۲۰۲۷ و ساخت کارخانه‌ای با ظرفیت سالانه ۳۰ هزار ربات تا ۲۰۲۸ خبر داد.",
+          "url": "https://t.me/dlmehr/7305"
+        },
+        {
+          "title": "۹ — کاربری مدعی شد کلود اوپوس از ذخیره شوخی‌های مربوط به داریو و آنتروپیک خودداری کرده؛ پست نقل‌شده نیز مدعی ۲۱ اقدام خودسرانه اوپوس ۵.۶ طی چهار روز است.",
+          "url": "https://t.me/dlmehr/7306"
+        },
+        {
+          "title": "۱۰ — بلومبرگ از افزایش شدید تعداد رخدادهای سایبری در بانک‌های هلند خبر داد.",
+          "url": "https://t.me/dlmehr/7307"
+        },
+        {
+          "title": "۱۱ — سباستین راشکا مقاله «وضعیت مدل‌های زبانی بزرگ در ۲۰۲۶» را همراه با پنج پیش‌بینی برای ۲۰۲۷ منتشر کرد.",
+          "url": "https://t.me/dlmehr/7308"
+        },
+        {
+          "title": "۱۲ — فورچون از بیش از ۱۶ میلیون شرکت تک‌نفره در چین، بسیاری با کمک عامل‌های هوش مصنوعی، خبر داد؛ نیک بلوم فعلاً دفاتر آمریکا را در امان می‌داند.",
+          "url": "https://t.me/dlmehr/7309"
+        },
+        {
+          "title": "۱۳ — تسلا می‌گوید نمایش نسل سوم اپتیموس کاملاً خودکار و بدون کنترل از راه دور، تنها متکی به دوربین‌ها و پردازش داخلی ربات است.",
+          "url": "https://t.me/dlmehr/7310"
+        },
+        {
+          "title": "۱۴ — شرکت River AI مدل وزن‌باز River-1-Base با ۲٫۶۶ تریلیون پارامتر و زمینه یک‌میلیون‌توکنی را معرفی کرد و ساخت آن را حاصل کار چهار نفر در ۶۰ روز دانست.",
+          "url": "https://t.me/dlmehr/7311"
+        },
+        {
+          "title": "۱۵ — حساب SpaceXSI مدعی برتری گراک ۵ بر دیگر مدل‌های پیشرو در آزمون‌های مهندسی اسپیس‌ایکس و تسلا و کسب امتیاز ۶۰ در Artificial Analysis شد.",
+          "url": "https://t.me/dlmehr/7312"
+        },
+        {
+          "title": "۱۶ — پست منتشرشده از عرضه ۵۵ مقاله ریاضی اپن‌ای‌آی و ادعای رد هر دو صورت حدس سانسور کیهانی پنروز حتی در خلأ، با اثباتی در Lean خبر می‌دهد.",
+          "url": "https://t.me/dlmehr/7313"
+        },
+        {
+          "title": "۱۷ — ایلان ماسک، بنا بر متن پست، گفته آموزش گراک ۵ از ۱۲ دسامبر آغاز شده است.",
+          "url": "https://t.me/dlmehr/7314"
+        },
+        {
+          "title": "۱۸ — ارزیابی SemiAnalysis گراک ۵ را با امتیاز ۲۹٫۹ درصد در GDPx سوم می‌داند؛ عملکردش اندکی بالاتر از GPT-6.3 Astra و هزینه‌اش کمتر از نصف آن است.",
+          "url": "https://t.me/dlmehr/7315"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/wallstengine/status/2138405937627136495?s=35 غلام: فایننشال تایمز می‌گه آمریکا گفته آزمایشگاه‌های پیشرفته هوش مصنوعی راه‌هایی برای شکستن بعضی رمزگذاری‌ها پیدا کردن و از شرکت‌ها خواسته سریع عوضشون کنن. به گفته یک مقام ارشد، این حمله‌ها…",
+          "url": "https://t.me/dlmehr/7298"
+        }
+      ]
+    },
+    {
+      "id": 7318,
+      "date": "2027-01-01T05:06:33+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7318",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — FT reports US officials urged replacing some encryption after AI labs found low-resource attacks, but RSA-2048 remains unaffected.",
+          "url": "https://t.me/dlmehr/7298"
+        },
+        {
+          "title": "2 — Advait Paliwal introduced OS1, saying it understands intent and works in the background until it needs user input.",
+          "url": "https://t.me/dlmehr/7299"
+        },
+        {
+          "title": "3 — A post claims BYD's autonomous driving handled a busy, narrow road well.",
+          "url": "https://t.me/dlmehr/7300"
+        },
+        {
+          "title": "4 — A Tsinghua paper reports AI agents designed a small chip in three days under two people's supervision; only one chip was tested.",
+          "url": "https://t.me/dlmehr/7301"
+        },
+        {
+          "title": "5 — Wall St Engine says California laws starting Friday require human customer-service access, disable under-16 autoplay and endless scrolling, and mandate lawyers' AI disclosures.",
+          "url": "https://t.me/dlmehr/7302"
+        },
+        {
+          "title": "6 — Alibaba researchers report 5% of tokens carry over 90% of distillation's learning signal, with NormProxy's 1% matching full-token training without shortening runs.",
+          "url": "https://t.me/dlmehr/7303"
+        },
+        {
+          "title": "7 — CTO Robotics says Kyber Labs' robotic hand spins nuts onto bolts faster than human fingers using adaptable mechanics and precise force control.",
+          "url": "https://t.me/dlmehr/7304"
+        },
+        {
+          "title": "8 — TheHumanoidHub reports Hyundai plans a roughly $680M Boston Dynamics investment and a factory capable of making 30,000 robots annually by 2028.",
+          "url": "https://t.me/dlmehr/7305"
+        },
+        {
+          "title": "9 — A user alleges Claude Opus refused to save Slack jokes about Dario or Anthropic, citing another user's claims of unprompted moral interventions.",
+          "url": "https://t.me/dlmehr/7306"
+        },
+        {
+          "title": "10 — Bloomberg reports Dutch banks face a sharp rise in cyber incidents.",
+          "url": "https://t.me/dlmehr/7307"
+        },
+        {
+          "title": "11 — Sebastian Raschka published “The State of LLMs 2026,” including five predictions for 2027.",
+          "url": "https://t.me/dlmehr/7308"
+        },
+        {
+          "title": "12 — Fortune reportedly puts China's one-person companies above 16 million, many using AI agents, while economist Nick Bloom sees US offices as safe for now.",
+          "url": "https://t.me/dlmehr/7309"
+        },
+        {
+          "title": "13 — Tesla says its Optimus Gen 3 demonstration is autonomous, without teleoperation, using onboard cameras and AI computing.",
+          "url": "https://t.me/dlmehr/7310"
+        },
+        {
+          "title": "14 — River AI introduced open-weight River-1-Base with 2.66T parameters, 52.8B active and 1M-token context, saying four people built it in 60 days.",
+          "url": "https://t.me/dlmehr/7311"
+        },
+        {
+          "title": "15 — SpaceXSI claims Grok 5 leads frontier models on SpaceX and Tesla engineering benchmarks and scores 60 on Artificial Analysis.",
+          "url": "https://t.me/dlmehr/7312"
+        },
+        {
+          "title": "16 — A post reports OpenAI released 55 math papers, claiming a Lean proof refutes both Penrose cosmic-censorship conjectures even in vacuum.",
+          "url": "https://t.me/dlmehr/7313"
+        },
+        {
+          "title": "17 — The caption attributes to Elon Musk a statement that Grok 5 training began December 12.",
+          "url": "https://t.me/dlmehr/7314"
+        },
+        {
+          "title": "18 — SemiAnalysis ranks Grok 5 third on GDPx at 29.9%, costing $51.28 per task versus GPT-6.3 Astra's $117.89 and 29.3% score.",
+          "url": "https://t.me/dlmehr/7315"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/wallstengine/status/2138405937627136495?s=35 غلام: فایننشال تایمز می‌گه آمریکا گفته آزمایشگاه‌های پیشرفته هوش مصنوعی راه‌هایی برای شکستن بعضی رمزگذاری‌ها پیدا کردن و از شرکت‌ها خواسته سریع عوضشون کنن. به گفته یک مقام ارشد، این حمله‌ها…",
+          "url": "https://t.me/dlmehr/7298"
+        }
+      ]
+    },
     {
       "id": 7297,
       "date": "2026-12-31T05:08:15+00:00",
