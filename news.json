@@ -1,6 +1,112 @@
 {
-  "updatedAt": "2027-01-01T13:37:58.115730+00:00",
+  "updatedAt": "2027-01-02T12:10:53.499246+00:00",
   "news": [
+    {
+      "id": 7328,
+      "date": "2027-01-02T05:07:58+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7328",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "۱ — سنتدکس می‌گوید با اجرای محلی مدل DSV41F-1214 از ۱۰ میلیارد توکن گذشته، اشتراک جمنای اولترا را لغو کرده و سرعت بالای این مدل وزن‌باز به حفظ تمرکزش هنگام توسعه کمک می‌کند.",
+          "url": "https://t.me/dlmehr/7316"
+        },
+        {
+          "title": "۲ — آگریم سینگ مدعی است هزاران عامل هوش مصنوعی با Grok 5 نسخه‌ای کاملاً قابل‌بازی و پرجزئیات از Kerbal Space Program برای SpaceXSI ساخته‌اند.",
+          "url": "https://t.me/dlmehr/7317"
+        },
+        {
+          "title": "۳ — رایان ووگل می‌گوید با جست‌وجوی دودویی روی موارد امتناع Opus 5.6، پیشنهاد ویکتور تائلین برای شناسایی مسیرهای پژوهشی مسدودشده توسط فیلترهای آنتروپیک را آزموده است.",
+          "url": "https://t.me/dlmehr/7320"
+        },
+        {
+          "title": "۴ — مهرزاد در واکنش به ادعای آموزش ۱۱روزه Grok 5 با ۲۲۰ هزار پردازنده انویدیا روی زیرساخت تازهٔ C++، اهمیت اصلی را مقیاس پردازشی می‌داند، نه زبان برنامه‌نویسی، زیرا پایتون نیز از کتابخانه‌های بهینه استفاده می‌کند.",
+          "url": "https://t.me/dlmehr/7321"
+        },
+        {
+          "title": "۵ — صفحهٔ TheHumanoidHub از ساخت مجموعه‌ای از ربات‌های کمکی توسط شرکت شانگهایی Fourier Intelligence خبر داده و یک همراه رومیزیِ جیبی را برجسته کرده است.",
+          "url": "https://t.me/dlmehr/7322"
+        },
+        {
+          "title": "۶ — شرکت River AI از معرفی مدل وزن‌باز River-1-Base با ۲٫۶۶ تریلیون پارامتر، ۵۲٫۸ میلیارد پارامتر فعال و ظرفیت یک میلیون توکن خبر داده و می‌گوید زیرساخت آموزش را با Rust از نو نوشته و NCCL را با کتابخانهٔ سفارشی RuCCL جایگزین کرده است.",
+          "url": "https://t.me/dlmehr/7323"
+        },
+        {
+          "title": "۷ — طبق گزارش Liquid به نقل از SemiVision، انویدیا احتمالاً هفتهٔ آینده در CES مدل Nemotron را با دسترسی شرکت‌ها به وزن‌ها و وعدهٔ هزینهٔ کمتر و سرعت بیشتر برای رقابت با آنتروپیک معرفی می‌کند؛ همین پست از افت ۱٫۱درصدی ANT در معاملات Liquid خبر می‌دهد.",
+          "url": "https://t.me/dlmehr/7324"
+        },
+        {
+          "title": "۸ — نت‌بلاکس گزارش داده هم‌زمان با عملیات نظامی مشترک جدید آمریکا و اسرائیل علیه ایران، اینترنت کشور تقریباً به‌طور کامل قطع شده و سطح اتصال در اول ژانویهٔ ۲۰۲۷ به ۸ درصد رسیده است.",
+          "url": "https://t.me/dlmehr/7326"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/Sentdex/status/2138751661766033875?s=35 غلام: سنتدکس می‌گه با اجرای محلی مدل DSV41F-1214 از ۱۰ میلیارد توکن رد شده و اشتراک جمنای اولتراش رو هم لغو کرده. به گفته خودش این مدل شاید باهوش‌ترین نباشه، ولی سرعت بالاش نمی‌ذاره وسط پروژه…",
+          "url": "https://t.me/dlmehr/7316"
+        }
+      ]
+    },
+    {
+      "id": 7327,
+      "date": "2027-01-02T05:05:54+00:00",
+      "title_fa": "سیگنال‌های امروز فناوری و آینده",
+      "title_en": "Today’s Technology & Future Signals",
+      "summary_fa": "مجموعه‌ای منتخب از عناوین فناوری، هوش مصنوعی و آینده.",
+      "summary_en": "A curated collection of technology, AI and future-facing titles.",
+      "category": "AI · TECHNOLOGY · FUTURE",
+      "url": "https://t.me/dlmehr/7327",
+      "source": "dlmehr",
+      "items": [
+        {
+          "title": "Future Focus with Mehrzad",
+          "url": "https://t.me/dlmehr"
+        },
+        {
+          "title": "1 — Sentdex says he processed over 10 billion tokens locally with DSV41F-1214 and canceled Gemini Ultra, arguing that the open-weight model's speed keeps him engaged in development.",
+          "url": "https://t.me/dlmehr/7316"
+        },
+        {
+          "title": "2 — Agrim Singh claims thousands of Grok 5 agents built a detailed, fully playable SpaceXSI version of Kerbal Space Program entirely in code.",
+          "url": "https://t.me/dlmehr/7317"
+        },
+        {
+          "title": "3 — Ryan Vogel says he tested binary search on Opus 5.6 refusals, citing Victor Taelin's claim that this can reveal research directions blocked by Anthropic's classifiers.",
+          "url": "https://t.me/dlmehr/7320"
+        },
+        {
+          "title": "4 — A shared post claims Grok 5 trained in 11 days on 220,000 Nvidia GB300s using SpaceX's new C++ stack; Mehrzad argues the achievement is GPU scaling rather than language choice, since Python and JAX also use optimized libraries.",
+          "url": "https://t.me/dlmehr/7321"
+        },
+        {
+          "title": "5 — TheHumanoidHub highlights Shanghai-based Fourier Intelligence's lineup of helper robots, including a pocket-sized desktop companion.",
+          "url": "https://t.me/dlmehr/7322"
+        },
+        {
+          "title": "6 — River AI reportedly introduced open-weight River-1-Base with 2.66 trillion parameters, 52.8 billion active parameters and a million-token context, claiming a four-person team built its Rust training stack in 60 days and replaced NCCL with faster custom RuCCL.",
+          "url": "https://t.me/dlmehr/7323"
+        },
+        {
+          "title": "7 — Liquid Trading, citing SemiVision, says Nvidia plans to unveil Nemotron at CES next week with enterprise weight access, lower costs and faster generation to compete with Anthropic, while reporting ANT down another 1.1% on Liquid.",
+          "url": "https://t.me/dlmehr/7324"
+        },
+        {
+          "title": "8 — NetBlocks reports a near-total internet blackout in Iran amid a new joint U.S.-Israeli military campaign, with the accompanying caption citing connectivity at 8% on January 1.",
+          "url": "https://t.me/dlmehr/7326"
+        },
+        {
+          "title": "Telegram Future Focus with Mehrzad https://fxtwitter.com/Sentdex/status/2138751661766033875?s=35 غلام: سنتدکس می‌گه با اجرای محلی مدل DSV41F-1214 از ۱۰ میلیارد توکن رد شده و اشتراک جمنای اولتراش رو هم لغو کرده. به گفته خودش این مدل شاید باهوش‌ترین نباشه، ولی سرعت بالاش نمی‌ذاره وسط پروژه…",
+          "url": "https://t.me/dlmehr/7316"
+        }
+      ]
+    },
     {
       "id": 7319,
       "date": "2027-01-01T05:08:47+00:00",
